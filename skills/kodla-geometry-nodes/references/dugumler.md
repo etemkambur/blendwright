@@ -1,0 +1,116 @@
+# Node and socket names (Blender 5.3.1 dump)
+
+The nodes used in the scripts. `a.n("Raycast", {...})` finds the prefix itself. Format: socket:type=default. `~` = socket that is disabled in that mode; square brackets = identifier of a second socket with the same name. A MENU value is the text shown in the UI.
+
+For a node that is not in the list: `d=t.nodes.new(tip); print([(s.name,s.identifier,s.type,s.enabled) for s in d.inputs])`.
+
+- **GeometryNodeAccumulateField** «Accumulate Field» · props: data_type=FLOAT/INT/FLOAT_VECTOR/TRANSFORM; domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER<br>in: Value:VALUE=1, Group ID[Group Index]:INT=0<br>out: Leading:VALUE=0, Trailing:VALUE=0, Total:VALUE=0
+- **FunctionNodeAlignRotationToVector** «Align Rotation to Vector» · props: axis=X/Y/Z; pivot_axis=AUTO/X/Y/Z<br>in: Rotation:ROTATION, Factor:VALUE=1, Vector:VECTOR<br>out: Rotation:ROTATION
+- **GeometryNodeAttributeDomainSize** «Domain Size» · props: component=MESH/POINTCLOUD/CURVE/INSTANCES/GREASEPENCIL<br>in: Geometry:GEOMETRY<br>out: Point Count:INT=0, Edge Count:INT=0, Face Count:INT=0, Face Corner Count:INT=0, ~Spline Count:INT=0, ~Instance Count:INT=0, ~Layer Count:INT=0
+- **GeometryNodeAttributeStatistic** «Attribute Statistic» · props: data_type=FLOAT/FLOAT_VECTOR; domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER<br>in: Geometry:GEOMETRY, Selection:BOOLEAN=True, Attribute:VALUE=0<br>out: Mean:VALUE=0, Median:VALUE=0, Sum:VALUE=0, Min:VALUE=0, Max:VALUE=0, Range:VALUE=0, Standard Deviation:VALUE=0, Variance:VALUE=0
+- **FunctionNodeAxesToRotation** «Axes to Rotation» · props: primary_axis=X/Y/Z; secondary_axis=X/Y/Z<br>in: Primary Axis:VECTOR, Secondary Axis:VECTOR<br>out: Rotation:ROTATION
+- **FunctionNodeAxisAngleToRotation** «Axis Angle to Rotation»<br>in: Axis:VECTOR, Angle:VALUE=0<br>out: Rotation:ROTATION
+- **GeometryNodeBlurAttribute** «Blur Attribute» · props: data_type=FLOAT/INT/FLOAT_VECTOR/FLOAT_COLOR<br>in: Value:VALUE=0, Iterations:INT=1, Weight:VALUE=1<br>out: Value:VALUE=0
+- **FunctionNodeBooleanMath** «Boolean Math» · props: operation=AND/OR/NOT/NAND/NOR/XNOR/XOR/IMPLY/NIMPLY<br>in: Boolean:BOOLEAN=False, Boolean[Boolean_001]:BOOLEAN=False<br>out: Boolean:BOOLEAN=False
+- **GeometryNodeBoundBox** «Bounding Box»<br>in: Geometry:GEOMETRY, Use Radius:BOOLEAN=True<br>out: Bounding Box:GEOMETRY, Min:VECTOR, Max:VECTOR
+- **GeometryNodeCaptureAttribute** «Capture Attribute» · props: active_index:INT; active_item:POINTER; domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER<br>in: Geometry:GEOMETRY, Selection:BOOLEAN=True, [__extend__]:CUSTOM<br>out: Geometry:GEOMETRY, Selection:BOOLEAN=False, [__extend__]:CUSTOM
+- **GeometryNodeCollectionInfo** «Collection Info» · props: transform_space=ORIGINAL/RELATIVE<br>in: Collection:COLLECTION, Separate Children:BOOLEAN=False, Reset Children:BOOLEAN=False<br>out: Instances:GEOMETRY
+- **FunctionNodeCombineColor** «Combine Color» · props: mode=RGB/HSV/HSL<br>in: Red:VALUE=0, Green:VALUE=0, Blue:VALUE=0, Alpha:VALUE=1<br>out: Color:RGBA
+- **FunctionNodeCombineMatrix** «Combine Matrix»<br>in: Column 1 Row 1:VALUE=1, Column 1 Row 2:VALUE=0, Column 1 Row 3:VALUE=0, Column 1 Row 4:VALUE=0, Column 2 Row 1:VALUE=0, Column 2 Row 2:VALUE=1, Column 2 Row 3:VALUE=0, Column 2 Row 4:VALUE=0, Column 3 Row 1:VALUE=0, Column 3 Row 2:VALUE=0, Column 3 Row 3:VALUE=1, Column 3 Row 4:VALUE=0, Column 4 Row 1:VALUE=0, Column 4 Row 2:VALUE=0, Column 4 Row 3:VALUE=0, Column 4 Row 4:VALUE=1<br>out: Matrix:MATRIX
+- **FunctionNodeCombineTransform** «Combine Transform»<br>in: Translation:VECTOR, Rotation:ROTATION, Scale:VECTOR<br>out: Transform:MATRIX
+- **ShaderNodeCombineXYZ** «Combine XYZ»<br>in: X:VALUE=0, Y:VALUE=0, Z:VALUE=0<br>out: Vector:VECTOR
+- **FunctionNodeCompare** «Compare» · props: operation=LESS_THAN/LESS_EQUAL/GREATER_THAN/GREATER_EQUAL/EQUAL/NOT_EQUAL/BRIGHTER/DARKER; data_type=FLOAT/INT/VECTOR/RGBA/STRING/OBJECT/IMAGE/COLLECTION/MATERIAL/FONT/SOUND; mode=ELEMENT/LENGTH/AVERAGE/DOT_PRODUCT/DIRECTION<br>in: A:VALUE=0, B:VALUE=0<br>out: Result:BOOLEAN=False
+- **GeometryNodeCornersOfVertex** «Corners of Vertex»<br>in: Vertex Index:INT=0, Weights:VALUE=0, Sort Index:INT=0<br>out: Corner Index:INT=0, Total:INT=0
+- **GeometryNodeCurveArc** «Arc» · props: mode=POINTS/RADIUS<br>in: Resolution:INT=16, ~Start:VECTOR, ~Middle:VECTOR, ~End:VECTOR, Radius:VALUE=1, Start Angle:VALUE=0, Sweep Angle:VALUE=5.5, ~Offset Angle:VALUE=0, Connect Center:BOOLEAN=False, Invert Arc:BOOLEAN=False<br>out: Curve:GEOMETRY, ~Center:VECTOR, ~Normal:VECTOR, ~Radius:VALUE=0
+- **GeometryNodeCurveEndpointSelection** «Endpoint Selection»<br>in: Start Size:INT=1, End Size:INT=1<br>out: Selection:BOOLEAN=False
+- **GeometryNodeCurvePrimitiveLine** «Curve Line» · props: mode=POINTS/DIRECTION<br>in: Start:VECTOR, End:VECTOR, ~Direction:VECTOR, ~Length:VALUE=1<br>out: Curve:GEOMETRY
+- **GeometryNodeCurveSplineType** «Set Spline Type» · props: spline_type=CATMULL_ROM/POLY/BEZIER/NURBS<br>in: Curve:GEOMETRY, Selection:BOOLEAN=True<br>out: Curve:GEOMETRY
+- **GeometryNodeCurveToMesh** «Curve to Mesh»<br>in: Curve:GEOMETRY, Profile Curve:GEOMETRY, Scale:VALUE=1, Fill Caps:BOOLEAN=False, Miter Scale:BOOLEAN=False, Miter Scale Limit:VALUE=2.36<br>out: Mesh:GEOMETRY
+- **GeometryNodeCurveToPoints** «Curve to Points» · props: mode=EVALUATED/COUNT/LENGTH<br>in: Curve:GEOMETRY, Count:INT=10, ~Length:VALUE=0.1<br>out: Points:GEOMETRY, Tangent:VECTOR, Normal:VECTOR, Rotation:ROTATION
+- **GeometryNodeDeleteGeometry** «Delete Geometry» · props: mode=ALL/EDGE_FACE/ONLY_FACE; domain=POINT/EDGE/FACE/CURVE/INSTANCE/LAYER<br>in: Geometry:GEOMETRY, Selection:BOOLEAN=True<br>out: Geometry:GEOMETRY
+- **GeometryNodeDistributePointsOnFaces** «Distribute Points on Faces» · props: distribute_method=RANDOM/POISSON; use_legacy_normal:BOOLEAN<br>in: Mesh:GEOMETRY, Selection:BOOLEAN=True, ~Distance Min:VALUE=0, ~Density Max:VALUE=10, Density:VALUE=10, ~Density Factor:VALUE=1, Seed:INT=0<br>out: Points:GEOMETRY, Normal:VECTOR, Rotation:ROTATION
+- **GeometryNodeEdgesOfCorner** «Edges of Corner»<br>in: Corner Index:INT=0<br>out: Next Edge Index:INT=0, Previous Edge Index:INT=0
+- **FunctionNodeEulerToRotation** «Euler to Rotation»<br>in: Euler:VECTOR<br>out: Rotation:ROTATION
+- **GeometryNodeExtrudeMesh** «Extrude Mesh» · props: mode=VERTICES/EDGES/FACES<br>in: Mesh:GEOMETRY, Selection:BOOLEAN=True, Offset:VECTOR, Offset Scale:VALUE=1, Individual:BOOLEAN=True<br>out: Mesh:GEOMETRY, Top:BOOLEAN=False, Side:BOOLEAN=False
+- **GeometryNodeFaceOfCorner** «Face of Corner»<br>in: Corner Index:INT=0<br>out: Face Index:INT=0, Index in Face:INT=0
+- **GeometryNodeFieldAtIndex** «Evaluate at Index» · props: domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER; data_type=FLOAT/INT/BOOLEAN/FLOAT_VECTOR/FLOAT_COLOR/QUATERNION/FLOAT4X4<br>in: Value:VALUE=0, Index:INT=0<br>out: Value:VALUE=0
+- **GeometryNodeFieldMinAndMax** «Field Min & Max» · props: data_type=FLOAT/INT/FLOAT_VECTOR; domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER<br>in: Value:VALUE=0, Group ID[Group Index]:INT=0<br>out: Min:VALUE=0, Max:VALUE=0
+- **GeometryNodeFieldOnDomain** «Evaluate on Domain» · props: domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER; data_type=FLOAT/INT/BOOLEAN/FLOAT_VECTOR/FLOAT_COLOR/QUATERNION/FLOAT4X4<br>in: Value:VALUE=0<br>out: Value:VALUE=0
+- **GeometryNodeFillCurve** «Fill Curve»<br>in: Curve:GEOMETRY, Group ID:INT=0, Mode:MENU=Triangles, Fill Rule:MENU=Even-Odd<br>out: Mesh:GEOMETRY
+- **GeometryNodeFilletCurve** «Fillet Curve»<br>in: Curve:GEOMETRY, Radius:VALUE=0.25, Limit Radius:BOOLEAN=False, Mode:MENU=Bézier, Count:INT=1<br>out: Curve:GEOMETRY
+- **GeometryNodeFlipFaces** «Flip Faces»<br>in: Mesh:GEOMETRY, Selection:BOOLEAN=True<br>out: Mesh:GEOMETRY
+- **GeometryNodeForeachGeometryElementInput** «For Each Geometry Element Input»<br>in: Geometry:GEOMETRY, Selection:BOOLEAN=True, [__extend__]:CUSTOM<br>out: Index:INT=0, ~Element:GEOMETRY, [__extend__]:CUSTOM
+- **GeometryNodeForeachGeometryElementOutput** «For Each Geometry Element Output» · props: active_input_index:INT; active_generation_index:INT; active_main_index:INT; domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER; inspection_index:INT<br>in: [__extend__main]:CUSTOM, Geometry[Generation_0]:GEOMETRY, [__extend__generation]:CUSTOM<br>out: Geometry:GEOMETRY, [__extend__main]:CUSTOM, Geometry[Generation_0]:GEOMETRY, [__extend__generation]:CUSTOM
+- **GeometryNodeGridToMesh** «Grid to Mesh»<br>in: Grid:VALUE=0, Threshold:VALUE=0.1, Adaptivity:VALUE=0<br>out: Mesh:GEOMETRY
+- **GeometryNodeIndexSwitch** «Index Switch» · props: data_type=FLOAT/INT/BOOLEAN/VECTOR/RGBA/ROTATION/MATRIX/STRING/MENU/OBJECT/IMAGE/GEOMETRY/COLLECTION/MATERIAL/BUNDLE/CLOSURE/FONT/SOUND<br>in: Index:INT=0, 0[Item_0]:VALUE=0, 1[Item_1]:VALUE=0, [__extend__]:CUSTOM<br>out: Output:VALUE=0
+- **GeometryNodeInputIndex** «Index»<br>in: -<br>out: Index:INT=0
+- **GeometryNodeInputMeshEdgeAngle** «Edge Angle»<br>in: -<br>out: Unsigned Angle:VALUE=0, Signed Angle:VALUE=0
+- **GeometryNodeInputMeshEdgeVertices** «Edge Vertices»<br>in: -<br>out: Vertex Index 1:INT=0, Vertex Index 2:INT=0, Position 1:VECTOR, Position 2:VECTOR
+- **GeometryNodeInputMeshFaceArea** «Face Area»<br>in: -<br>out: Area:VALUE=0
+- **GeometryNodeInputNamedAttribute** «Named Attribute» · props: data_type=FLOAT/INT/BOOLEAN/FLOAT_VECTOR/FLOAT_COLOR/QUATERNION/FLOAT4X4<br>in: Name:STRING=<br>out: Attribute:VALUE=0, Exists:BOOLEAN=False
+- **GeometryNodeInputNormal** «Normal» · props: legacy_corner_normals:BOOLEAN<br>in: -<br>out: Normal:VECTOR, True Normal:VECTOR
+- **GeometryNodeInputPosition** «Position»<br>in: -<br>out: Position:VECTOR
+- **GeometryNodeInputSceneTime** «Scene Time»<br>in: -<br>out: Seconds:VALUE=0, Frame:VALUE=0
+- **GeometryNodeInputSplineCyclic** «Is Spline Cyclic»<br>in: -<br>out: Cyclic:BOOLEAN=False
+- **GeometryNodeInputTangent** «Curve Tangent»<br>in: -<br>out: Tangent:VECTOR
+- **GeometryNodeInstanceOnPoints** «Instance on Points»<br>in: Points:GEOMETRY, Selection:BOOLEAN=True, Instance:GEOMETRY, Pick Instance:BOOLEAN=False, Instance Index:INT=0, Rotation:ROTATION, Scale:VECTOR<br>out: Instances:GEOMETRY
+- **GeometryNodeJoinGeometry** «Join Geometry»<br>in: Geometry:GEOMETRY<br>out: Geometry:GEOMETRY
+- **ShaderNodeMapRange** «Map Range» · props: clamp:BOOLEAN; interpolation_type=LINEAR/STEPPED/SMOOTHSTEP/SMOOTHERSTEP; data_type=FLOAT/FLOAT_VECTOR<br>in: Value:VALUE=1, From Min:VALUE=0, From Max:VALUE=1, To Min:VALUE=0, To Max:VALUE=1, ~Steps:VALUE=4, ~Vector:VECTOR, ~From Min[From_Min_FLOAT3]:VECTOR, ~From Max[From_Max_FLOAT3]:VECTOR, ~To Min[To_Min_FLOAT3]:VECTOR, ~To Max[To_Max_FLOAT3]:VECTOR, ~Steps[Steps_FLOAT3]:VECTOR<br>out: Result:VALUE=0, ~Vector:VECTOR
+- **ShaderNodeMath** «Math» · props: operation=ADD/SUBTRACT/MULTIPLY/DIVIDE/MULTIPLY_ADD/POWER/LOGARITHM/SQRT/INVERSE_SQRT/ABSOLUTE/EXPONENT/MINIMUM/MAXIMUM/LESS_THAN/GREATER_THAN/SIGN/CO…; use_clamp:BOOLEAN<br>in: Value:VALUE=0.5, Value[Value_001]:VALUE=0.5, ~Value[Value_002]:VALUE=0.5<br>out: Value:VALUE=0
+- **GeometryNodeMergeByDistance** «Merge by Distance»<br>in: Geometry:GEOMETRY, Selection:BOOLEAN=True, Mode:MENU=All, Distance:VALUE=0.001<br>out: Geometry:GEOMETRY
+- **GeometryNodeMeshBoolean** «Mesh Boolean» · props: operation=INTERSECT/UNION/DIFFERENCE; solver=EXACT/FLOAT/MANIFOLD<br>in: Mesh 1:GEOMETRY, Mesh 2:GEOMETRY, ~Self Intersection:BOOLEAN=False, ~Hole Tolerant:BOOLEAN=False<br>out: Mesh:GEOMETRY, ~Intersecting Edges:BOOLEAN=False
+- **GeometryNodeMeshCone** «Cone» · props: fill_type=NONE/NGON/TRIANGLE_FAN<br>in: Vertices:INT=32, Side Segments:INT=1, Fill Segments:INT=1, Radius Top:VALUE=0, Radius Bottom:VALUE=1, Depth:VALUE=2<br>out: Mesh:GEOMETRY, Top:BOOLEAN=False, Bottom:BOOLEAN=False, Side:BOOLEAN=False, UV Map:VECTOR
+- **GeometryNodeMeshCube** «Cube»<br>in: Size:VECTOR, Vertices X:INT=2, Vertices Y:INT=2, Vertices Z:INT=2<br>out: Mesh:GEOMETRY, UV Map:VECTOR
+- **GeometryNodeMeshCylinder** «Cylinder» · props: fill_type=NONE/NGON/TRIANGLE_FAN<br>in: Vertices:INT=32, Side Segments:INT=1, Fill Segments:INT=1, Radius:VALUE=1, Depth:VALUE=2<br>out: Mesh:GEOMETRY, Top:BOOLEAN=False, Side:BOOLEAN=False, Bottom:BOOLEAN=False, UV Map:VECTOR
+- **GeometryNodeMeshGrid** «Grid»<br>in: Size X:VALUE=1, Size Y:VALUE=1, Vertices X:INT=3, Vertices Y:INT=3<br>out: Mesh:GEOMETRY, UV Map:VECTOR
+- **GeometryNodeMeshIcoSphere** «Ico Sphere»<br>in: Radius:VALUE=1, Subdivisions:INT=1<br>out: Mesh:GEOMETRY, UV Map:VECTOR
+- **GeometryNodeMeshToCurve** «Mesh to Curve» · props: mode=EDGES/FACES<br>in: Mesh:GEOMETRY, Selection:BOOLEAN=True<br>out: Curve:GEOMETRY
+- **GeometryNodeMeshToSDFGrid** «Mesh to SDF Grid»<br>in: Mesh:GEOMETRY, Voxel Size:VALUE=0.3, Band Width:INT=3<br>out: SDF Grid:VALUE=0
+- **ShaderNodeMix** «Mix» · props: data_type=FLOAT/VECTOR/RGBA/ROTATION; factor_mode=UNIFORM/NON_UNIFORM; blend_type=MIX/DARKEN/MULTIPLY/BURN/LIGHTEN/SCREEN/DODGE/ADD/OVERLAY/SOFT_LIGHT/LINEAR_LIGHT/DIFFERENCE/EXCLUSION/SUBTRACT/DIVIDE/HUE/SATURATION/COLOR…; clamp_factor:BOOLEAN; clamp_result:BOOLEAN<br>in: Factor[Factor_Float]:VALUE=1, ~Factor[Factor_Vector]:VECTOR, A[A_Float]:VALUE=0, B[B_Float]:VALUE=0, ~A[A_Vector]:VECTOR, ~B[B_Vector]:VECTOR, ~A[A_Color]:RGBA, ~B[B_Color]:RGBA, ~A[A_Rotation]:ROTATION, ~B[B_Rotation]:ROTATION<br>out: Result[Result_Float]:VALUE=0, ~Result[Result_Vector]:VECTOR, ~Result[Result_Color]:RGBA, ~Result[Result_Rotation]:ROTATION
+- **GeometryNodeObjectInfo** «Object Info» · props: transform_space=ORIGINAL/RELATIVE<br>in: Object:OBJECT, As Instance:BOOLEAN=False<br>out: Transform:MATRIX, Location:VECTOR, Rotation:ROTATION, Scale:VECTOR, Geometry:GEOMETRY
+- **GeometryNodeOffsetCornerInFace** «Offset Corner in Face»<br>in: Corner Index:INT=0, Offset:INT=0<br>out: Corner Index:INT=0
+- **GeometryNodeOffsetPointInCurve** «Offset Point in Curve»<br>in: Point Index:INT=0, Offset:INT=0<br>out: Is Valid Offset:BOOLEAN=False, Point Index:INT=0
+- **GeometryNodePoints** «Points»<br>in: Count:INT=1, Position:VECTOR, Radius:VALUE=0.1<br>out: Points[Geometry]:GEOMETRY
+- **GeometryNodePointsToCurves** «Points to Curves»<br>in: Points:GEOMETRY, Curve Group ID:INT=0, Weight:VALUE=0<br>out: Curves:GEOMETRY
+- **GeometryNodeProximity** «Geometry Proximity» · props: target_element=POINTS/EDGES/FACES<br>in: Geometry[Target]:GEOMETRY, Group ID:INT=0, Sample Position[Source Position]:VECTOR, Sample Group ID:INT=0<br>out: Position:VECTOR, Distance:VALUE=0, Is Valid:BOOLEAN=False
+- **FunctionNodeRandomValue** «Random Value» · props: data_type=FLOAT/INT/BOOLEAN/FLOAT_VECTOR<br>in: Min:VALUE=0, Max:VALUE=1, ID:INT=0, Seed:INT=0<br>out: Value:VALUE=0
+- **GeometryNodeRaycast** «Raycast» · props: data_type=FLOAT/INT/BOOLEAN/FLOAT_VECTOR/FLOAT_COLOR/QUATERNION/FLOAT4X4<br>in: Target Geometry:GEOMETRY, Attribute:VALUE=0, Interpolation:MENU=Interpolated, Source Position:VECTOR, Ray Direction:VECTOR, Ray Length:VALUE=100<br>out: Is Hit:BOOLEAN=False, Hit Position:VECTOR, Hit Normal:VECTOR, Hit Distance:VALUE=0, Attribute:VALUE=0
+- **GeometryNodeRealizeInstances** «Realize Instances» · props: realize_to_point_domain:BOOLEAN<br>in: Geometry:GEOMETRY, Selection:BOOLEAN=True, Realize All:BOOLEAN=True, Depth:INT=0, Preserve Normals:BOOLEAN=False<br>out: Geometry:GEOMETRY
+- **GeometryNodeRemoveAttribute** «Remove Named Attribute»<br>in: Geometry:GEOMETRY, Pattern Mode:MENU=Exact, Name:STRING=<br>out: Geometry:GEOMETRY
+- **GeometryNodeRepeatInput** «Repeat Input»<br>in: Iterations:INT=1, [__extend__]:CUSTOM<br>out: Iteration:INT=0, [__extend__]:CUSTOM
+- **GeometryNodeRepeatOutput** «Repeat Output» · props: active_index:INT; active_item:POINTER; inspection_index:INT<br>in: Geometry[Item_0]:GEOMETRY, [__extend__]:CUSTOM<br>out: Geometry[Item_0]:GEOMETRY, [__extend__]:CUSTOM
+- **GeometryNodeResampleCurve** «Resample Curve» · props: keep_last_segment:BOOLEAN<br>in: Curve:GEOMETRY, Selection:BOOLEAN=True, Mode:MENU=Count, Count:INT=10, Length:VALUE=0.1<br>out: Curve:GEOMETRY
+- **FunctionNodeRotateRotation** «Rotate Rotation» · props: rotation_space=GLOBAL/LOCAL<br>in: Rotation:ROTATION, Rotate By:ROTATION<br>out: Rotation:ROTATION
+- **FunctionNodeRotateVector** «Rotate Vector»<br>in: Vector:VECTOR, Rotation:ROTATION<br>out: Vector:VECTOR
+- **GeometryNodeSDFGridOffset** «SDF Grid Offset»<br>in: Grid:VALUE=0, Distance:VALUE=0.1<br>out: Grid:VALUE=0
+- **GeometryNodeSampleIndex** «Sample Index» · props: data_type=FLOAT/INT/BOOLEAN/FLOAT_VECTOR/FLOAT_COLOR/QUATERNION/FLOAT4X4; domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER; clamp:BOOLEAN<br>in: Geometry:GEOMETRY, Value:VALUE=0, Index:INT=0<br>out: Value:VALUE=0
+- **FunctionNodeSeparateColor** «Separate Color» · props: mode=RGB/HSV/HSL<br>in: Color:RGBA<br>out: Red:VALUE=0, Green:VALUE=0, Blue:VALUE=0, Alpha:VALUE=0
+- **GeometryNodeSeparateGeometry** «Separate Geometry» · props: domain=POINT/EDGE/FACE/CURVE/INSTANCE/LAYER<br>in: Geometry:GEOMETRY, Selection:BOOLEAN=True<br>out: Selection:GEOMETRY, Inverted:GEOMETRY
+- **FunctionNodeSeparateTransform** «Separate Transform»<br>in: Transform:MATRIX<br>out: Translation:VECTOR, Rotation:ROTATION, Scale:VECTOR
+- **ShaderNodeSeparateXYZ** «Separate XYZ»<br>in: Vector:VECTOR<br>out: X:VALUE=0, Y:VALUE=0, Z:VALUE=0
+- **GeometryNodeSetCurveNormal** «Set Curve Normal»<br>in: Curve:GEOMETRY, Selection:BOOLEAN=True, Mode:MENU=Minimum Twist, Normal:VECTOR<br>out: Curve:GEOMETRY
+- **GeometryNodeSetInstanceTransform** «Set Instance Transform»<br>in: Instances:GEOMETRY, Selection:BOOLEAN=True, Transform:MATRIX<br>out: Instances:GEOMETRY
+- **GeometryNodeSetMaterial** «Set Material»<br>in: Geometry:GEOMETRY, Selection:BOOLEAN=True, Material:MATERIAL<br>out: Geometry:GEOMETRY
+- **GeometryNodeSetMeshNormal** «Set Mesh Normal» · props: mode=SHARPNESS/FREE/TANGENT_SPACE; domain=POINT/FACE/CORNER<br>in: Mesh:GEOMETRY, Remove Custom:BOOLEAN=True, Edge Sharpness:BOOLEAN=False, Face Sharpness:BOOLEAN=False<br>out: Mesh:GEOMETRY
+- **GeometryNodeSetPosition** «Set Position»<br>in: Geometry:GEOMETRY, Selection:BOOLEAN=True, Position:VECTOR, Offset:VECTOR<br>out: Geometry:GEOMETRY
+- **GeometryNodeSetShadeSmooth** «Set Shade Smooth» · props: domain=EDGE/FACE<br>in: Mesh[Geometry]:GEOMETRY, Selection:BOOLEAN=True, Shade Smooth:BOOLEAN=True<br>out: Mesh[Geometry]:GEOMETRY
+- **GeometryNodeSetSplineCyclic** «Set Spline Cyclic»<br>in: Curve[Geometry]:GEOMETRY, Selection:BOOLEAN=True, Cyclic:BOOLEAN=False<br>out: Curve[Geometry]:GEOMETRY
+- **GeometryNodeSimulationInput** «Simulation Input»<br>in: -<br>out: Delta Time:VALUE=0
+- **GeometryNodeSimulationOutput** «Simulation Output» · props: active_index:INT; active_item:POINTER<br>in: Skip:BOOLEAN=False, Geometry[Item_0]:GEOMETRY, [__extend__]:CUSTOM<br>out: Geometry[Item_0]:GEOMETRY, [__extend__]:CUSTOM
+- **GeometryNodeSplineLength** «Spline Length»<br>in: -<br>out: Length:VALUE=0, Point Count:INT=0
+- **GeometryNodeSplineParameter** «Spline Parameter»<br>in: -<br>out: Factor:VALUE=0, Length:VALUE=0, Index:INT=0
+- **GeometryNodeSplitEdges** «Split Edges»<br>in: Mesh:GEOMETRY, Selection:BOOLEAN=True<br>out: Mesh:GEOMETRY
+- **GeometryNodeStoreNamedAttribute** «Store Named Attribute» · props: data_type=FLOAT/INT/BOOLEAN/FLOAT_VECTOR/FLOAT_COLOR/QUATERNION/FLOAT4X4/INT8/FLOAT2/FLOAT4/BYTE_COLOR; domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER<br>in: Geometry:GEOMETRY, Selection:BOOLEAN=True, Name:STRING=, Value:VALUE=0<br>out: Geometry:GEOMETRY
+- **GeometryNodeSubdivideCurve** «Subdivide Curve»<br>in: Curve:GEOMETRY, Cuts:INT=1<br>out: Curve:GEOMETRY
+- **GeometryNodeSubdivideMesh** «Subdivide Mesh»<br>in: Mesh:GEOMETRY, Level:INT=1<br>out: Mesh:GEOMETRY
+- **GeometryNodeSwitch** «Switch» · props: input_type=FLOAT/INT/BOOLEAN/VECTOR/RGBA/ROTATION/MATRIX/STRING/MENU/OBJECT/IMAGE/GEOMETRY/COLLECTION/MATERIAL/BUNDLE/CLOSURE/FONT/SOUND<br>in: Switch:BOOLEAN=False, False:VALUE=0, True:VALUE=0<br>out: Output:VALUE=0
+- **ShaderNodeTexNoise** «Noise Texture» · props: noise_dimensions=1D/2D/3D/4D; noise_type=MULTIFRACTAL/RIDGED_MULTIFRACTAL/HYBRID_MULTIFRACTAL/FBM/HETERO_TERRAIN; normalize:BOOLEAN<br>in: Vector:VECTOR, ~W:VALUE=0, Scale:VALUE=5, Detail:VALUE=2, Roughness:VALUE=0.5, Lacunarity:VALUE=2, ~Offset:VALUE=0, ~Gain:VALUE=1, Distortion:VALUE=0<br>out: Factor[Fac]:VALUE=0, Color:RGBA
+- **ShaderNodeTexVoronoi** «Voronoi Texture» · props: voronoi_dimensions=1D/2D/3D/4D; distance=EUCLIDEAN/MANHATTAN/CHEBYCHEV/MINKOWSKI; feature=F1/F2/SMOOTH_F1/DISTANCE_TO_EDGE/N_SPHERE_RADIUS; normalize:BOOLEAN<br>in: Vector:VECTOR, ~W:VALUE=0, Scale:VALUE=5, Detail:VALUE=0, Roughness:VALUE=0.5, Lacunarity:VALUE=2, ~Smoothness:VALUE=1, ~Exponent:VALUE=0.5, Randomness:VALUE=1<br>out: Distance:VALUE=0, Color:RGBA, Position:VECTOR, ~W:VALUE=0, ~Radius:VALUE=0
+- **GeometryNodeTransform** «Transform Geometry»<br>in: Geometry:GEOMETRY, Mode:MENU=Components, Translation:VECTOR, Rotation:ROTATION, Scale:VECTOR, Transform:MATRIX<br>out: Geometry:GEOMETRY
+- **FunctionNodeTransformPoint** «Transform Point»<br>in: Vector:VECTOR, Transform:MATRIX<br>out: Vector:VECTOR
+- **GeometryNodeTranslateInstances** «Translate Instances»<br>in: Instances:GEOMETRY, Selection:BOOLEAN=True, Translation:VECTOR, Local Space:BOOLEAN=True<br>out: Instances:GEOMETRY
+- **ShaderNodeVectorMath** «Vector Math» · props: operation=ADD/SUBTRACT/MULTIPLY/DIVIDE/MULTIPLY_ADD/CROSS_PRODUCT/PROJECT/REFLECT/REFRACT/FACEFORWARD/DOT_PRODUCT/DISTANCE/LENGTH/SCALE/NORMALIZE/ABSO…<br>in: Vector:VECTOR, Vector[Vector_001]:VECTOR, ~Vector[Vector_002]:VECTOR, ~Scale:VALUE=1<br>out: Vector:VECTOR, ~Value:VALUE=0
+- **GeometryNodeVertexOfCorner** «Vertex of Corner»<br>in: Corner Index:INT=0<br>out: Vertex Index:INT=0
+- **GeometryNodeVolumeCube** «Volume Cube»<br>in: Density:VALUE=1, Background:VALUE=0, Min:VECTOR, Max:VECTOR, Resolution X:INT=32, Resolution Y:INT=32, Resolution Z:INT=32<br>out: Volume:GEOMETRY
+- **GeometryNodeVolumeToMesh** «Volume to Mesh»<br>in: Volume:GEOMETRY, Resolution Mode:MENU=Grid, Voxel Size:VALUE=0.3, Voxel Amount:VALUE=64, Threshold:VALUE=0.1, Adaptivity:VALUE=0<br>out: Mesh:GEOMETRY
+- **GeometryNodeWarning** «Warning» · props: warning_type=ERROR/WARNING/INFO<br>in: Show:BOOLEAN=True, Message:STRING=<br>out: Show:BOOLEAN=False

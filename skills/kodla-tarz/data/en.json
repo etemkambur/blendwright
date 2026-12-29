@@ -1,0 +1,2669 @@
+{
+ "1": {
+  "name": "Low-Poly (Flat Shaded)",
+  "family": "Stylized 3D Game and Character Looks",
+  "line": "Few large faces are left visible, each face is a single flat colour, and form is told by the tonal difference of the faces under light instead of by texture.",
+  "must": [
+   "Every face is one flat colour and its border is visible.",
+   "A simple silhouette that reads from far away; detail comes from big width and height differences (2.1x hip/waist), not from face count.",
+   "Colour also shifts in shadow: #FFBB8A → #7E495D."
+  ],
+  "breakers": [
+   "Leaving `Shade Smooth` or `Smooth by Angle` on: faces melt and the model looks like an unfinished draft.",
+   "Reducing a high-detail model with `Decimate`: triangles scatter randomly and the strip and joint layout breaks.",
+   "Pushing shadow to black or zeroing the world light: faces in shadow merge and the form is lost."
+  ],
+  "alias": [
+   "flat shaded",
+   "faceted",
+   "A Short Hike"
+  ]
+ },
+ "2": {
+  "name": "Hand-Painted 3D",
+  "family": "Stylized 3D Game and Character Looks",
+  "line": "A low-to-mid poly 3D game style where light, shadow, wear and material separation are brush-painted directly into the 2D colour (diffuse/albedo) texture instead of a real-time shader.",
+  "must": [
+   "Light, shadow, ambient occlusion (AO) and material wear are brush-painted straight into the 2D colour texture (diffuse) instead of the engine shader.",
+   "A top-to-bottom value gradient, and in skin/surface shadows a colour shift toward warm or ambient tones instead of pure black.",
+   "Readability without outlines, through thick bevelled silhouettes and painted bright edge highlights."
+  ],
+  "breakers": [
+   "Breaking the painted feel by adding high metallic/mirror gloss and sharp real-time PBR normal/pore maps.",
+   "Reducing shadows to plain black and neglecting hue shifting and the top-to-bottom value gradient.",
+   "Adding a black 2D outline, or breaking up the main silhouette with fine, scattered, high-poly realistic detail."
+  ],
+  "alias": [
+   "diffuse painted",
+   "handpainted texture",
+   "World of Warcraft"
+  ]
+ },
+ "3": {
+  "name": "Stylized PBR",
+  "family": "Stylized 3D Game and Character Looks",
+  "line": "Exaggerated, simplified forms combined with outline-free 3D surfaces that react to realistic light according to their material (metal shines, cloth stays matte).",
+  "must": [
+   "Materials react to light differently; the brightness range of metal is about twice that of matte (91 vs 47).",
+   "Form is simple and exaggerated; hard parts have thick bevelled edges.",
+   "No outlines; shadow is smooth and shifts to warm on skin and to blue on outdoor ground."
+  ],
+  "breakers": [
+   "Giving every part the same gloss: everything looks like plastic and drifts toward style 11 (toyetic).",
+   "Adding pores, fine fibres and evenly spread scratches: it drifts toward style 6 (semi-realistic).",
+   "Making shadow black or just a darker base colour: skin looks dirty and the ground lifeless."
+  ],
+  "alias": [
+   "physically based",
+   "Fortnite",
+   "stylised 3D"
+  ]
+ },
+ "4": {
+  "name": "Cel-Shaded / Toon",
+  "family": "Cel-Shading and Western 2D Animation",
+  "line": "Sharp light-shadow steps and a clear outline are used instead of soft shading transitions.",
+  "must": [
+   "Sharp light-shadow steps and a clear outline.",
+   "Saturated, coloured shadow: on skin from #FFBE7E to #C78152.",
+   "Flat colour areas: detail is given by lines and colour patches, not by texture."
+  ],
+  "breakers": [
+   "Softening the shadow border: it turns into ordinary stylized 3D.",
+   "Darkening shadow with black: skin looks dirty and grey.",
+   "Putting realistic texture or shiny metal on a flat-coloured model."
+  ],
+  "alias": [
+   "cel shading",
+   "toon shader",
+   "Wind Waker"
+  ]
+ },
+ "5": {
+  "name": "Painterly / 2.5D Hybrid",
+  "family": "Painterly, Canvas and Storybook Illustration",
+  "line": "Brush strokes, painted light and painted shadow are worked into the texture of the 3D model; the model turns but its surface looks like an oil painting.",
+  "must": [
+   "Shadow is a paint patch with one sharp edge and one dissolving edge.",
+   "Skin shadow gains saturation as it darkens: from #D7B9AF to #6F3622.",
+   "Warm and cool rim lights face each other on the same figure."
+  ],
+  "breakers": [
+   "Using photo texture or repeating noise: the brush feel is lost and it drifts toward style 6.",
+   "Making all shadow a soft transition: the surface turns to plastic.",
+   "Stamping the brush mark at the same size and direction everywhere: it looks like a filter, not a painting."
+  ],
+  "alias": [
+   "painterly",
+   "brush strokes",
+   "oil painted 3D"
+  ]
+ },
+ "6": {
+  "name": "Semi-Realistic",
+  "family": "Stylized 3D Game and Character Looks",
+  "line": "Anatomy, scale and architecture stay close to reality; facial detail, texture noise and colour transitions are deliberately simplified for readability.",
+  "must": [
+   "Body and space are at real size; shoulders are 2.0 head lengths, the exaggeration is in the eyes (0.28).",
+   "Shadow is smooth and shifts to red on skin and to purple outdoors.",
+   "Material behaves like the real thing but there are no pores or noise."
+  ],
+  "breakers": [
+   "Enlarging the shoulders, hands or head: it drifts toward style 3.",
+   "Adding pores, hairs and fine dirt: it drifts toward plain realism and the face can look eerie.",
+   "Making darks neutral black: the purple-navy depth is lost."
+  ],
+  "alias": [
+   "semi realistic",
+   "grounded stylised"
+  ]
+ },
+ "7": {
+  "name": "Voxel & Pixel-3D",
+  "family": "Pixel, Voxel and Low-Resolution Retro",
+  "line": "Everything is built from equal-sized cubes (voxels), or a low-pixel texture is wrapped unfiltered; the cube stair-step gives the form and a small palette gives the colour.",
+  "must": [
+   "One fixed cube size; every measurement is an exact multiple of the cube (63 cubes tall, 11 cubes of head).",
+   "One flat colour per cube, small palette, unfiltered borders.",
+   "Realistic light on simple cubes, darkening in corners: #D15E57 → #441908."
+  ],
+  "breakers": [
+   "Scaling cubes differently from part to part: the grid breaks and the model becomes a pile of toy blocks.",
+   "Putting a line or a clear edge bevel around every cube: the eye sees the grid instead of the form.",
+   "Leaving the texture on bilinear filtering or setting the surface to `Shade Smooth`: the cube border blurs."
+  ],
+  "alias": [
+   "voxel",
+   "cubes",
+   "Minecraft",
+   "MagicaVoxel"
+  ]
+ },
+ "8": {
+  "name": "Retro PS1-N64 Aesthetic",
+  "family": "Pixel, Voxel and Low-Resolution Retro",
+  "line": "A deliberate imitation of 1990s console limits with angular low poly, jittering vertices, warping textures and unfiltered pixelated textures.",
+  "must": [
+   "A picture upscaled from a small resolution with stair-stepped edges (pixel 2-4.62 px).",
+   "Unfiltered, chunky-pixel textures; detail is in the texture, not the model.",
+   "Angular low poly and vertices that jitter in motion."
+  ],
+  "breakers": [
+   "Rendering at full resolution with anti-aliased edges: it drifts toward style 1 (low-poly).",
+   "Adding roughness and normal maps: light is computed per pixel instead of per vertex and the era feel is gone.",
+   "Fitting all textures to the same pixel size: it looks like style 7 (voxel and pixel-3D)."
+  ],
+  "alias": [
+   "PS1",
+   "N64",
+   "PSX",
+   "retro 3D"
+  ]
+ },
+ "9": {
+  "name": "Digital Clay and Miniature Diorama",
+  "family": "Physical Materials, Craft, Models and Puppets",
+  "line": "A computer-built scale model with soft rounded edges, matte dough surface, toy scale and warm studio light.",
+  "must": [
+   "A hand-pressed surface: fingerprints and dents break up the highlight (roughness 7.2-8.9).",
+   "No sharp corners at all, and parts fused without seams.",
+   "Toy scale and warm studio light."
+  ],
+  "breakers": [
+   "A smooth surface with a single solid white highlight: it drifts toward style 11 (toy).",
+   "Putting neat seam lines or screws between parts: it becomes a moulded product, not clay.",
+   "Spreading the bumps evenly everywhere: it looks like orange peel, not hand marks."
+  ],
+  "alias": [
+   "clay",
+   "miniature",
+   "diorama",
+   "plasticine",
+   "cozy",
+   "cosy"
+  ]
+ },
+ "10": {
+  "name": "Chibi / Super Deformed",
+  "family": "Stylized 3D Game and Character Looks",
+  "line": "The head is almost half the height, body and limbs are round and short, and emotion reads from the face even on a small screen.",
+  "must": [
+   "Height is 2.2 heads and the head is wider than the body.",
+   "Jointless limbs with round ends and nearly fingerless hands.",
+   "Shadow does not darken but shifts warm; on Isabelle the mean brightness is 96.4."
+  ],
+  "breakers": [
+   "Just putting a big head on a normal body: unless hands, feet and neck are also rounded and shortened it looks like a baby.",
+   "Pulling shadow to grey or black: the clean colour gets dirty.",
+   "Modelling a nose bridge, eye socket and lips on the face: they do not read at small size."
+  ],
+  "alias": [
+   "chibi",
+   "super deformed",
+   "Animal Crossing",
+   "cozy",
+   "cosy"
+  ]
+ },
+ "11": {
+  "name": "Toyetic Glossy Plastic",
+  "family": "Stylized 3D Game and Character Looks",
+  "line": "Injection-moulded plastic gloss, safe rounded edges, modular parts with visible joints and shop-window figure colours.",
+  "must": [
+   "Smooth plastic with an unbroken highlight band.",
+   "Separate parts with visible joints and seams (seam is 2.7% of the part width).",
+   "Rounded safe edges and one saturated colour per part."
+  ],
+  "breakers": [
+   "Putting dents, fingerprints or noise on the surface: it drifts toward style 9 (digital clay).",
+   "Fusing the parts: it becomes a soft character like style 115 (Supercell), not a toy.",
+   "Giving it no light to reflect: the plastic stays matte and grey."
+  ],
+  "alias": [
+   "toy",
+   "glossy plastic",
+   "figurine"
+  ]
+ },
+ "12": {
+  "name": "Expressionist Oil / Impasto",
+  "family": "Painterly, Canvas and Storybook Illustration",
+  "line": "Thick, rough oil strokes over an isometric 3D space, a faded Eastern Bloc palette and an abstract portrait language that reflects state of mind.",
+  "must": [
+   "Thick, rough oil paint strokes.",
+   "Faded, dirty palette with vivid colour in only one place.",
+   "A distorted portrait that tells a state of mind."
+  ],
+  "breakers": [
+   "Slapping an oil paint filter on a photo: strokes end up the same size everywhere and the form is lost.",
+   "Painting the face smooth and pretty: it drifts toward style 117 or a classical portrait.",
+   "Giving every object vivid colour: it drifts toward the luminous air of style 13 (impressionist)."
+  ],
+  "alias": [
+   "impasto",
+   "expressionist oil",
+   "Disco Elysium"
+  ]
+ },
+ "13": {
+  "name": "Impressionist 3D Brushwork",
+  "family": "Painterly, Canvas and Storybook Illustration",
+  "line": "The whole 3D scene is broken into short, shimmering brush strokes; form is read from separate colours side by side that mix at a distance.",
+  "must": [
+   "Short, shimmering strokes everywhere in the scene.",
+   "On figures the stroke is small relative to the head: length 0.022-0.076 head.",
+   "Contrasting colours side by side without mixing, and coloured shadow."
+  ],
+  "breakers": [
+   "Enlarging the stroke: as its length nears half a head it drifts toward style 12 (expressionist).",
+   "Laying strokes in one colour with only tonal differences: it looks like an oil filter and colour does not mix at a distance.",
+   "Turning all strokes the same way: form is lost and the surface looks rain-streaked."
+  ],
+  "alias": [
+   "impressionism",
+   "broken colour",
+   "brush flow"
+  ]
+ },
+ "14": {
+  "name": "Watercolor & Gouache",
+  "family": "Painterly, Canvas and Storybook Illustration",
+  "line": "Transparent washes overlap on paper; light is not painted, the paper is left blank, and shadow is a thin layer that lets the colour below show.",
+  "must": [
+   "Warm paper left blank: light, sparkle and the object margin stay around #FFF7EA.",
+   "Transparent shadow that shows the colour below; in Ernest a single blue #D2E3EB is enough for everything.",
+   "Tone wandering within one wash, and a ragged, hard edge."
+  ],
+  "breakers": [
+   "Darkening shadow with grey or black: transparency is lost and the painting gets dirty.",
+   "Painting the paper from edge to edge: with no gaps left it drifts toward the opaque gouache of style 91.",
+   "Drawing a thick dark ring around every wash: the real edge difference is only 19% of the wash difference, more looks like a stock filter."
+  ],
+  "alias": [
+   "watercolor",
+   "watercolour",
+   "gouache",
+   "Dordogne",
+   "cozy",
+   "cosy"
+  ]
+ },
+ "15": {
+  "name": "Rubber Hose (1930s Cartoon)",
+  "family": "Cel-Shading and Western 2D Animation",
+  "line": "A figure with jointless hose arms and legs, white gloves, flat paint and thick outlines, over a hand-painted watercolour background with film grain.",
+  "must": [
+   "Jointless hose arms and legs of even thickness (0.93).",
+   "White gloves, big shoes and a black pupil with a triangular notch.",
+   "The flat-painted figure and the pale watercolour background look like separate worlds."
+  ],
+  "breakers": [
+   "Adding elbows and knees: the figure drifts toward style 111 (classic Disney).",
+   "Giving the figure shading or rim light: the cel paint feel is gone.",
+   "Making the background as saturated and black-outlined as the figure: the character gets lost in the scene."
+  ],
+  "alias": [
+   "rubber hose",
+   "1930s cartoon",
+   "Cuphead"
+  ]
+ },
+ "16": {
+  "name": "Comic Book / Cross-Hatching & Halftone",
+  "family": "Comics, Ink, Sketch and Print",
+  "line": "Thick black ink lines, shadow given by hatching and the dots of a printed magazine (halftone).",
+  "must": [
+   "Black inner lines of varying width: thick places (0.40%) are three times the outer line (0.13%).",
+   "Tapered hatching strokes over shadow that follow the form.",
+   "High contrast: 87.5/100; a quarter of the area is black."
+  ],
+  "breakers": [
+   "Adding only an outline and leaving the inside empty: it drifts toward flat cel shading.",
+   "Drawing every line the same width: it looks like a technical drawing, not ink.",
+   "Filling all shadow with one black block: it drifts toward style 17 (Mignola)."
+  ],
+  "alias": [
+   "comic book",
+   "halftone",
+   "cross hatching",
+   "Spider-Verse"
+  ]
+ },
+ "17": {
+  "name": "Heavy Ink Gothic Comic (Mignola School)",
+  "family": "Comics, Ink, Sketch and Print",
+  "line": "A gothic comic style where sharp-edged pure black ink shadow blocks cover 52-67% of full-scene panels, with angular anatomy, varying-width outlines and low saturation.",
+  "must": [
+   "Knife-sharp, single-step pure black ink shadow blocks that swallow 52-67% of full scenes.",
+   "Varying-width black ink outline on angular, broken-plane (polygonal) anatomy and architecture (outer line about 0.57% of figure height).",
+   "A single focused bone/red/blue accent inside a gothic palette of low saturation (HSV S 25.6) and very low mean brightness (HSV V 15.6)."
+  ],
+  "breakers": [
+   "Melting the pure black ink blocks with strong ambient fill or greyed soft shadows.",
+   "Filling in dense cross-hatching or printed halftone texture and turning Mignola's spare black-block economy into comic style 16.",
+   "Using a highly saturated multicolour palette everywhere and round, soft anatomical lines."
+  ],
+  "alias": [
+   "Mignola",
+   "Hellboy",
+   "Darkest Dungeon",
+   "gothic comic"
+  ]
+ },
+ "18": {
+  "name": "Ligne Claire / Clear Line",
+  "family": "Comics, Ink, Sketch and Print",
+  "line": "Thin, crisp outlines of equal width everywhere and flat colour areas with no hatching or grime; the language of Franco-Belgian comics.",
+  "must": [
+   "Thin, crisp outline of equal width everywhere.",
+   "Flat colour without hatching; shadow, if any, is a single sharp patch (#D6FE3E and #86A138).",
+   "A large empty area and a saturated subject on a pale ground."
+  ],
+  "breakers": [
+   "Varying the line width: it drifts toward style 4 or 16.",
+   "Building shadow with hatching or black patches.",
+   "Putting brush texture or soft gradients on the surface: the line loses its strength."
+  ],
+  "alias": [
+   "ligne claire",
+   "clear line",
+   "Tintin"
+  ]
+ },
+ "19": {
+  "name": "Sumi-e and Ukiyo-e (Ink Painting and Woodblock Print)",
+  "family": "Comics, Ink, Sketch and Print",
+  "line": "Varying brush pressure, ink spread, paper texture, a limited print palette and wide empty space.",
+  "must": [
+   "Brush line of varying width: thick on clothing, thin on the face (0.53% and 0.15%).",
+   "Unshaded flat colour and a limited print palette.",
+   "Paper left blank: wide negative space."
+  ],
+  "breakers": [
+   "Putting soft shading on face or cloth: it looks like digital painting, not a print.",
+   "Using pure white and pure black: paper should be #F5D9BC, ink #655C57.",
+   "Drawing every line at equal width: it drifts toward style 18 (ligne claire)."
+  ],
+  "alias": [
+   "sumi-e",
+   "ukiyo-e",
+   "woodblock",
+   "Japanese ink"
+  ]
+ },
+ "20": {
+  "name": "Sketch & Doodle",
+  "family": "Comics, Ink, Sketch and Print",
+  "line": "Raw line that looks drawn in a notebook with pencil or ballpoint, corrections not erased, and jittering (boil) when it moves.",
+  "must": [
+   "Overlapping edge lines left unerased.",
+   "Unevenly spaced, one-direction hatching and wide blank paper.",
+   "Raw line that boils in motion."
+  ],
+  "breakers": [
+   "Drawing the line as one clean vector: it drifts toward style 18 (ligne claire).",
+   "Making hatching evenly spaced and clipped at the edge: it drifts toward style 22 (engraving).",
+   "Painting or hatching the whole surface: the paper disappears and it approaches style 21."
+  ],
+  "alias": [
+   "sketch",
+   "doodle",
+   "pencil boil"
+  ]
+ },
+ "21": {
+  "name": "Hand-Penciled 3D",
+  "family": "Comics, Ink, Sketch and Print",
+  "line": "Grey textures drawn and hatched with pencil on paper, wrapped onto a low-poly 3D model; no digital line filter.",
+  "must": [
+   "Real pencil texture wrapped onto the model, with no digital filter.",
+   "Hatching keeps its own direction on every face: -26° and 38° in the same frame.",
+   "Near-monochrome graphite: in Mundaun between #0D0D0B and #A99F84."
+  ],
+  "breakers": [
+   "Sticking the hatching to the screen: when the camera turns the lines slide over the surface and look like a filter.",
+   "Evenly spaced lines of equal width: it turns into the print hatching of style 16 (comic book / cross-hatching).",
+   "Adding gloss and normal maps to the texture: the paper feel goes and it becomes painted plastic."
+  ],
+  "alias": [
+   "pencil 3D",
+   "graphite",
+   "Mundaun"
+  ]
+ },
+ "22": {
+  "name": "Stippling & Etching",
+  "family": "Comics, Ink, Sketch and Print",
+  "line": "An image like 19th century botany and anatomy books, where all tone and volume are built from thousands of fine ink dots and hatch lines.",
+  "must": [
+   "All tone comes from separate dots and lines, with no grey paint in between.",
+   "Lines that wrap around the form and thicken in shadow.",
+   "One ink and one paper colour (#0A0703 and #F4DFC9)."
+  ],
+  "breakers": [
+   "Drawing an outline and hatching inside it: it drifts toward style 16 (comic book).",
+   "Sticking hatching on like a flat screen pattern regardless of form: the volume is lost.",
+   "Arranging dots on a square grid: it becomes the pixel pattern of style 57 (1-bit and dithering)."
+  ],
+  "alias": [
+   "stippling",
+   "etching",
+   "engraving",
+   "botanical plate"
+  ]
+ },
+ "23": {
+  "name": "Lithograph",
+  "family": "Comics, Ink, Sketch and Print",
+  "line": "Grainy black-and-white greys softer than pencil, an optical illusion language that revives Escher's impossible architecture prints.",
+  "must": [
+   "Continuous grey that comes from irregular crayon grain merging and separating.",
+   "A colourless palette: warm dark grey ink (#1F1E1B) and off-white paper (#EEE4DB).",
+   "One broken rule inside regular architecture: two different up directions."
+  ],
+  "breakers": [
+   "Sprinkling grain on top as a separate layer like film grain: tone does not come from the grain and it looks like a black-and-white photo.",
+   "Building the grey from separate dots or neat hatching: it drifts toward style 22.",
+   "Jumbling the impossible space randomly: unless the geometry stays clean the illusion does not work."
+  ],
+  "alias": [
+   "lithograph",
+   "Escher",
+   "impossible architecture"
+  ]
+ },
+ "24": {
+  "name": "Medieval Manuscript & Woodcut",
+  "family": "Comics, Ink, Sketch and Print",
+  "line": "A line language that recreates 15th-16th century manuscript miniatures, the flat perspective-free composition of the period and woodblock print texture.",
+  "must": [
+   "Shadow built with line: single direction 37%, crossed 72% ink.",
+   "Flat, frontal composition without perspective.",
+   "Yellowed paper and warm black: #37302F on #F3E4CD."
+  ],
+  "breakers": [
+   "Using grey fill or soft gradients: a woodblock cannot print halftones.",
+   "Leaving every line the same width with blunt ends: it looks like a computer hatch.",
+   "Adding vanishing-point perspective and lens blur: the page feel is gone."
+  ],
+  "alias": [
+   "woodcut",
+   "medieval manuscript",
+   "Pentiment"
+  ]
+ },
+ "25": {
+  "name": "Renaissance & Baroque Painting Collage",
+  "family": "Historical Art, Folk Art and Decorative Traditions",
+  "line": "Figures and buildings cut from 15th-17th century paintings move from their joints, and unrelated paintings stand side by side in one scene.",
+  "must": [
+   "Real oil painting volume: form without outline, passing softly from dark to light.",
+   "Rigid parts rotating at joints; the figure moves like a puppet.",
+   "Mismatched scale, light and viewing angle in the same scene, with a straight face."
+  ],
+  "breakers": [
+   "Equalising the colour and light of the pieces: the scene becomes one painting and drifts toward style 26 (rococo).",
+   "Putting a white paper margin or outline around a piece: you get the look of style 82 (bohemian surreal collage).",
+   "Prettifying the face or enlarging the eyes: the contrast between the serious portrait and the absurd situation is lost."
+  ],
+  "alias": [
+   "renaissance",
+   "baroque collage",
+   "Monty Python animation"
+  ]
+ },
+ "26": {
+  "name": "18th Century Rococo & Pastoral Painting",
+  "family": "Painterly, Canvas and Storybook Illustration",
+  "line": "A candlelit palace hall or misty garden, powder and gold tones, silk costume and an oil/gouache surface with visible brush marks.",
+  "must": [
+   "Powdery, greyed colour and a small coral-pink accent (#D47554).",
+   "Air spreading from a single opening and far planes dissolving to blue (#709585 → #A1CAB4).",
+   "Cream highlights on silk, lace frills and S curves."
+  ],
+  "breakers": [
+   "Pushing shadow to black: it drifts to the Baroque side of style 25; darkness should stay only in the framing leaves.",
+   "Drawing leaves one by one and sharply: the clumps no longer look like clouds.",
+   "Lightening pink with white: silk looks plastic; highlights should turn to cream."
+  ],
+  "alias": [
+   "rococo",
+   "pastoral painting",
+   "Fragonard"
+  ]
+ },
+ "27": {
+  "name": "Ancient Greek Pottery Painting & Relief",
+  "family": "Historical Art, Folk Art and Decorative Traditions",
+  "line": "The design of ancient Greek black- and red-figure pottery, sharp profile poses and two-dimensional frieze composition, turned into mythological action.",
+  "must": [
+   "A two-colour contrast: fired clay #DA7033 and black gloss #1F201E; no shading.",
+   "Full profile head, almond eye and a straight forehead-nose line.",
+   "Frieze: figures stand on the same ground line, closed above and below by pattern bands."
+  ],
+  "breakers": [
+   "Giving soft shading to cloth or muscle: the surface stops being ceramic and the line loses its job.",
+   "Turning the face to front or three-quarter view: it becomes a modern comic face.",
+   "Drawing a thick line of the same weight everywhere: main line, fold edge and faint line are three separate ranks."
+  ],
+  "alias": [
+   "greek pottery",
+   "black figure",
+   "red figure",
+   "frieze"
+  ]
+ },
+ "28": {
+  "name": "Eyvind Earle Style",
+  "family": "Painterly, Canvas and Storybook Illustration",
+  "line": "A sharp-cornered, layered gouache landscape in the 1950s Eyvind Earle manner: simplified tree and hill silhouettes and flat colour layers.",
+  "must": [
+   "Depth built with flat layers from dark to light (#020A18 → #BFCCD4).",
+   "Sharp vertical and horizontal masses: flat-topped rock, column trunk, pointed roof.",
+   "Regular small patterns inside a simple silhouette: slits, arcs, leaves, bark strips."
+  ],
+  "breakers": [
+   "Drawing trees with round soft cloud crowns: it drifts toward the natural air of style 91 (Ghibli gouache).",
+   "Putting black outlines on the landscape too: layers do not separate and it becomes a flat cartoon background.",
+   "Only blurring the far layer; distance is really told by the colour and tone step, edges may stay sharp."
+  ],
+  "alias": [
+   "Eyvind Earle",
+   "layered gouache",
+   "Sleeping Beauty"
+  ]
+ },
+ "29": {
+  "name": "Scandinavian Storybook & Pastel Crayon",
+  "family": "Painterly, Canvas and Storybook Illustration",
+  "line": "A calm storybook page with visible paper tooth, painted layer on layer with crayon and coloured pencil in a soft palette.",
+  "must": [
+   "Paper grain and dry pencil marks visible inside the paint.",
+   "Soft stepless shadow going from warm to cool (#D9C582 → #67775E).",
+   "Dot eyes, blush and a thin, shaky brown outline."
+  ],
+  "breakers": [
+   "Drawing a black, equal-width digital outline: it drifts toward style 18 (ligne claire).",
+   "Spreading texture as one noise layer over the whole image: grain belongs only on painted areas and follows paint density.",
+   "Adding sparkle, iris and lashes to the eye: the storybook face turns into an anime face."
+  ],
+  "alias": [
+   "storybook",
+   "crayon",
+   "colored pencil",
+   "Moomin",
+   "cozy",
+   "cosy"
+  ]
+ },
+ "30": {
+  "name": "Papercraft & Origami",
+  "family": "Physical Materials, Craft, Models and Puppets",
+  "line": "Everything is built from folded paper; form comes from flat faces, detail from fold lines, depth from the dark between overlapping sheets.",
+  "must": [
+   "Flat faces and sharp folds: tone changes only at the fold ridge (#C1C9CB → #898D90).",
+   "Visible thickness: a light cut edge and a dark line under it.",
+   "Real gaps between paper layers and shadow as dark as #02150B."
+  ],
+  "breakers": [
+   "Shading faces softly: the paper turns to plastic.",
+   "Using planes with no thickness: the edge strip disappears and the model looks like style 1 (low-poly).",
+   "Crumpling everywhere evenly: fold lines do not read and the paper looks thrown in the bin."
+  ],
+  "alias": [
+   "papercraft",
+   "origami",
+   "folded paper",
+   "Tearaway"
+  ]
+ },
+ "31": {
+  "name": "Japanese Pop-Up Book & Washi",
+  "family": "Physical Materials, Craft, Models and Puppets",
+  "line": "The landscape is built from flat plates cut from washi paper set one behind another; structures fold and open mechanically as the page turns.",
+  "must": [
+   "Flat plate with a one-directional soft shadow under it (#2A2833).",
+   "Visible washi fibre and a two-colour gradient inside a plate.",
+   "A symmetrical structure that bends at the middle and opens mechanically."
+  ],
+  "breakers": [
+   "Casting shadow equally on every edge: the plate seems to float and the book feel goes.",
+   "Filling a plate with one flat colour: it drifts toward style 67 (flat / vector).",
+   "Putting a thick light strip on the edge: it looks like cardboard and the washi thinness is lost."
+  ],
+  "alias": [
+   "pop-up book",
+   "washi",
+   "paper layers",
+   "Tengami"
+  ]
+ },
+ "32": {
+  "name": "Felt, Wool & Stitched Fabric (Stop-Motion)",
+  "family": "Physical Materials, Craft, Models and Puppets",
+  "line": "Puppets made with yarn fuzz, buttons, stitch marks and knit texture, animated in low-frame-rate stop motion.",
+  "must": [
+   "Fuzz that breaks the silhouette: no clean line on the outer edge.",
+   "Stitches or fibres big enough to read; a stitch is about 11% of head width.",
+   "Hard small parts: buttons, zips, thick stitching."
+  ],
+  "breakers": [
+   "Printing the knit as a picture on a flat surface: the edge stays smooth and it becomes a plastic toy.",
+   "Making the stitches very small: the figure looks like a person wearing a sweater and the doll scale is lost.",
+   "Giving the surface gloss: wool looks wet or like clay and drifts toward style 36 (claymation)."
+  ],
+  "alias": [
+   "felt",
+   "wool",
+   "knitted",
+   "stitched"
+  ]
+ },
+ "33": {
+  "name": "Yarn & Patchwork",
+  "family": "Physical Materials, Craft, Models and Puppets",
+  "line": "The character is hollow, made of a single curling yarn line, while the surroundings are built with zips, buttons and patch stitching.",
+  "must": [
+   "A hollow figure: the fabric behind shows through the body.",
+   "A constant-thickness cord with a readable twist: pitch is 1.4x the thickness.",
+   "A fabric world held together with stitches, buttons and zips."
+  ],
+  "breakers": [
+   "Filling the loop with colour: the figure looks like style 32 (felt) or a sticker.",
+   "Drawing the cord like a brush line that thins and thickens: the material disappears and it turns into ink.",
+   "Making shadow black and hard: the yarn does not touch the fabric and looks like hanging metal wire."
+  ],
+  "alias": [
+   "yarn",
+   "patchwork",
+   "Unravel",
+   "string character"
+  ]
+ },
+ "34": {
+  "name": "Hand-Embroidery",
+  "family": "Physical Materials, Craft, Models and Puppets",
+  "line": "Every colour of the character and scene is rows of thread laid side by side on real fabric; even the animation frames are embroidered one by one.",
+  "must": [
+   "Visible thread direction inside every colour area.",
+   "Fabric left unstitched that stands in for skin, #F5F4EF.",
+   "An outline of slanted stitches with even thickness; 0.70% of height."
+  ],
+  "breakers": [
+   "Covering a flat colour with a one-direction thread texture: if direction is the same on all parts it looks like a filter.",
+   "Painting shadow or blush on the face: there is no thread here, the skin is fabric.",
+   "Laying stitches perfectly and evenly: stray ends, gaps and fabric pull disappear."
+  ],
+  "alias": [
+   "embroidery",
+   "cross stitch",
+   "needlework",
+   "Scarlet Deer Inn"
+  ]
+ },
+ "35": {
+  "name": "Gothic Puppet / Tim Burton Aesthetic",
+  "family": "Physical Materials, Craft, Models and Puppets",
+  "line": "A dark fairy-tale puppet built with string-thin limbs, huge eyes, crooked gothic architecture and scribbled shadow.",
+  "must": [
+   "Stick-like limbs with a head or torso too heavy for them.",
+   "A large pin-pupil eye 0.28 of face width, with a dark hollow around it.",
+   "Architecture that does not stand straight and a single warm window, #F3D5A9."
+  ],
+  "breakers": [
+   "Painting everything black: unless the silhouette is separated by fog the figure is lost.",
+   "Thinning the limbs and forgetting the joints: it becomes a stick figure, not a puppet.",
+   "Keeping walls straight and only ageing the texture: it becomes a haunted house, not this style."
+  ],
+  "alias": [
+   "gothic puppet",
+   "Tim Burton",
+   "Coraline"
+  ]
+ },
+ "36": {
+  "name": "Claymation",
+  "family": "Physical Materials, Craft, Models and Puppets",
+  "line": "Real dough and clay sculpture photographed frame by frame with the fingerprints left on, entering the scene exactly like that.",
+  "must": [
+   "Real unerased hand marks: finger ridges, press dents, tool gouges.",
+   "Frame-by-frame stepped motion and a surface that changes slightly each frame.",
+   "One corner-free dough mass with glossy eyes added afterwards."
+  ],
+  "breakers": [
+   "Stamping fingerprints with the same density everywhere: it looks like wallpaper and you cannot read where the hand pressed.",
+   "Shining the surface like plastic: it turns into the digital toy of style 9; gloss should stay only on eyes, nose and glass.",
+   "Smooth 60 fps motion and motion blur: it becomes a computer model that walks and merely looks like clay."
+  ],
+  "alias": [
+   "claymation",
+   "stop motion clay",
+   "The Neverhood"
+  ]
+ },
+ "37": {
+  "name": "Handmade Physical Diorama & Photogrammetry",
+  "family": "Physical Materials, Craft, Models and Puppets",
+  "line": "Sets and puppets are first really built from wood, foam and paint, then photographed at high resolution, scanned and brought into the game.",
+  "must": [
+   "Real material: wood, foam and paint are made by hand first, then scanned.",
+   "Coarse texture that betrays the scale: wood grain, leather nap and paint drips look large on a small object.",
+   "The edge of the model is visible: a cut wall or ground that ends."
+  ],
+  "breakers": [
+   "Using stock, repeating textures: if two chairs carry the same stain the handmade feel ends.",
+   "Ageing and dirtying everything: a model can be freshly painted; marks should come from the brush and the cut, not from mud.",
+   "Thinning hair and cloth to real human scale: the figure stops being a model and looks like an ordinary 3D character."
+  ],
+  "alias": [
+   "handmade diorama",
+   "photogrammetry",
+   "physical miniature",
+   "Lumino City"
+  ]
+ },
+ "38": {
+  "name": "Stagecraft: Wooden Theatre & Tabletop Card",
+  "family": "Physical Materials, Craft, Models and Puppets",
+  "line": "The world is built either on a stage with curtains, spotlights and moving wooden scenery, or with cards and figures laid out on a table.",
+  "must": [
+   "A visible stage boundary: curtain and frame, or table and card edge.",
+   "A figure assembled from separate parts, with its string or base visible.",
+   "A centre made brightest with a spot (#FFF9ED) and darkening surroundings (#0E1319)."
+  ],
+  "breakers": [
+   "Hiding the frame, string and base: the work drifts toward style 37 (physical diorama).",
+   "Giving the backdrop real depth: the painted-flat effect is lost.",
+   "Using a rig that stretches the puppet like skin: wood turns into a plastic toy."
+  ],
+  "alias": [
+   "stage",
+   "theatre",
+   "tabletop",
+   "cards"
+  ]
+ },
+ "39": {
+  "name": "Shadow Theatre: Karagöz & Wayang Kulit",
+  "family": "Physical Materials, Craft, Models and Puppets",
+  "line": "Jointed puppets, fully black or translucent coloured, play in front of a back-lit screen.",
+  "must": [
+   "Light from behind and a screen.",
+   "A jointed flat plate figure seen exactly from the side.",
+   "Inner lines are cut through, and overlaps darken toward #1E0501."
+  ],
+  "breakers": [
+   "Adding front light and shade on the figure: the plate gains volume and the style ends.",
+   "Leaving the inside completely blank black and putting fog behind: the work drifts toward style 41 (silhouette).",
+   "Turning the figure to a three-quarter angle or bending a joint like skin."
+  ],
+  "alias": [
+   "shadow puppet",
+   "shadow theatre",
+   "Karagoz",
+   "Wayang Kulit"
+  ]
+ },
+ "40": {
+  "name": "Soviet Multiplane Glass Cut-Out",
+  "family": "Physical Materials, Craft, Models and Puppets",
+  "line": "Cut-paper figures on stacked glass plates move in hazy light, fog and depth.",
+  "must": [
+   "Flat layers one behind another with fog between them.",
+   "Tone that lightens with distance: #020106, #6F758D, #8F9DC0.",
+   "Selected paint and fur texture on the figure, with a dissolving edge."
+  ],
+  "breakers": [
+   "Filling the figure solid black: the work drifts toward style 41 (silhouette).",
+   "Leaving all layers equally sharp: the scene turns into a pasted collage.",
+   "Surrounding it with a thick closed outline or spreading saturated colour; the fog effect is lost."
+  ],
+  "alias": [
+   "multiplane",
+   "glass cutout",
+   "Hedgehog in the Fog",
+   "Norstein"
+  ]
+ },
+ "41": {
+  "name": "Silhouette & Chiaroscuro",
+  "family": "Dark Contrast, Noir, Surrealism and Grotesque",
+  "line": "Tension built with few elements: solid black figures in front, fog, blurred depth layers and light shafts behind.",
+  "must": [
+   "A black figure with a single value inside: #000000.",
+   "Fog and blurred depth layers behind.",
+   "A light opening or shaft coming from one direction."
+  ],
+  "breakers": [
+   "Putting folds, rim light or midtones inside the figure; the black mass turns into volume.",
+   "Placing a black figure in front of a dark layer: the silhouette is lost; behind the figure must always be lighter.",
+   "Adding a single blood red or neon accent to the black: the work drifts toward style 42 (noir)."
+  ],
+  "alias": [
+   "silhouette",
+   "chiaroscuro",
+   "Limbo"
+  ]
+ },
+ "42": {
+  "name": "Noir / Neo-Noir",
+  "family": "Dark Contrast, Noir, Surrealism and Grotesque",
+  "line": "Only one accent colour, usually blood red or night neon magenta-pink, stands out inside high-contrast black shadow masses.",
+  "must": [
+   "A true black mass covering about 38-42% of the frame.",
+   "One accent family; in the grey branch red stays at 2-5% of the area.",
+   "Stepping from light to black in at most two steps, with a sharp edge."
+  ],
+  "breakers": [
+   "Adding fill light: the inside of the black shows and the scene becomes an ordinary dark scene.",
+   "Spreading the red to hair, skin and background, or adding a second saturated colour next to it.",
+   "Leaving everything outside the black flat too: it drifts toward style 17 (Mignola); the face needs a middle step."
+  ],
+  "alias": [
+   "noir",
+   "neo noir",
+   "Sin City"
+  ]
+ },
+ "43": {
+  "name": "German Expressionism",
+  "family": "Dark Contrast, Noir, Surrealism and Grotesque",
+  "line": "A 1920s silent horror film language built with warped architecture, long sharp black shadows that ignore the light source, and black-and-white contrast.",
+  "must": [
+   "Crooked, pointed architecture leaning on itself.",
+   "Long, knife-edged black shadow independent of the light.",
+   "Eyes hollowed with black paint and a face split down the middle."
+  ],
+  "breakers": [
+   "Leaving upright walls and parallel edges: the scene drifts to ordinary noir, style 42.",
+   "Softening shadow or adding fill light: the black mass turns into a grey gradient.",
+   "Adding a blood red or neon accent: in this style the accent is brightness, not colour."
+  ],
+  "alias": [
+   "German expressionism",
+   "Caligari",
+   "silent horror"
+  ]
+ },
+ "44": {
+  "name": "Dirty Lo-Fi and Industrial Analog Horror",
+  "family": "Dark Contrast, Noir, Surrealism and Grotesque",
+  "line": "Claustrophobic tension built with low-resolution dithered or banded textures, rusty green-black air, crude low-poly geometry and sharp light falloff.",
+  "must": [
+   "Chunky pixels upscaled from a small frame: around 640x360 or 960x539.",
+   "Few colours, with midtones made by dithering two colours (#64454B with #6E6B4B).",
+   "A room that drops fast to black or a single colour away from one lamp."
+  ],
+  "breakers": [
+   "Using clean, spotless texture: it drifts toward style 1 (low-poly) or 8 (retro PS1).",
+   "Dithering after upscaling: the dots stay smaller than the block and look fake.",
+   "Lighting the room evenly or showing the face clearly: the tension goes."
+  ],
+  "alias": [
+   "lo-fi horror",
+   "analog horror",
+   "Mouthwashing",
+   "Buckshot Roulette"
+  ]
+ },
+ "45": {
+  "name": "VHS / Analog Tape and Security Camera Distortion",
+  "family": "Period Media, Analog Distortion and Retro-Futurism",
+  "line": "Tape tracking lines, colour bleed, low-light noise and the feel of a 1980s-90s rental video tape are the main visual language.",
+  "must": [
+   "Colour that smears only horizontally: a #231C36 fringe on the right, a rainbow turning on white edges.",
+   "Grain that grows in the dark and black lifted to grey (#2B2C27).",
+   "A sign that says the image is a recording: 4:3 frame, date stamp or camera name."
+  ],
+  "breakers": [
+   "Splitting red and cyan into two clean copies: it drifts toward style 52 (glitch art).",
+   "Adding thick regular black scan lines: that is a CRT screen, not tape.",
+   "Sprinkling grain evenly on all tones or leaving black fully black: it looks like film or digital noise."
+  ],
+  "alias": [
+   "VHS",
+   "security camera",
+   "CCTV",
+   "found footage"
+  ]
+ },
+ "46": {
+  "name": "Stylized Live Action (Archive FMV)",
+  "family": "Period Media, Analog Distortion and Retro-Futurism",
+  "line": "Real camera footage, 1960s-90s film stock colour, theatrical light and archive-tape editing turned into an art language.",
+  "must": [
+   "A real actor, real cloth and real set; not a drawing or model.",
+   "Colour tied to one period: green #5C7B5E on tape, brown #5D4835 on film.",
+   "A trace showing the image is watched from an archive: clock box, tube frame, screen dust or a control desk."
+  ],
+  "breakers": [
+   "Drawing over the footage or flattening colour: it drifts toward style 47 (rotoscope).",
+   "Putting scan lines on a film frame or film grain on tape: the period does not read.",
+   "Lighting the face evenly from all sides: theatrical light is lost and it looks like a promo video."
+  ],
+  "alias": [
+   "FMV",
+   "live action",
+   "archive footage",
+   "Her Story"
+  ]
+ },
+ "47": {
+  "name": "Rotoscope (Drawn over Live Action)",
+  "family": "Cel-Shading and Western 2D Animation",
+  "line": "A 2D figure drawn over every frame of a filmed actor: proportions and motion are real, the surface is simple flat colour.",
+  "must": [
+   "Real human proportion and real weight transfer: 7.3 heads.",
+   "Motion traced from the real actor's film frames.",
+   "A simple inner surface: flat colour, at most one hard shadow (#F5986E)."
+  ],
+  "breakers": [
+   "Enlarging the head and eyes: it drifts toward style 111 (classic Disney) or anime.",
+   "Drawing every fold and shadow of the photo: it looks like a filtered photograph.",
+   "Exaggerating motion with arcs and squash and stretch: the traced-motion feel is lost."
+  ],
+  "alias": [
+   "rotoscope",
+   "A Scanner Darkly",
+   "Another World"
+  ]
+ },
+ "48": {
+  "name": "90s Early CGI Pre-Rendered Aesthetic",
+  "family": "Period Media, Analog Distortion and Retro-Futurism",
+  "line": "The plastic gloss, odd reflections, uncanny emptiness and pre-rendered fixed rooms of the Silicon Graphics era.",
+  "must": [
+   "Soft-edged coloured highlights on perfect ellipsoid forms (#FEFF73).",
+   "Light without fill: shadow closes to black (#020002) and cast shadow falls hard.",
+   "A pre-rendered, unpeopled space with a fixed view."
+  ],
+  "breakers": [
+   "Adding environment reflection, contact shadow and soft indirect light: it drifts toward style 11 or today's studio render.",
+   "Making polygons angular and textures pixelated: it drifts to style 8 (PS1-N64); here the model is high detail and only the room frame is small.",
+   "Adding dirt, wear and randomness: the clean, empty feel is lost."
+  ],
+  "alias": [
+   "early CGI",
+   "pre-rendered",
+   "90s render",
+   "Myst"
+  ]
+ },
+ "49": {
+  "name": "Synthwave / Vaporwave and Neon",
+  "family": "Period Media, Analog Distortion and Retro-Futurism",
+  "line": "A night palette dominated by purple, pink and cyan, blooming glow, a horizon grid running back, chrome lettering and screen scan lines.",
+  "must": [
+   "A night palette locked to magenta-pink-cyan; mean saturation 75.7/100.",
+   "The line itself is light: a crisp core with soft bloom around it.",
+   "A period marker behind: a grid, a sliced sun or scan bands."
+  ],
+  "breakers": [
+   "Spreading bloom over the whole frame: black turns grey and the tube is not distinct.",
+   "Adding green, brown or real skin colour: it drifts toward style 90 (90s OVA).",
+   "Reducing the black area: neon only looks like light next to wide darkness."
+  ],
+  "alias": [
+   "synthwave",
+   "vaporwave",
+   "retrowave",
+   "neon grid"
+  ]
+ },
+ "50": {
+  "name": "70s Psychedelic Rock Poster and Airbrush",
+  "family": "Period Media, Analog Distortion and Retro-Futurism",
+  "line": "A soft spray-gradient, oversaturated and cosmic visual language from prog-rock album sleeves and 1970s science fiction covers.",
+  "must": [
+   "Outline-free form: sharp mask edge (0.18%), smooth gradient inside.",
+   "A dark band and a small white highlight inside one saturated colour family (#D61B13, #990F0F, #F3D6C2).",
+   "A single cosmic or surreal idea: a melting handset, a ring with a city inside, a ringed planet."
+  ],
+  "breakers": [
+   "Drawing a black outline: it drifts to style 71 (pop art) and the spray effect ends.",
+   "Blurring every edge: without the mask cut the object looks like an out-of-focus photo.",
+   "Darkening shadow with grey or black: here shadow is more saturated than light (59 instead of 13)."
+  ],
+  "alias": [
+   "psychedelic poster",
+   "airbrush",
+   "prog rock cover"
+  ]
+ },
+ "51": {
+  "name": "Cassette Futurism and Atompunk",
+  "family": "Period Media, Analog Distortion and Retro-Futurism",
+  "line": "Bulky analog knobs, thick CRT screens, orange-green monochrome readouts and industrial retro devices born from the 1970s view of the future.",
+  "must": [
+   "A bulky machine whose function reads from outside: screws, bellows, grille, handle.",
+   "A thick-framed, noisy screen, or analog tape and reels.",
+   "Worn paint and low saturation (26.4/100) with a single saturated accent inside."
+  ],
+  "breakers": [
+   "Adding a thin frameless flat screen or a transparent hologram: the period breaks at once.",
+   "Leaving surfaces clean and plastic: it drifts toward style 48 (early CGI).",
+   "Making the light pink-purple neon: it drifts toward style 49 (synthwave)."
+  ],
+  "alias": [
+   "cassette futurism",
+   "atompunk",
+   "retro CRT",
+   "Alien Nostromo"
+  ]
+ },
+ "52": {
+  "name": "Glitch Art & Datamoshing",
+  "family": "Period Media, Analog Distortion and Retro-Futurism",
+  "line": "Digital compression breakage, pixels flowing into each other and red, green, blue channel shift turned deliberately into an art language.",
+  "must": [
+   "Sharp-edged channel shift: red on one side, #17CBC0 on the other.",
+   "Breaks that sit on the frame: square blocks, horizontal slices or triangular holes.",
+   "Something recognisable underneath: text, a face or a room."
+  ],
+  "breakers": [
+   "Softening the shift and adding scan lines and grain: it turns into style 45 (VHS).",
+   "Breaking the whole frame at the same strength: it looks like a pattern, not an error.",
+   "Sprinkling random neon colour everywhere: here colour comes from channel separation, not decoration."
+  ],
+  "alias": [
+   "glitch",
+   "datamosh",
+   "RGB split",
+   "pixel sorting"
+  ]
+ },
+ "53": {
+  "name": "Zine / Felt-Tip Punk (Outsider Art)",
+  "family": "Dark Contrast, Noir, Surrealism and Grotesque",
+  "line": "Hastily drawn thick black felt-tip line, fluorescent areas filled with single colours and raw contrast as if photocopied.",
+  "must": [
+   "Black line of even thickness with round ends, 2.3% of height.",
+   "Flat clashing saturated colours instead of light (#20F8B7 next to #F51919).",
+   "Raw, hurried drawing: open corners, unequal eyes, shaky letters."
+  ],
+  "breakers": [
+   "Thinning and thickening the line like a pen: it drifts to clean comics, style 16.",
+   "Reducing colours to a harmonious palette: a frame that avoids tiring the eye is not this style.",
+   "Using typeset letters and straight clippings: it becomes style 71 (punk zine and pop art)."
+  ],
+  "alias": [
+   "zine",
+   "felt tip",
+   "outsider art",
+   "marker punk"
+  ]
+ },
+ "54": {
+  "name": "Anti-Aesthetic & Absurdist Biopunk Chaos",
+  "family": "Dark Contrast, Noir, Surrealism and Grotesque",
+  "line": "A disturbing, grotesque stylization that deliberately inverts colour theory and rules of elegance, built with early 2000s texture clutter.",
+  "must": [
+   "Hard collision of clashing saturated colours: #BF03A2 with #105F04, 161° apart.",
+   "Large texels and low poly: about 2.0% of figure height, a 16-sided circle.",
+   "A displaced body: eyes and mouth in the wrong place, flesh crossing with machine."
+  ],
+  "breakers": [
+   "Pulling colours to a harmonious palette or darkening everything: it becomes style 83 or ordinary horror.",
+   "Adding only random ugliness: the figure, door and floor must still read at first glance.",
+   "Softening texture, cleaning edges, fusing organic parts flawlessly."
+  ],
+  "alias": [
+   "anti aesthetic",
+   "biopunk",
+   "absurdist",
+   "Hylics"
+  ]
+ },
+ "55": {
+  "name": "HD-2D (Pixel Sprites in Lit 3D Diorama)",
+  "family": "Pixel, Voxel and Low-Resolution Retro",
+  "line": "Flat pixel character cards planted inside a 3D diorama with real light, water reflection and depth of field.",
+  "must": [
+   "A hard-edged sprite 34 pixels tall with a one-pixel outline.",
+   "A sharp middle band and a blurred foreground in the same frame (5.8x difference).",
+   "Real light, shadow falling on the ground and water reflection."
+  ],
+  "breakers": [
+   "Upscaling the sprite with smoothing: the pixel is lost and the figure becomes a blurry sticker.",
+   "Drawing the setting as flat 2D pixels too: it becomes style 109 (modern hi-bit).",
+   "Leaving the sprite unlit: the figure looks pasted onto the scene."
+  ],
+  "alias": [
+   "HD-2D",
+   "Octopath Traveler",
+   "pixel sprites in 3D"
+  ]
+ },
+ "56": {
+  "name": "Baroque / Gothic Pixel Art",
+  "family": "Pixel, Voxel and Low-Resolution Retro",
+  "line": "On a fine pixel grid, figures emerging from darkness as in Spanish Baroque painting, thorn crowns and gothic architecture.",
+  "must": [
+   "Most of the frame is dark (87% in settings), light in only a few spots.",
+   "Religious and gothic symbols: thorn crown, pointed hood, candle, arch.",
+   "A hard-edged many-step ramp with a single saturated blood red (#AD1534)."
+  ],
+  "breakers": [
+   "Lighting the background: the drama is lost and it drifts toward style 109 (modern hi-bit).",
+   "Big head and huge eyes: the Baroque weight goes and it resembles style 58 or the figure of 55.",
+   "Giving each object its own saturated colour: the red and gold accents lose their job."
+  ],
+  "alias": [
+   "gothic pixel art",
+   "baroque pixel",
+   "Blasphemous"
+  ]
+ },
+ "57": {
+  "name": "1-Bit and Dithering",
+  "family": "Pixel, Voxel and Low-Resolution Retro",
+  "line": "Only two colours; shadow, volume and tone transitions are solved by the density of dot patterns.",
+  "must": [
+   "Only two colours in the frame (99.5% of pixels on the deck).",
+   "Midtones built by dot density.",
+   "Crisp pixels: dots and lines sit on whole pixels, no anti-aliasing."
+  ],
+  "breakers": [
+   "Adding a third grey or semi-transparent pixel; in `kit/iki-kozmonot.jpg` the viewer's light turns white into grey, so the effect weakens.",
+   "Filling everywhere with pattern: without solid black and solid white the form does not read.",
+   "Upscaling the pattern with blur: dots mix into grey and it becomes an ordinary black-and-white picture."
+  ],
+  "alias": [
+   "1-bit",
+   "dithering",
+   "Return of the Obra Dinn"
+  ]
+ },
+ "58": {
+  "name": "Micro-Pixel & Fantasy Console (4-Color / 8x8)",
+  "family": "Pixel, Voxel and Low-Resolution Retro",
+  "line": "Drawing in a very narrow pixel field like Game Boy or Pico-8, with 2-4 colours, putting readability first.",
+  "must": [
+   "At most 4 colours; no fifth colour in the frame.",
+   "A silhouette that fits in 16x16 and is recognised by one mark.",
+   "A one-pixel outline in the darkest tone, never changing width."
+  ],
+  "breakers": [
+   "Mixing different pixel sizes or rotating sprites: the grid breaks and the hardware feel goes.",
+   "Filling small areas with dithering and midtones: a 16x16 character turns into a blob and drifts to style 57.",
+   "Adding a fifth colour, semi-transparency or glow: it drifts toward style 109 (hi-bit pixel art)."
+  ],
+  "alias": [
+   "pixel art",
+   "4 color",
+   "8x8",
+   "Game Boy"
+  ]
+ },
+ "59": {
+  "name": "Falling Sand / Physical Pixel",
+  "family": "Pixel, Voxel and Low-Resolution Retro",
+  "line": "A pixel is not part of a fixed picture but a particle that flows, burns, melts, freezes or explodes on its own.",
+  "must": [
+   "A single-size cell grid: in `01-ornek.jpg` every material sits on 4.5 px.",
+   "Material behaviour is visible: falling grains, seeping string, leaping flame.",
+   "Soft light over crisp cells."
+  ],
+  "breakers": [
+   "Drawing flame or water as ready-made frame animation: it turns into style 56 (pixel art).",
+   "Splitting light into cells too, or using none: the scene looks like a flat painting.",
+   "Giving all materials the same tone noise: sand, stone and soil blend together."
+  ],
+  "alias": [
+   "falling sand",
+   "particle pixels",
+   "Noita"
+  ]
+ },
+ "60": {
+  "name": "Animated ASCII / ANSI Terminal Art",
+  "family": "Pixel, Voxel and Low-Resolution Retro",
+  "line": "Building motion and mood with only keyboard characters, letters and symbols, without pixel drawing or 3D models.",
+  "must": [
+   "Every shape is built from readable keyboard characters.",
+   "A fixed grid and visible gaps between cells: a slanted letter fills about 62% of the line.",
+   "Black ground and few brightness levels (V 18, 51, 66, 100)."
+  ],
+  "breakers": [
+   "Shrinking the letters into a photo conversion: letters become unreadable and it turns into the dithering of style 57.",
+   "Rotating and enlarging letters freely: the terminal feel goes and it drifts to style 79 (kinetic typography).",
+   "Filling the whole frame at the same brightness: the figure is lost in the background letters."
+  ],
+  "alias": [
+   "ASCII",
+   "ANSI",
+   "terminal",
+   "text art"
+  ]
+ },
+ "61": {
+  "name": "Vector Wireframe & Oscilloscope",
+  "family": "Data, Sensors, Technical Interfaces and Scientific Visualisation",
+  "line": "A 1980s arcade and oscilloscope screen look that works only with bright or flickering vector lines on a pitch black void.",
+  "must": [
+   "True black and emptiness: ground #000000, 77%-94% of the frame.",
+   "Lines only: no fill, shadow or material; edges describe the volume.",
+   "The line behaves like light: a flicker trail or a 9.7 px halo."
+  ],
+  "breakers": [
+   "Overdoing the halo: the core is lost and style 61 turns into a neon sign.",
+   "Drawing all triangles of a dense model: places like truck tyres become white blobs.",
+   "Making the ground a dark grey or navy gradient, or shading surfaces."
+  ],
+  "alias": [
+   "wireframe",
+   "vector display",
+   "oscilloscope",
+   "Tempest"
+  ]
+ },
+ "62": {
+  "name": "LiDAR Point Cloud & Sonar",
+  "family": "Data, Sensors, Technical Interfaces and Scientific Visualisation",
+  "line": "The world is visible not as surfaces or polygons but only as coloured laser scanner points or sound waves bouncing off walls.",
+  "must": [
+   "No surfaces, only points or sound rays.",
+   "Unscanned places stay fully black: 40% to 93% of the frame is empty.",
+   "Colour or brightness carries information: distance (226° blue → 8° red), material or time."
+  ],
+  "breakers": [
+   "Putting a faintly lit surface under the points: the scanning feel ends and it becomes an ordinary dark scene.",
+   "Filling everywhere at equal density: no gaps remain and the points turn into a texture.",
+   "Spreading colour randomly: depth does not read in a tunnel and the frame looks like confetti."
+  ],
+  "alias": [
+   "LiDAR",
+   "point cloud",
+   "sonar",
+   "Scanner Sombre"
+  ]
+ },
+ "63": {
+  "name": "Thermal Spectrum & X-Ray",
+  "family": "Data, Sensors, Technical Interfaces and Scientific Visualisation",
+  "line": "Real surface colour is removed completely; the world is seen only through a heat-map gradient (purple, orange, yellow), infrared scan or a translucent skeleton section.",
+  "must": [
+   "Real surface colour remains nowhere.",
+   "The whole frame goes through one colour table; in the iron palette lightness rises from 3% to 100% without ever going back.",
+   "Colour says something physical: temperature (#E4FE3A human, #0000A8 wall) or material (#2F8C38 plastic, #43475F metal)."
+  ],
+  "breakers": [
+   "Painting a normally lit render with a gradient: shadow reads as a cold spot and half the face looks frozen.",
+   "Leaving an object's own colour or pattern: the single-table rule breaks.",
+   "Stacking shapes opaquely in X-ray: the object behind vanishes and it looks like cut paper, not a scan."
+  ],
+  "alias": [
+   "thermal",
+   "infrared",
+   "x-ray",
+   "heat map"
+  ]
+ },
+ "64": {
+  "name": "Military Radar & Tactical Command Monitor",
+  "family": "Data, Sensors, Technical Interfaces and Scientific Visualisation",
+  "line": "The world is shown not with characters or places but with vector maps, missile trajectories, radar sweeps and low-resolution sensor screens.",
+  "must": [
+   "Events are told through map, icon and sensor trace; people and places are not seen directly.",
+   "The field of view is light: inside radar #2F5792, outside #151547.",
+   "Each colour has one meaning: friendly #6BEB8E, warning #FA1A3C, selected #0366D4."
+  ],
+  "breakers": [
+   "Adding terrain texture, satellite photo or relief: it looks like an atlas, not a command screen.",
+   "Filling with meaningless gauges for decoration: the eye cannot find the target and it turns into a film interface.",
+   "Making the sensor screen clean and sharp: uncertainty is lost and so is the tension."
+  ],
+  "alias": [
+   "radar",
+   "tactical map",
+   "command screen",
+   "DEFCON"
+  ]
+ },
+ "65": {
+  "name": "OS / Desktop Sim",
+  "family": "Data, Sensors, Technical Interfaces and Scientific Visualisation",
+  "line": "The whole picture of the game is a computer desktop or phone screen; the story is told through windows, chat boxes, folders and icons.",
+  "must": [
+   "The entire picture is an interface; there is no scene camera looking from outside.",
+   "The window shell: title bar, close button and light-dark bevel edge (#ECEAD5 with #AAA6A1).",
+   "A screen trace that dates it: large pixels (4.0x and 7.65x) or scan lines."
+  ],
+  "breakers": [
+   "Rounded corners, glass blur and wide spacing: it turns into today's interface and the period is lost.",
+   "Filling the inside of windows with tiled ground and blinking images: it drifts to style 105 (early web).",
+   "Leaving text small relative to the screen: since text carries the story the game becomes unreadable."
+  ],
+  "alias": [
+   "desktop sim",
+   "fake OS",
+   "phone screen",
+   "Emily is Away"
+  ]
+ },
+ "66": {
+  "name": "Technical Drawing & Blueprint",
+  "family": "Data, Sensors, Technical Interfaces and Scientific Visualisation",
+  "line": "The world is built like an architectural drawing or diagram: thin lines, dimension arrows and symbols on a single-colour ground, with no fill and no light.",
+  "must": [
+   "Thin lines on a single-colour ground; no fill or light.",
+   "Dimension arrows and numbers; at least two views at the same scale (29.2 and 29.1 pixels per foot).",
+   "Meaning of line type: solid, dashed, centre line."
+  ],
+  "breakers": [
+   "Making the line glow and pushing the ground to black: it drifts to style 64 (radar and command screen).",
+   "Adding perspective or shadow: the drawing stops being measurable and becomes a picture.",
+   "Pure white lines and one thickness everywhere: dimension lines blend with object edges."
+  ],
+  "alias": [
+   "blueprint",
+   "technical drawing",
+   "schematic"
+  ]
+ },
+ "67": {
+  "name": "Flat Vector & Bauhaus Minimalism",
+  "family": "Graphic Design, Poster and Architectural Minimalism",
+  "line": "Zero surface texture, clean geometric form, layered flat colour and figures with simplified faces.",
+  "must": [
+   "Textureless geometric areas filled with a single colour.",
+   "Separation without outlines: only the neighbouring colour shows the shape.",
+   "The face reduced to two bars, eye/face 0.05."
+  ],
+  "breakers": [
+   "Adding grain, paper or misregistered print: it drifts to style 69 (mid-century modern).",
+   "Putting gradients and highlights on every part: it drifts to style 72 (Frutiger Aero).",
+   "Drawing black outlines: it drifts to style 110 (geometric TV cartoon)."
+  ],
+  "alias": [
+   "flat design",
+   "vector",
+   "Bauhaus",
+   "Mini Metro"
+  ]
+ },
+ "68": {
+  "name": "Art Deco",
+  "family": "Graphic Design, Poster and Architectural Minimalism",
+  "line": "Symmetrical, stepped, gold-accented period architecture and poster language; sunburst motif and geometric ornament.",
+  "must": [
+   "Stepped mass and symmetry on the centre axis.",
+   "Parallel, equal-width metal or light strips.",
+   "Gold or a saturated accent used in few places on a dark ground: #934E10, #FAC801."
+  ],
+  "breakers": [
+   "Curling the ornament freely like plants: it drifts to style 106 (Art Nouveau).",
+   "Filling every surface with gold and pattern: with no empty wall the steps do not read.",
+   "Spreading light evenly everywhere: the up-wash and ray fan are lost."
+  ],
+  "alias": [
+   "Art Deco",
+   "1920s",
+   "Gatsby",
+   "BioShock"
+  ]
+ },
+ "69": {
+  "name": "Mid-Century Modern / Saul Bass & Serigraphy (Risograph)",
+  "family": "Graphic Design, Poster and Architectural Minimalism",
+  "line": "Sharp paper cut-outs, slightly misregistered print layers and a few block colours, like 1950-60s jazz sleeves and film titles.",
+  "must": [
+   "Sharp cut-paper forms.",
+   "A slightly misregistered print layer; 0.26% in the measured example.",
+   "Limited block colour, with close-toned patches inside a part."
+  ],
+  "breakers": [
+   "Leaving edges perfect and surfaces empty: it drifts to style 67 (flat / vector).",
+   "Spreading dots at the same strength everywhere: it drifts to style 16 (comic book / halftone).",
+   "Giving volume with soft shadow or highlight: the paper feel ends."
+  ],
+  "alias": [
+   "mid-century modern",
+   "Saul Bass",
+   "risograph",
+   "screen print"
+  ]
+ },
+ "70": {
+  "name": "Constructivism & Bureaucratic Propaganda",
+  "family": "Graphic Design, Poster and Architectural Minimalism",
+  "line": "An authoritarian palette of faded grey and red with sharp diagonal typography and official stamp and paperwork texture.",
+  "must": [
+   "Ruler-edged shapes and text sitting on the same tilted axis: 46° or 63°.",
+   "A single red on a faded ground: a #D84E24 band or a #E77463 stamp.",
+   "The institution bigger than the person: an empty or mask face, giant columns, piles of documents and stamps."
+  ],
+  "breakers": [
+   "Warping shapes as if hand cut: it drifts to style 69 (Saul Bass).",
+   "Smearing red everywhere: it stops being a measured accent and the official coldness is lost.",
+   "Giving the face expression, glossy eyes and soft shadow: it becomes a character poster and the bureaucracy is lost."
+  ],
+  "alias": [
+   "constructivism",
+   "propaganda poster",
+   "Soviet",
+   "Papers Please"
+  ]
+ },
+ "71": {
+  "name": "Punk Zine and Pop-Art Graphic Design",
+  "family": "Graphic Design, Poster and Architectural Minimalism",
+  "line": "Magazine clipping cuts, aggressive black-red typography and high-contrast graphic design interfaces.",
+  "must": [
+   "Pieces that look cut and pasted: straight cut edge, paper margin and crooked label.",
+   "Black, white and one red (#FE0000); dots or flat black instead of midtones.",
+   "Text becomes part of the picture: letter height 4.7% of the frame, the label sits over the figure."
+  ],
+  "breakers": [
+   "Tilting all labels at the same angle: it looks like a template, not a collage; in a real flyer even two labels tilt differently (rising 37 and 46 pixels per 100).",
+   "Adding three or four more saturated colours next to red: black-red loses its force and it approaches style 16 (comic book).",
+   "Softening shadow or using grey: the print feel goes."
+  ],
+  "alias": [
+   "punk zine",
+   "pop art",
+   "collage UI",
+   "Persona 5"
+  ]
+ },
+ "72": {
+  "name": "Frutiger Aero",
+  "family": "Graphic Design, Poster and Architectural Minimalism",
+  "line": "An optimistic vision of the future with glossy glass and water surfaces, translucent buttons, bubbles, lush grass and a light blue sky.",
+  "must": [
+   "Inverted-gradient gel gloss: white dome on top, #0085C5 in the middle, #80C3D0 at the bottom.",
+   "Sky, water and grass in the same frame (#3DBEF9, #5AC3F1, #2B9C11).",
+   "Translucent layers: bubbles, glass, fading dot grid and light ribbon."
+  ],
+  "breakers": [
+   "Darkening the bottom: the material stops being gel and becomes the opaque toy plastic of style 11.",
+   "Adding silver chrome reflection: it drifts to style 87 (Y2K blobject).",
+   "Dirtying colour, adding grey fog or black shadow: the optimism breaks; in this style even the distance is turquoise."
+  ],
+  "alias": [
+   "Frutiger Aero",
+   "glossy web 2.0",
+   "bubbles",
+   "Windows Vista"
+  ]
+ },
+ "73": {
+  "name": "Japanese Pop-Kitsch & Superflat",
+  "family": "Graphic Design, Poster and Architectural Minimalism",
+  "line": "Close to Takashi Murakami: oversaturated, glossy, ironic and absurd imagery of consumption and toy culture.",
+  "must": [
+   "Shadowless, outline-free single-colour saturated shapes: #E4195B is the same at top and bottom.",
+   "Everything has a face, built from three simple shapes.",
+   "One proportion stretched comically: head width 2.5x its height, hair roll 5.3x the face."
+  ],
+  "breakers": [
+   "Adding black outlines and dot screen: it drifts to style 71 (pop art).",
+   "Dirtying colour or adding brush and paper texture: the toy gloss goes.",
+   "Turning the face into a cute anime face (big shiny eyes, hair strands): the absurd blankness is lost; the Prince's eye is only 0.13 of the face."
+  ],
+  "alias": [
+   "superflat",
+   "Takashi Murakami",
+   "pop kitsch",
+   "Katamari"
+  ]
+ },
+ "74": {
+  "name": "Brutalist Monolithism",
+  "family": "Graphic Design, Poster and Architectural Minimalism",
+  "line": "Huge bare concrete masses with nearly zero texture, very sharp light and an architectural scale that dwarfs people.",
+  "must": [
+   "The person stays tiny in the frame: 5.4% of height in the setting, at least 6.2x difference next to the machine.",
+   "Unornamented, one-piece concrete mass with edges running out of frame.",
+   "Light and dark meet on the same edge with no midtone: #FAFFFD and #262022."
+  ],
+  "breakers": [
+   "Adding ornament, glass reflections, signs and many materials to the building: it becomes an ordinary city.",
+   "Fitting the whole block in frame: it looks like a model and the crushing scale is lost.",
+   "Turning the wall clean white and guiding with one primary colour: it drifts to style 108."
+  ],
+  "alias": [
+   "brutalism",
+   "monolith",
+   "concrete",
+   "NaissanceE"
+  ]
+ },
+ "75": {
+  "name": "Modernist Abstract Ribbon & Cubist Planes",
+  "family": "Graphic Design, Poster and Architectural Minimalism",
+  "line": "Objects and space are built from sharp planes, evenly spaced thin ribbons and thin-lined architecture running to infinity; planes scatter with motion.",
+  "must": [
+   "Evenly spaced ribbons or grooves: dark share 0.48 (Bound), 0.38 (Schlemmer).",
+   "Planes with one colour per direction, sharp-edged and able to break off.",
+   "A single saturated red curve (#B4231E) in front of a neutral mass."
+  ],
+  "breakers": [
+   "Leaving the mass plain and one-piece: it drifts to style 74 (brutalist monolithism).",
+   "Pushing ribbon contrast to black and white and covering the whole frame: it drifts to style 78 (op art); here the ribbon is part of a wall.",
+   "Making broken pieces small irregular rubble: the plate language is lost."
+  ],
+  "alias": [
+   "abstract ribbon",
+   "cubist planes",
+   "Schlemmer",
+   "Bound"
+  ]
+ },
+ "76": {
+  "name": "Islamic Geometry & Tessellation (Arabesque)",
+  "family": "Historical Art, Folk Art and Decorative Traditions",
+  "line": "Repeating stars and polygons, full symmetry, dome curves and script-like curling lines stop being ornament and become the world itself.",
+  "must": [
+   "One unit repeated by rotation and mirroring with no gaps.",
+   "A constant-width light strap carrying the network: 0.044 of the hexagon.",
+   "A little mustard on navy and turquoise: #0A1B3A, #1187B6, #7C4A00."
+  ],
+  "breakers": [
+   "Scattering the pattern by hand: the unit does not close and it drifts to the tulip ornament of style 123.",
+   "Wobbling strap width for perspective or a \"hand drawn\" look: the network does not read.",
+   "Adding meaningless invented letters: a script band is real text; if unknown, use only plant scrolls."
+  ],
+  "alias": [
+   "arabesque",
+   "Islamic geometry",
+   "tessellation",
+   "Miasma Chronicles"
+  ]
+ },
+ "77": {
+  "name": "Stained Glass & Glass Mosaic",
+  "family": "Historical Art, Folk Art and Decorative Traditions",
+  "line": "Translucent coloured glass pieces separated by lead came, warm light filtering from behind and a symmetrical design.",
+  "must": [
+   "Dark lead closing every colour piece: #0A0907.",
+   "Light from behind: the brightest place is inside the glass, the darkest is the line.",
+   "A clear thickness difference between lead and brush line: 5.7x."
+  ],
+  "breakers": [
+   "Filling the glass with flat colour: the result turns into a thick-outlined vector drawing.",
+   "Splitting the picture into random polygons that ignore the figure: that is broken glass, not stained glass.",
+   "Lighting from the front and casting shadow on the object: glass looks like painted plastic."
+  ],
+  "alias": [
+   "stained glass",
+   "mosaic",
+   "lead came",
+   "cathedral window"
+  ]
+ },
+ "78": {
+  "name": "Op Art",
+  "family": "Graphic Design, Poster and Architectural Minimalism",
+  "line": "Black-and-white or clashing rhythmic lines create an illusion of movement, depth and vibration on a still surface; rooted in 1960s geometric painting.",
+  "must": [
+   "Constant-pitch lines covering the whole surface: 41.9 px on the arm, ten times without drift.",
+   "A hard switch between black and white or two extreme colours: #1E1A1D and #CED1CE.",
+   "A sense of motion or depth in a still image."
+  ],
+  "breakers": [
+   "Putting lines in one corner as decoration: it becomes the single ribbon of style 75 or a sports jersey.",
+   "Varying line width randomly: rhythm is lost and it becomes zebra skin.",
+   "Piling shadow, texture and a third colour on top: the eye sees dirt, not vibration."
+  ],
+  "alias": [
+   "op art",
+   "optical illusion",
+   "Vasarely",
+   "Bridget Riley"
+  ]
+ },
+ "79": {
+  "name": "Kinetic Typography",
+  "family": "Graphic Design, Poster and Architectural Minimalism",
+  "line": "The ground you walk on, obstacles and spaces are built from letters, characters and printing symbols.",
+  "must": [
+   "Every walkable surface is a readable letter or symbol.",
+   "Letters flat black (#000000), ground light and textured (#DDDACC); the two never mix.",
+   "Letters rotate, slide or gain a function; where they stand they are not decoration."
+  ],
+  "breakers": [
+   "Writing a letter into the scene like a label: if the player does not touch it, it is interface text, not this style.",
+   "Putting texture, gradient or light inside a letter: the silhouette breaks and the letter cannot be read.",
+   "Mixing many typefaces on one screen: period and level identity are lost."
+  ],
+  "alias": [
+   "kinetic typography",
+   "type",
+   "letters",
+   "Type:Rider"
+  ]
+ },
+ "80": {
+  "name": "Negative Space & Paint-Reveal",
+  "family": "Graphic Design, Poster and Architectural Minimalism",
+  "line": "The space stays empty, pure white or invisible; form appears only where paint, liquid or a trace touches.",
+  "must": [
+   "Where paint does not touch, form is invisible and remains flat emptiness.",
+   "The blot edge breaks into fringes and drips, the inside is one flat colour.",
+   "Two extreme values with no tone between: #080808 and #E6E7E2."
+  ],
+  "breakers": [
+   "Adding faint shadow or corner lines in the white area: it drifts to style 108 (sterile white).",
+   "Making the blot a neat circle or a blurry spray: the impact direction of the liquid is lost.",
+   "Painting everywhere: once the emptiness ends so does the effect of gaining form."
+  ],
+  "alias": [
+   "negative space",
+   "paint reveal",
+   "paint splatter",
+   "The Unfinished Swan"
+  ]
+ },
+ "81": {
+  "name": "Abstract / Surrealist & Metaphysical Dream",
+  "family": "Dark Contrast, Noir, Surrealism and Grotesque",
+  "line": "The size and physics of the real world are broken; impossible spaces recalling Dali and Magritte paintings are shown with calm, smooth drawing.",
+  "must": [
+   "A rule of scale or physics clearly broken in one place.",
+   "The strange thing shown with calm, smooth and believable light.",
+   "Familiar objects joined in the wrong place."
+  ],
+  "breakers": [
+   "Breaking everything at once: no ordinary object remains to tell the scale and the big apple does not look big.",
+   "Piling on rust, cracks and dirt: it drifts to style 82 (bohemian collage) or 83 (biomechanical).",
+   "Changing the angle of a checkered floor from object to object: it reads as a drawing error, not impossible space."
+  ],
+  "alias": [
+   "surrealism",
+   "metaphysical",
+   "Dali",
+   "Magritte"
+  ]
+ },
+ "82": {
+  "name": "Bohemian Surreal Collage & Photo-Drawing Hybrid",
+  "family": "Dark Contrast, Noir, Surrealism and Grotesque",
+  "line": "Real nature and rusty metal photographs join hand-drawn mechanisms and the Czech puppet animation tradition in one frame.",
+  "must": [
+   "Real rust, bark and moss texture stands in the same frame as a hand-drawn figure.",
+   "A small simple hero in a huge worn world.",
+   "Found objects used as architecture or vehicles."
+  ],
+  "breakers": [
+   "Melting photo and drawing into one texture: when the seam vanishes it becomes an ordinary realistic scene.",
+   "Using clean flat-coloured surfaces: it drifts to style 81 (surreal dream).",
+   "Adding flesh, bone and wet gloss: the melancholy toy air goes and it drifts to style 83 (biomechanical)."
+  ],
+  "alias": [
+   "photo collage",
+   "Amanita",
+   "Machinarium",
+   "Czech animation"
+  ]
+ },
+ "83": {
+  "name": "Biomechanical & Organic Grotesque",
+  "family": "Dark Contrast, Noir, Surrealism and Grotesque",
+  "line": "In the line of H.R. Giger and Zdzislaw Beksinski the boundary between bone, flesh and machine melts; the result is disturbingly organic and dark.",
+  "must": [
+   "Bone, flesh and machine turning into each other with no visible seam.",
+   "A repeating ring rhythm like ribs, spine and bellows.",
+   "A very dark frame, one narrow light and broken wet gloss on surfaces."
+  ],
+  "breakers": [
+   "Building with flat plates, right angles and open bolts: it is an ordinary scrap machine, not biomechanics.",
+   "Painting everything blood red: `04-mekan.jpg` and `01-yuz.jpg` are mostly green-grey, red is a small stain.",
+   "Lighting the frame evenly: the crowd of detail turns into unreadable texture and the sense of size goes."
+  ],
+  "alias": [
+   "biomechanical",
+   "H.R. Giger",
+   "Beksinski",
+   "organic horror"
+  ]
+ },
+ "84": {
+  "name": "Chrome Synesthesia (Rhythm Geometry)",
+  "family": "Data, Sensors, Technical Interfaces and Scientific Visualisation",
+  "line": "Shiny metal surfaces vibrating to the beat, chrome reflection and abstract high-speed geometric tunnels.",
+  "must": [
+   "Mirror chrome with black and white patches side by side (#1E1016 and #FFFFFF).",
+   "Glowing rails running to one vanishing point, or rings around one centre.",
+   "Parts repeated at equal spacing: this is the visible rhythm."
+  ],
+  "breakers": [
+   "Painting chrome with grey gradients: metal turns to plastic; midtones should be few, black and white plenty.",
+   "Fusing parts together or keeping the scene still: it drifts to style 87 (liquid chrome).",
+   "Shining everything: the dark share drops and the track and beat do not read."
+  ],
+  "alias": [
+   "chrome",
+   "rhythm game",
+   "synesthesia",
+   "tunnel"
+  ]
+ },
+ "85": {
+  "name": "Microscopic & Biological Cell Aesthetic",
+  "family": "Data, Sensors, Technical Interfaces and Scientific Visualisation",
+  "line": "A laboratory look showing glowing membranes, water-drop translucent bodies and fluid organisms as if seen under a microscope.",
+  "must": [
+   "A translucent membrane whose edge is lighter than its inside; the rim is 0.05-0.07 of the diameter.",
+   "Light coming from inside the body and a dark nucleus cutting it.",
+   "A dark liquid ground with blurry particles suspended in it."
+  ],
+  "breakers": [
+   "Drawing a dark outline on the membrane: the cell turns into a sticker and translucency is lost.",
+   "Lighting from outside: it drifts to shiny plastic marbles (11) or a Frutiger droplet (72).",
+   "Making the ground light and busy: no darkness remains for the glow to show."
+  ],
+  "alias": [
+   "microscopic",
+   "cells",
+   "microbes",
+   "flOw"
+  ]
+ },
+ "86": {
+  "name": "Macro Nature & Tilt-Shift Miniature",
+  "family": "Physical Materials, Craft, Models and Puppets",
+  "line": "A scale game where everyday things like grass, buttons and fruit become giant and shallow depth of field turns everything into a miniature world.",
+  "must": [
+   "A real object of known size nearby: a raspberry 1.03x the figure's height.",
+   "Shallow depth of field; the sharp band is about 0.16 of the height.",
+   "Real material texture in the surroundings, simple saturated single colour on the figure."
+  ],
+  "breakers": [
+   "Placing the camera high and far: the figure looks distant, not small.",
+   "Keeping everything sharp: the macro feel goes and the scene becomes an ordinary forest.",
+   "Making the surroundings of dough too: it drifts to style 9 and the scale contrast is lost."
+  ],
+  "alias": [
+   "macro",
+   "tilt-shift",
+   "miniature world",
+   "Grounded"
+  ]
+ },
+ "87": {
+  "name": "Y2K Blobject & Liquid Chrome (Metaball 3D)",
+  "family": "Period Media, Analog Distortion and Retro-Futurism",
+  "line": "Puffy 2000s form where sharp corners are erased and parts merge like mercury or molten glossy plastic.",
+  "must": [
+   "A concave neck where parts join; the base flares to 1.8x the upper width.",
+   "One smooth, very glossy skin.",
+   "A surface that takes its colour from the environment: chrome patch #FEDEC6 / #0B0607, plastic shadow #D37C51."
+  ],
+  "breakers": [
+   "Interpenetrating parts and leaving the join line: it turns into a toy (11).",
+   "Painting chrome with grey gradients: unless dark and light patches sit side by side the metal does not even look like foil, it looks like plastic.",
+   "Adding sky, water drops and grass on top: it drifts to style 72 (Frutiger Aero)."
+  ],
+  "alias": [
+   "Y2K",
+   "blobject",
+   "liquid chrome",
+   "metaball"
+  ]
+ },
+ "88": {
+  "name": "Stick-Figure Minimalism",
+  "family": "Cel-Shading and Western 2D Animation",
+  "line": "A funny web drawing where detail is reduced to zero and a figure with a single-line body puts all its expression into pose and gesture.",
+  "must": [
+   "The body is one line of even thickness: 1.8% or 5.4% of height.",
+   "A circle head and a two-dot face: eye 0.11 of face width.",
+   "An exaggerated gesture readable at a glance."
+  ],
+  "breakers": [
+   "Adding volume, muscle or clothes to the body: it drifts to style 110 (geometric TV cartoon).",
+   "Standing the figure bolt upright and symmetrical: only a toilet sign is left.",
+   "Giving the line a tapered brush end or paper texture: it turns into style 89 or an ink drawing."
+  ],
+  "alias": [
+   "stick figure",
+   "doodle comic",
+   "xkcd"
+  ]
+ },
+ "89": {
+  "name": "Chalkboard & Notebook Crayon Texture",
+  "family": "Physical Materials, Craft, Models and Puppets",
+  "line": "Drawing that looks made with crayon and ballpoint on a notebook page or with dusty chalk on a blackboard, always showing the surface below.",
+  "must": [
+   "The ground shows through the drawing: 29% gaps in loose fill.",
+   "What the ground is reads at first glance: eraser dust, fold mark or ruled line.",
+   "The edge breaks grain by grain and thickness changes with pressure."
+  ],
+  "breakers": [
+   "Laying the texture like a screen filter over flat-colour drawing: grain covers the whole screen instead of the mass and the material feel goes.",
+   "Using a fully black board and perfect vector lines: it drifts to style 88.",
+   "Giving chalk soft shadow and glow: chalk emits no light and looks like a neon sign."
+  ],
+  "alias": [
+   "chalk",
+   "chalkboard",
+   "crayon",
+   "notebook doodle"
+  ]
+ },
+ "90": {
+  "name": "90s OVA / Retro Cyberpunk Anime",
+  "family": "Anime Schools",
+  "line": "Hard black shadow masses, halation light bleeding around, VHS grain and hand-drawn action.",
+  "must": [
+   "A large shadow mass sunk in black (#000000).",
+   "A soft light halo next to the hard shadow.",
+   "VHS grain and scan lines over the picture."
+  ],
+  "breakers": [
+   "Making shadow grey or pale: the frame drifts to modern clean anime.",
+   "Spreading the halo over the whole frame: black turns grey and the hard cut is lost.",
+   "Lighting everything at the same brightness: it approaches style 97 (Trigger)."
+  ],
+  "alias": [
+   "90s anime",
+   "OVA",
+   "retro cyberpunk anime",
+   "Akira"
+  ]
+ },
+ "91": {
+  "name": "Ghibli Gouache & Poster Color Naturalism",
+  "family": "Anime Schools",
+  "line": "A traditional Japanese animation style that places characters with thin warm-black/brown outlines and clean one-step cel shading inside hand-painted matte gouache / poster colour nature and architecture backgrounds.",
+  "must": [
+   "Layer separation between characters with thin constant outlines (#070000 / #8A5A4E, about 0.21% of full height) and one-step clean cel shading, and outline-free matte gouache/poster-colour backgrounds.",
+   "Naturalistic proportions (child about 4.9 heads, eye width 15-20% of the face, hand/face 0.77) and character skin shadow that shifts to warm grey-beige instead of black.",
+   "A matte pigment palette of low-medium saturation (HSV S 28.2), visible opaque brush texture and a wide tonal range (contrast 78.4)."
+  ],
+  "breakers": [
+   "Adding black outlines to background architecture or nature and destroying the character-background separation and the painted gouache feel.",
+   "Using digital-airbrush-soft oversaturated (HSV S > 60) neon skies, sharp lens flare or plastic PBR gloss.",
+   "Drawing character eyes larger than 30% of the face, the chin too pointed and the outline thick and wildly varying."
+  ],
+  "alias": [
+   "Ghibli",
+   "Studio Ghibli",
+   "gouache background",
+   "Miyazaki",
+   "cozy",
+   "cosy"
+  ]
+ },
+ "92": {
+  "name": "Shinkai Hyper-Real Light & Atmosphere",
+  "family": "Anime Schools",
+  "line": "Photo-detailed clouds, strong sun shafts, lens flare and wet-ground reflections combined with a clean anime character.",
+  "must": [
+   "Sun shafts and flare that also pass over the character.",
+   "Very detailed sky and setting, simple clean character.",
+   "Contrast of warm light (#F9EECE) and cool shadow (#3A564C)."
+  ],
+  "breakers": [
+   "Giving the character photo detail too: it no longer separates from the background.",
+   "Putting the shaft only on the background: the character looks pasted on.",
+   "Making shadow grey or black: coloured shadow builds this style's light."
+  ],
+  "alias": [
+   "Shinkai",
+   "Your Name",
+   "anime sky",
+   "lens flare"
+  ]
+ },
+ "93": {
+  "name": "Washi Paper and Traditional Pattern Layer (Unmoving Plaid)",
+  "family": "Anime Schools",
+  "line": "The whole frame is covered with static Japanese paper texture, gold leaf and kimono fabric patterns.",
+  "must": [
+   "Paper texture covering the whole frame that does not slide with objects.",
+   "Traditional pattern that leaves no empty surface.",
+   "A shadowless, pale, almost empty face (#EDE3E2) in the middle of the pattern."
+  ],
+  "breakers": [
+   "Tying the paper to the object's UV: each part looks like a separately wrapped toy.",
+   "Adding shading to skin and cloth: it drifts to style 120 (modern anime game).",
+   "Filling the face with pattern too: no calm area is left for the eye to rest."
+  ],
+  "alias": [
+   "washi",
+   "kimono pattern",
+   "Mononoke",
+   "unmoving plaid"
+  ]
+ },
+ "94": {
+  "name": "Yuasa Fluid Sketch & Elastic Perspective",
+  "family": "Anime Schools",
+  "line": "Crooked line that stretches anatomy and perspective by emotion, rough pencil texture and shadowless flat colour blocks.",
+  "must": [
+   "Limbs and perspective that stretch with emotion.",
+   "A shaky brown pencil line that changes thickness suddenly (#4F3530).",
+   "A few large flat colour blocks without shadow."
+  ],
+  "breakers": [
+   "Cleaning the line and making it black: it turns into ordinary TV anime and the pencil feel goes.",
+   "Distorting every limb at once: Peco and Smile are near normal proportion when standing; distortion happens only at accent moments.",
+   "Putting an elbow corner and sharp tip on a stretched arm: it drifts to style 97 (Trigger)."
+  ],
+  "alias": [
+   "Yuasa",
+   "Ping Pong the Animation",
+   "elastic perspective",
+   "sketchy anime"
+  ]
+ },
+ "95": {
+  "name": "Shaft Avant-Garde Collage & Theatrical Staging",
+  "family": "Anime Schools",
+  "line": "Real photo texture, abstract architecture, sudden palette changes and text cards collided by sharp editing.",
+  "must": [
+   "Contrast between a clean textureless figure and a texture-filled collage setting.",
+   "Flat panels seen head-on and overlapping.",
+   "Sudden palette changes and text cards."
+  ],
+  "breakers": [
+   "Giving the character photo texture too: it drifts to style 82 (bohemian surreal collage).",
+   "Giving panels real perspective and shadow: it becomes an ordinary room, not a set.",
+   "Working white and pale by looking at average colour numbers: those numbers belong to the paper."
+  ],
+  "alias": [
+   "Shaft",
+   "Monogatari",
+   "avant-garde anime",
+   "collage staging"
+  ]
+ },
+ "96": {
+  "name": "Gekiga / Seinen Realistic Ink Hatching",
+  "family": "Anime Schools",
+  "line": "An adult line that drops the big-eyed anime template and is built with realistic facial bone, hard jaw and ink hatching.",
+  "must": [
+   "Realistic facial bone and a hard jaw instead of big eyes.",
+   "Clusters of tapered ink hatching on bone and wear spots.",
+   "Near-black outline (#131414) over broken earth and steel colours, with a hard brown shadow (#91654A)."
+  ],
+  "breakers": [
+   "Spreading hatching evenly over all shadow: it drifts to style 16 (comic book) and the face looks dirty.",
+   "Raising and brightening the eyes and reducing the nose to a dot: age and weight are lost, leaving an ordinary anime face.",
+   "Pushing shadow to purple, reducing the torso to a triangle or adding saturated neon: it drifts to style 97 (Trigger)."
+  ],
+  "alias": [
+   "gekiga",
+   "seinen",
+   "realistic manga",
+   "ink hatching"
+  ]
+ },
+ "97": {
+  "name": "Trigger Kinetic Exaggeration & Sharp Geometry",
+  "family": "Anime Schools",
+  "line": "A language that puts speed first with sharp triangular silhouettes, exploding perspective, neon action lines and rough brush effects.",
+  "must": [
+   "Sharp, triangular silhouette.",
+   "A single-step, knife-cut, hue-shifted shadow (#7F4957).",
+   "Exaggerated perspective and speed lines."
+  ],
+  "breakers": [
+   "Softening the shadow: it drifts to style 120 (modern anime game).",
+   "Staying within real lens proportions: the action frame looks static.",
+   "Putting neon everywhere: the accent is lost."
+  ],
+  "alias": [
+   "Trigger",
+   "Kill la Kill",
+   "Promare",
+   "kinetic anime"
+  ]
+ },
+ "98": {
+  "name": "2.5D Limited-Frame Anime / ArcSys School",
+  "family": "Anime Schools",
+  "line": "A 3D model that looks like hand-drawn anime through hand-tuned light direction, variable-width outline and a deliberately lowered frame rate.",
+  "must": [
+   "A sharply bounded single shadow with a shadow colour chosen per material (on skin #FEDFCA and #88534F).",
+   "A variable-width outline that is not pure black (about 0.38%).",
+   "Shadow cleaned with custom normals and a deliberately lowered frame rate."
+  ],
+  "breakers": [
+   "Leaving the computed shadow as is: broken islands appear on the face and it shows it is 3D.",
+   "A black outline of the same width everywhere: it drifts to style 4.",
+   "Smooth, in-betweened animation: even if the still frame is right, the motion looks 3D."
+  ],
+  "alias": [
+   "Guilty Gear",
+   "ArcSys",
+   "2.5D anime",
+   "anime toon shader"
+  ]
+ },
+ "99": {
+  "name": "70s-90s Shojo Pastel & Floral Aesthetic",
+  "family": "Anime Schools",
+  "line": "A tall slender figure, rose and star ornaments wrapping the screen, pastel watercolour gradients and frames broken by emotion.",
+  "must": [
+   "A tall slender figure (7.3 heads) and a thin even outline (0.13%).",
+   "Rose or star ornament wrapping the scene.",
+   "A cool watercolour ground with brush marks behind a flat-painted figure."
+  ],
+  "breakers": [
+   "Making shadow grey or brown: skin looks dirty and the pastel is lost.",
+   "Thickening the outer outline: it drifts to style 106 (Art Nouveau).",
+   "Rounding and shortening head and torso: the elegant figure becomes a child character."
+  ],
+  "alias": [
+   "shojo",
+   "shoujo manga",
+   "roses",
+   "70s anime"
+  ]
+ },
+ "100": {
+  "name": "Kagenashi (Shadowless Flat) & Raw Sakuga Burst",
+  "family": "Anime Schools",
+  "line": "A character with no shadows and simple lines in normal scenes that suddenly turns into raw pencil and thick paint strokes at the peak of the action.",
+  "must": [
+   "No light shading on the character: cheek #FCDEC4, under chin #FDDFC5.",
+   "A completely flat character next to a painted, textured setting.",
+   "A sudden switch to raw pencil and thick paint strokes at the peak."
+  ],
+  "breakers": [
+   "Adding \"a little shadow\" under the chin: it turns into ordinary TV anime.",
+   "Painting the setting flat too: the character does not stand out and the scene looks unfinished.",
+   "Holding the burst long or drawing normal scenes sketchy too: it drifts to style 94 (Yuasa)."
+  ],
+  "alias": [
+   "kagenashi",
+   "shadowless anime",
+   "sakuga",
+   "FLCL"
+  ]
+ },
+ "101": {
+  "name": "Graffiti Punk / Street Aesthetic",
+  "family": "Cel-Shading and Western 2D Animation",
+  "line": "Thick-outlined cel shading, spray writing, warped city perspective, clashing saturated colour and long-legged figures in big shoes.",
+  "must": [
+   "A long leg on a big shoe and skate (block 1.45x the head).",
+   "A single saturated-colour outfit inside a black outline (#020104) with one hard shadow.",
+   "A leaning city and spray writing on walls."
+  ],
+  "breakers": [
+   "Leaving shoes at real size: the figure turns into an ordinary toon character, style 4.",
+   "Darkening shadow with grey: yellow and blue get dirty and the street air goes.",
+   "Keeping the horizon level: with upright buildings the scene looks like a cartoon neighbourhood."
+  ],
+  "alias": [
+   "graffiti",
+   "street art",
+   "Jet Set Radio",
+   "spray paint"
+  ]
+ },
+ "102": {
+  "name": "Mexican Folk Art / Papel Picado",
+  "family": "Historical Art, Folk Art and Decorative Traditions",
+  "line": "Cut paper ornament, skull and flower motifs, angular geometric bodies and very saturated warm colour.",
+  "must": [
+   "Cut paper logic: a motif drawn with holes, all pieces connected.",
+   "Skull and flower side by side.",
+   "Angular body and the fully saturated colour group #CF0887, #BA0700, #FBC80A."
+  ],
+  "breakers": [
+   "Forgetting the motif: flat triangle bodies alone turn into style 110.",
+   "Making the skull scary: cracks, blood and dirty bone erase the festive face of this style.",
+   "Pulling colours to pastel or using black shadow: shadow should be a deep tone of the same colour."
+  ],
+  "alias": [
+   "papel picado",
+   "Mexican folk art",
+   "Day of the Dead",
+   "Guacamelee"
+  ]
+ },
+ "103": {
+  "name": "Indian Miniature",
+  "family": "Historical Art, Folk Art and Decorative Traditions",
+  "line": "Flat perspective, profile faces, fine gold ornament, patterned ground and frame, a rich red, orange and blue palette.",
+  "must": [
+   "Profile face and flat perspective.",
+   "Skin rounded with a soft tone like #A48972 at its edge in front of a flat background.",
+   "Fine gold ornament, patterned ground and frame."
+  ],
+  "breakers": [
+   "Drawing a black even outline: it turns into a comic like style 18 (ligne claire).",
+   "Adding one-directional light and cast shadow: the figure detaches from the background and the flat page breaks.",
+   "Spreading pattern everywhere: the empty background is lost and jewellery and face do not read."
+  ],
+  "alias": [
+   "Indian miniature",
+   "Mughal painting",
+   "Raji"
+  ]
+ },
+ "104": {
+  "name": "Map and Cartography",
+  "family": "Historical Art, Folk Art and Decorative Traditions",
+  "line": "Old paper ground, coast hatching, mountain and forest symbols, a compass rose and handwritten place names.",
+  "must": [
+   "A coast seen from above and symbols seen from the side in the same frame.",
+   "Horizontal hatching from the coast into the sea and #1B260B ink.",
+   "Translucent region paint, dark at the edge and light inside (#889B64 → #AAB893)."
+  ],
+  "breakers": [
+   "Filling a region with one flat colour: it turns into a modern atlas or style 67 (flat / vector).",
+   "Turning coast hatching perpendicular to the shore: it looks like sun rays; on these maps the line is always horizontal.",
+   "Drawing mountains as relief shaded from above: it looks like a satellite map and the symbol does not read."
+  ],
+  "alias": [
+   "map",
+   "cartography",
+   "old atlas",
+   "fantasy map"
+  ]
+ },
+ "105": {
+  "name": "90s Early Web (GeoCities)",
+  "family": "Data, Sensors, Technical Interfaces and Scientific Visualisation",
+  "line": "Tiled background patterns, low-colour GIF images, bevelled buttons and badly aligned text.",
+  "must": [
+   "A visible tiled ground with text written directly on it.",
+   "Bevelled buttons with 4 px light/dark edges and an unblurred grey shadow.",
+   "Few-colour, jagged-edged GIF images with mixed alignment and multicoloured text."
+  ],
+  "breakers": [
+   "Using soft shadow, translucent glass and glossy gradients: it drifts to style 72 (Frutiger Aero).",
+   "Snapping everything to a grid with two colours and one typeface: it looks like a present-day site.",
+   "Multiplying windows and icons instead of a page: it becomes style 65 (fake OS and desktop)."
+  ],
+  "alias": [
+   "GeoCities",
+   "90s web",
+   "Hypnospace Outlaw",
+   "old internet"
+  ]
+ },
+ "106": {
+  "name": "Art Nouveau",
+  "family": "Historical Art, Folk Art and Decorative Traditions",
+  "line": "Curving organic frames, long hair and plant motifs, thick outer but thin inner outlines, gold and pale earth colours.",
+  "must": [
+   "A long S curve ending in a ring: hair, stem and strip share the same line.",
+   "Thick outer, thin inner brown line (3.6x, #56483B).",
+   "A circle behind the head and a plant frame around it."
+  ],
+  "breakers": [
+   "Arranging ornament with a ruler and equal spacing: the result becomes style 68, Art Deco.",
+   "Using the same thick black outline everywhere: it looks like a comic.",
+   "Working the face as much as the hair: no empty place is left for the eye to rest."
+  ],
+  "alias": [
+   "Art Nouveau",
+   "Mucha",
+   "Gris"
+  ]
+ },
+ "107": {
+  "name": "Fine-Line Book Illustration",
+  "family": "Comics, Ink, Sketch and Print",
+  "line": "Dense architecture, bark and pattern detail woven with thin patient inner lines; pale paint on top and a frame set like a book page.",
+  "must": [
+   "Thin but closed outline, with patient lines inside that change direction by material.",
+   "Pale paint under the line, one saturated accent in the frame (#CB5946 cloak).",
+   "Book plate layout: large nature or architecture, small figure, frame and margin."
+  ],
+  "breakers": [
+   "Hatching the face as much as the tree: the face ages and the focus is lost.",
+   "Finishing everywhere with the same black line and saturation: distance does not read.",
+   "Drawing branches and skirt hem ruler-straight at one width: it turns into a technical drawing."
+  ],
+  "alias": [
+   "fine line",
+   "book illustration",
+   "pen and ink",
+   "storybook engraving"
+  ]
+ },
+ "108": {
+  "name": "Sterile White & Color Coding",
+  "family": "Graphic Design, Poster and Architectural Minimalism",
+  "line": "A textureless white space; colour only shows direction, threat or interaction.",
+  "must": [
+   "A lit but textureless white space (about 73.2% of the `02-vucut.jpg` frame).",
+   "A small amount of saturated colour carrying one meaning (4.2%, #FE000B).",
+   "Shadow shifting toward blue or cyan (#7B91A7)."
+  ],
+  "breakers": [
+   "Using the signal colour for decoration too: the player cannot see what matters.",
+   "Adding dirt, plaster and stains to walls: the space turns into an abandoned place.",
+   "Leaving white shadowless and flat: depth is lost and the result becomes style 67."
+  ],
+  "alias": [
+   "sterile white",
+   "colour coding",
+   "Mirror's Edge",
+   "Portal"
+  ]
+ },
+ "109": {
+  "name": "Modern Hi-Bit Pixel Art",
+  "family": "Pixel, Voxel and Low-Resolution Retro",
+  "line": "Wide-palette pixel drawing not bound by old hardware limits; soft light, fluid animation and detailed surroundings.",
+  "must": [
+   "A single integer pixel grid: every drawing in the scene uses the same pixel size (Eastward 3, Hyper Light Drifter 4, NEURODIVER 5).",
+   "Few colours per part, many per scene: portrait 20, night scene 211.",
+   "Detailed surroundings and soft light layered on top."
+  ],
+  "breakers": [
+   "Mixing pixel sizes or rotating the figure to in-between angles: the grid breaks.",
+   "Shrinking a large drawing and calling it \"pixel art\": semi-transparent mud and hundreds of needless colours remain on edges.",
+   "Cutting colours to 4-16: it drifts to style 58 (micro-pixel and fantasy console)."
+  ],
+  "alias": [
+   "hi-bit pixel art",
+   "modern pixel art",
+   "Owlboy",
+   "Eastward"
+  ]
+ },
+ "110": {
+  "name": "Geometric TV Cartoon",
+  "family": "Cel-Shading and Western 2D Animation",
+  "line": "Flat-coloured figures that look cut from squares, circles and triangles, very few lines, silhouettes without outer outline and graphic backgrounds.",
+  "must": [
+   "A silhouette built from straight edges and single arcs whose basic shape reads at a glance.",
+   "No outer outline; line only on the face and a few folds (5.0 px).",
+   "Single-tone flat colour and a graphic ground with few layers."
+  ],
+  "breakers": [
+   "Surrounding the figure with a thin black line: it drifts to style 121.",
+   "Rounding corners or adding muscle and cloth folds: the basic shape does not read.",
+   "Leaving the ground at the figure's brightness: with no outline the figure disappears."
+  ],
+  "alias": [
+   "geometric cartoon",
+   "Cartoon Network",
+   "Samurai Jack",
+   "Adventure Time"
+  ]
+ },
+ "111": {
+  "name": "Classic Disney 2D Animation",
+  "family": "Cel-Shading and Western 2D Animation",
+  "line": "A fluid figure built from round masses, thin coloured outline, one-step soft shadow, painted gouache background, squash and stretch.",
+  "must": [
+   "A thin even outline in a darker version of the fill.",
+   "A body built from round masses standing on a single curve.",
+   "The flat-painted figure stands apart from the textured gouache ground."
+  ],
+  "breakers": [
+   "Drawing the same black line everywhere: it drifts to style 91 or a TV cartoon.",
+   "Drawing arms and legs with two parallel edges: the figure looks like a puppet.",
+   "Outlining the background too: the figure does not separate from the ground."
+  ],
+  "alias": [
+   "classic Disney",
+   "2D animation",
+   "squash and stretch",
+   "hand drawn"
+  ]
+ },
+ "112": {
+  "name": "Illustrative 3D / Leyendecker School",
+  "family": "Stylized 3D Game and Character Looks",
+  "line": "3D like early 20th century advertising art: shadow shifts cool, the shadow border reddens, rim light replaces outlines, clothing folds follow the silhouette.",
+  "must": [
+   "A reddening shadow border (saturation from 58 to 70).",
+   "A thin cool rim light instead of an outline (#7C8497).",
+   "A silhouette that separates at a glance and a few folds that follow it."
+  ],
+  "breakers": [
+   "Pushing shadow to black and leaving the border colourless: it turns into ordinary 3D.",
+   "Drawing outlines: it drifts to style 4 or 98.",
+   "Adding pores, fabric texture and small wrinkles to the surface: it drifts to style 6."
+  ],
+  "alias": [
+   "Leyendecker",
+   "illustrative 3D",
+   "Team Fortress 2",
+   "vintage advertising"
+  ]
+ },
+ "113": {
+  "name": "Angular Hand-Painted Character",
+  "family": "Stylized 3D Game and Character Looks",
+  "line": "A character of near-real proportions with angular jaw and brows, hair as one clean mass and pore-free matte painted skin; no dirt or tears.",
+  "must": [
+   "7 heads tall with a 2.44x shoulder/waist difference: a near-real but heroic body.",
+   "Angular jaw, straight bar brow and wedge nose, with soft cheeks between them.",
+   "Painted cheek and nose redness on pore-free matte skin (#DF8F70, #FCB08F)."
+  ],
+  "breakers": [
+   "Adding pores, veins, dirt or tears: it drifts to style 6 (semi-realistic).",
+   "Enlarging the head or the eyes: it becomes a cartoon or style 10 (chibi).",
+   "Making hair strand by strand or with hair cards: the single-mass silhouette breaks."
+  ],
+  "alias": [
+   "angular",
+   "hand painted character",
+   "stylised hero"
+  ]
+ },
+ "114": {
+  "name": "Sea of Thieves-Style Painted Adventure 3D",
+  "family": "Stylized 3D Game and Character Looks",
+  "line": "Curved exaggerated silhouettes, thick simple forms, wide colour gradients with a hand-painted feel, little surface noise, stylized water and clouds.",
+  "must": [
+   "A curved, exaggerated silhouette and thick simple form.",
+   "Warm shadow with wide gradients shifting to red (from #FCB98C to #360F05).",
+   "A noise-free painted surface and cool light at the edge."
+  ],
+  "breakers": [
+   "Adding fine roughness and realistic leather texture: it drifts to style 3 (stylized PBR) or realism.",
+   "Giving every character the same body.",
+   "Leaving masts, planks and shoulders as straight as if drawn with a ruler."
+  ],
+  "alias": [
+   "Sea of Thieves",
+   "painted adventure",
+   "pirate",
+   "cozy",
+   "cosy"
+  ]
+ },
+ "115": {
+  "name": "Supercell-Style Clean Mobile 3D",
+  "family": "Stylized 3D Game and Character Looks",
+  "line": "Chubby short body, big head and hands, rounded thick edges, clean colour and a silhouette readable on a small screen.",
+  "must": [
+   "Short body and big head (about 3.4 heads).",
+   "Wide rounded edges and thick parts.",
+   "Clean saturated colour that stays saturated in shadow (skin saturation from 43 to 72)."
+  ],
+  "breakers": [
+   "Thin parts, sharp edges and tiny ornament: they flicker on a phone and do not read.",
+   "Grey or black shadow: the colour gets dirty and looks like plastic.",
+   "Enlarging the eyes a lot and emptying the face: it drifts to style 10."
+  ],
+  "alias": [
+   "Supercell",
+   "Clash Royale",
+   "Clash of Clans",
+   "mobile 3D",
+   "cozy",
+   "cosy"
+  ]
+ },
+ "116": {
+  "name": "PS2-Era Stylized 3D",
+  "family": "Stylized 3D Game and Character Looks",
+  "line": "Low-poly, warped-proportion models, hand-painted low-resolution textures and a strong silhouette recognised from far away.",
+  "must": [
+   "Warped proportion and a silhouette recognised from far away (on Raz the head is 2.0x the shoulders).",
+   "A broken silhouette and soft inner shading seen together.",
+   "Detail and light are not in the geometry but in the low-resolution hand-painted texture."
+  ],
+  "breakers": [
+   "Adding normal maps and shiny PBR metal: it drifts to style 3.",
+   "Using pixelated, jittering textures: it drifts to the PS1 era.",
+   "Rounding the silhouette completely or leaving faces flat-coloured: the first drifts to a modern mobile game, the second to style 1."
+  ],
+  "alias": [
+   "PS2",
+   "Jak and Daxter",
+   "Psychonauts",
+   "early 2000s 3D"
+  ]
+ },
+ "117": {
+  "name": "Dark Fantasy Oil Painting Illustration",
+  "family": "Painterly, Canvas and Storybook Illustration",
+  "line": "Strong anatomy, one dramatic light, dark earth colours; detail gathers only at the focus and brush marks are visible.",
+  "must": [
+   "One dramatic light and merged dark shadow (from #E5EBE5 to #151417).",
+   "Strong anatomy and readable muscle masses.",
+   "Detail gathered only at the focus and visible brush marks."
+  ],
+  "breakers": [
+   "Working everywhere at the same detail: the eye does not know where to look.",
+   "Keeping shadow coloured and light: it drifts to style 5 (painterly) or a storybook.",
+   "Slapping a uniform brush filter on the surface: strokes do not follow form and look fake."
+  ],
+  "alias": [
+   "dark fantasy",
+   "oil painting",
+   "Frazetta",
+   "Diablo"
+  ]
+ },
+ "118": {
+  "name": "Shonen Manga",
+  "family": "Comics, Ink, Sketch and Print",
+  "line": "Clean black ink, variable-width outline, simple solid muscle forms, speed lines, screentone and exaggerated expression.",
+  "must": [
+   "Ink line whose thickest is 13.0x its thinnest.",
+   "White face, flat black hair and cloth, only hatching in between.",
+   "Expression that pushes the limits of the face and speed lines flowing to the centre."
+  ],
+  "breakers": [
+   "Drawing even-width lines: it drifts toward style 18 (ligne claire).",
+   "Painting shadow with grey gradients: the ink feel goes.",
+   "Building the face with realistic bone and small eyes: it becomes style 96 (gekiga)."
+  ],
+  "alias": [
+   "shonen manga",
+   "manga",
+   "speed lines",
+   "screentone"
+  ]
+ },
+ "119": {
+  "name": "Webtoon Style (Manhwa)",
+  "family": "Comics, Ink, Sketch and Print",
+  "line": "Vertically scrolled panels, thin digital outline, shading mixing soft and hard, glowing effect colour and tall slender figures.",
+  "must": [
+   "Panels laid out for vertical scrolling.",
+   "A sharp shadow over a soft gradient and a thin dark outline.",
+   "A glowing effect colour next to a dark area: #F1623B next to #121212."
+  ],
+  "breakers": [
+   "Using screentone and thick ink hatching: it drifts to style 118 (shonen manga) or 16 (comic book).",
+   "Brightening everything equally: the effect is not distinct and the frame resembles the light-ground showcase art of style 120.",
+   "Enlarging the head and shortening the body: the tall slender figure is lost."
+  ],
+  "alias": [
+   "webtoon",
+   "manhwa",
+   "vertical scroll comic",
+   "Solo Leveling"
+  ]
+ },
+ "120": {
+  "name": "Modern Anime Game Illustration",
+  "family": "Anime Schools",
+  "line": "Detailed glossy eyes, thin coloured outline, softly painted skin, hard-cut shadow, multi-part costume and light background lighting.",
+  "must": [
+   "Detailed, layered and glossy eyes.",
+   "A thin coloured outline: #FF6960 on skin, #23702C on hair.",
+   "Light skin shadow saturating toward pink, and rendered hair."
+  ],
+  "breakers": [
+   "Putting grey or brown shadow on skin: the face looks dirty. Dark scenes are the exception.",
+   "Making all lines black: it drifts toward style 4 (cel-shaded).",
+   "Passing off the eye as a single-colour circle."
+  ],
+  "alias": [
+   "anime game art",
+   "gacha",
+   "Genshin Impact",
+   "modern anime"
+  ]
+ },
+ "121": {
+  "name": "Rounded Modern TV Cartoon",
+  "family": "Cel-Shading and Western 2D Animation",
+  "line": "Round soft lines, thin even outline, dot or round eyes, flat colour and painted backgrounds.",
+  "must": [
+   "Round silhouette and jointless tube arms and legs.",
+   "A thin outline of equal width everywhere, 0.47% of height.",
+   "Small dot eyes and flat colour with little shading."
+  ],
+  "breakers": [
+   "Adding corners and straight edges: it drifts to style 110 (geometric TV cartoon).",
+   "Darkening shadow with black or giving soft gradients: the flat cartoon colour gets dirty.",
+   "Using a thick-to-thin brush outline or drawing muscles and joints: it turns into a comic figure."
+  ],
+  "alias": [
+   "modern cartoon",
+   "Steven Universe",
+   "Gravity Falls",
+   "rounded TV cartoon"
+  ]
+ },
+ "122": {
+  "name": "WPA National Park Poster",
+  "family": "Graphic Design, Poster and Architectural Minimalism",
+  "line": "Depth from stacked flat colour layers, a limited palette, mist and sunset steps, simple tree and mountain silhouettes, no outlines.",
+  "must": [
+   "Sharp-edged flat colour layers darkening from back to front.",
+   "A step inside a layer that lightens toward the bottom (#283745 → #5B675F).",
+   "A palette limited to 4-6 colours and outline-free silhouettes."
+  ],
+  "breakers": [
+   "Drawing leaves and bark one by one on trees: it drifts to style 28 (Eyvind Earle).",
+   "Leaving all layers at the same brightness: depth is lost and it becomes style 67 (flat).",
+   "Blurring layer edges: the screen-print cut goes."
+  ],
+  "alias": [
+   "WPA",
+   "national park poster",
+   "travel poster",
+   "Firewatch",
+   "cozy",
+   "cosy"
+  ]
+ },
+ "123": {
+  "name": "Ottoman Miniature and Iznik Tile",
+  "family": "Historical Art, Folk Art and Decorative Traditions",
+  "line": "A perspective-free stacked composition, thin outline, shadowless flat colour and gold detail; on tiles, tulip, carnation and saz leaf on a white ground.",
+  "must": [
+   "Figures that do not shrink with distance, stacked upward (86 and 76 px).",
+   "Shadowless flat colour, thin even outline and gold detail.",
+   "Tulip, carnation and saz leaf in cobalt, turquoise and coral on a white ground."
+  ],
+  "breakers": [
+   "Building vanishing-point perspective: the scene stops being a miniature and turns into a historical comic.",
+   "Giving the kaftan light and shade: the flat colour area breaks and the pattern does not read.",
+   "Filling the tile ground with colour too: the white gap separating motifs is lost and it drifts to the dense weave of style 76 (Islamic geometry)."
+  ],
+  "alias": [
+   "Ottoman miniature",
+   "Iznik tile",
+   "Turkish tile art",
+   "tulip"
+  ]
+ },
+ "124": {
+  "name": "Van Gogh Starry Night (Swirling Impasto)",
+  "family": "Painterly, Canvas and Storybook Illustration",
+  "line": "Long, thick directional strokes line up like flow lines; they build swirls and halos in the sky and flame in the tree; navy against yellow, with a dark outline on objects.",
+  "must": [
+   "Direction field: in the swirl the inward deflection falls from 44° to 18°, on a star at most 5° remains.",
+   "Long, separate raised strokes: width/length 0.18 in the sky, 0.10 in the cypress, 0.11 in the portrait ground.",
+   "Little yellow inside wide navy: in the sky blue is 11x the yellow; yellow gathers only at light sources."
+  ],
+  "breakers": [
+   "Shortening strokes into dots: as width/length nears 0.43 it drifts to style 13 (impressionist), and evenly spaced dots drift to 127 (Seurat).",
+   "Merging strokes into flat wavy ribbons: it drifts to style 126 (Munch); here each ribbon is made of separate strokes with the ground showing between.",
+   "Drawing stars as spirals like the swirl, or sprinkling equal swirls everywhere: the sky has two swirls, celestial bodies are closed rings."
+  ],
+  "alias": [
+   "Van Gogh",
+   "Starry Night",
+   "swirl",
+   "impasto"
+  ]
+ },
+ "125": {
+  "name": "Klimt Gold & Ornament",
+  "family": "Historical Art, Folk Art and Decorative Traditions",
+  "line": "A softly painted realistic face and hands set with a sharp edge into flat surfaces of volume-less gold and motif.",
+  "must": [
+   "A sharp border between soft skin and flat pattern: 3.9 px outside, 15 px inside the face.",
+   "Motif that does not follow volume: it does not narrow at the edge (1.15) and the gold does not vary more than 5 points from left to right.",
+   "A motif vocabulary split into regions and mottled gold spread under the whole picture."
+  ],
+  "breakers": [
+   "Making the gold real metal: mirror reflection and highlight lines turn the flat surface into volume.",
+   "Wrapping the pattern with UVs like cloth and bending it in folds: the result is an ordinary 3D figure in a patterned dress.",
+   "Building the face with pattern or thick line too: it drifts to style 106 (Art Nouveau); on skin the line should stay at 0.0036 of the head."
+  ],
+  "alias": [
+   "Klimt",
+   "gold leaf",
+   "ornament",
+   "The Kiss"
+  ]
+ },
+ "126": {
+  "name": "Munch Wavy Expressionism",
+  "family": "Painterly, Canvas and Storybook Illustration",
+  "line": "The same long wavy ribbon builds sky, water and clothing, the face is a mask reduced to a few marks, and cardboard or canvas shows under thin paint.",
+  "must": [
+   "A long wave that grows downward: length 0.51 H, crest-trough difference from 0.008 H to 0.048 H.",
+   "A mask face with few marks: 10 marks, 5.5 points of shade difference.",
+   "Thin paint and visible ground: cardboard #A87A58 or primer #CAB9B4."
+  ],
+  "breakers": [
+   "Breaking the wave into short strokes, turning it into swirls and raising the paint: it drifts to style 124 (Van Gogh Starry Night).",
+   "Making the whole scene wave: without a straight bridge or log you cannot see what the wave distorts.",
+   "Adding eyelids, lips and cheek shading to the face or drawing a single black outline: the mask turns into a comic face."
+  ],
+  "alias": [
+   "Munch",
+   "The Scream",
+   "expressionism",
+   "wavy"
+  ]
+ },
+ "127": {
+  "name": "Seurat Pointillism",
+  "family": "Painterly, Canvas and Storybook Illustration",
+  "line": "The whole surface is built from separate colour dots of about 2-4 mm; colour mixes not on the palette but when seen from afar; figures are still simple cylinders and a dotted border band runs round the picture.",
+  "must": [
+   "Unmixed, nearly round separate dots: width/length 0.73-0.89 on most surfaces, size 0.012-0.029 of the head.",
+   "Contrasting colour within one area: 6% orange on shaded grass, 24% warm dots on grey ground.",
+   "Still, corner-free upright figures and a dotted band around the picture."
+  ],
+  "breakers": [
+   "Arranging dots on an even grid and giving tone by dot size: it turns into the print halftone of style 16. Here dot size varies little and colour choice builds the tone.",
+   "Dotting with light and dark of a single colour: without contrasting dots it looks like a photo filter and grey does not vibrate.",
+   "Stretching and smearing the dot: if width/length drops below 0.4 and curls along the form it drifts to style 13 or Van Gogh (124); leaving water and air loose leads to Monet (128)."
+  ],
+  "alias": [
+   "Seurat",
+   "pointillism",
+   "dots",
+   "La Grande Jatte"
+  ]
+ },
+ "128": {
+  "name": "Monet Light and Water",
+  "family": "Painterly, Canvas and Storybook Illustration",
+  "line": "Not the object but the air in between is painted. Tones of close brightness sit side by side, form dissolves in mist, and water is built with gapped horizontal strokes.",
+  "must": [
+   "Close tones: the sun has the same L* value as the sky, only its colour separates it. Turned to grey, the sun should disappear.",
+   "Distance dissolves with air: the difference between same-type objects and the ground halves at each step; colour, not line, states the boundary.",
+   "Water is open, horizontal, single-pull strokes with gaps. Reflection too is split into separate strokes, dense at the horizon and sparse in front."
+  ],
+  "breakers": [
+   "Brightening the sun, adding a halo or dropping shadow to black. The air is lost and contrast rises to the level of style 13.",
+   "Turning strokes the same way everywhere or into swirls. Here water is horizontal, grass upright, the skirt turns with its folds. Swirls belong to 124 (Van Gogh Starry Night), even dots to 127 (Seurat pointillism).",
+   "Blurring the whole picture and calling it mist. Stroke ends stay distinct; what dissolves is the colour difference (near boat and cranes in `04-mekan.jpg`)."
+  ],
+  "alias": [
+   "Monet",
+   "impressionism",
+   "water lilies",
+   "light on water"
+  ]
+ }
+}

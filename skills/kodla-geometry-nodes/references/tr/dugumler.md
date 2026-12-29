@@ -1,0 +1,116 @@
+# Düğüm ve soket adları (Blender 5.3.1 dökümü)
+
+Betiklerde kullanılan düğümler. `a.n("Raycast", {...})` öneki kendisi bulur. Biçim: soket:tür=varsayılan. `~` = o kipte kapalı soket; köşeli ayraç = aynı adlı ikinci soketin kimliği. MENU değeri arayüzdeki yazıdır.
+
+Listede olmayan düğüm için: `d=t.nodes.new(tip); print([(s.name,s.identifier,s.type,s.enabled) for s in d.inputs])`.
+
+- **GeometryNodeAccumulateField** «Accumulate Field» · ayar: data_type=FLOAT/INT/FLOAT_VECTOR/TRANSFORM; domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER<br>gir: Value:VALUE=1, Group ID[Group Index]:INT=0<br>çık: Leading:VALUE=0, Trailing:VALUE=0, Total:VALUE=0
+- **FunctionNodeAlignRotationToVector** «Align Rotation to Vector» · ayar: axis=X/Y/Z; pivot_axis=AUTO/X/Y/Z<br>gir: Rotation:ROTATION, Factor:VALUE=1, Vector:VECTOR<br>çık: Rotation:ROTATION
+- **GeometryNodeAttributeDomainSize** «Domain Size» · ayar: component=MESH/POINTCLOUD/CURVE/INSTANCES/GREASEPENCIL<br>gir: Geometry:GEOMETRY<br>çık: Point Count:INT=0, Edge Count:INT=0, Face Count:INT=0, Face Corner Count:INT=0, ~Spline Count:INT=0, ~Instance Count:INT=0, ~Layer Count:INT=0
+- **GeometryNodeAttributeStatistic** «Attribute Statistic» · ayar: data_type=FLOAT/FLOAT_VECTOR; domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER<br>gir: Geometry:GEOMETRY, Selection:BOOLEAN=True, Attribute:VALUE=0<br>çık: Mean:VALUE=0, Median:VALUE=0, Sum:VALUE=0, Min:VALUE=0, Max:VALUE=0, Range:VALUE=0, Standard Deviation:VALUE=0, Variance:VALUE=0
+- **FunctionNodeAxesToRotation** «Axes to Rotation» · ayar: primary_axis=X/Y/Z; secondary_axis=X/Y/Z<br>gir: Primary Axis:VECTOR, Secondary Axis:VECTOR<br>çık: Rotation:ROTATION
+- **FunctionNodeAxisAngleToRotation** «Axis Angle to Rotation»<br>gir: Axis:VECTOR, Angle:VALUE=0<br>çık: Rotation:ROTATION
+- **GeometryNodeBlurAttribute** «Blur Attribute» · ayar: data_type=FLOAT/INT/FLOAT_VECTOR/FLOAT_COLOR<br>gir: Value:VALUE=0, Iterations:INT=1, Weight:VALUE=1<br>çık: Value:VALUE=0
+- **FunctionNodeBooleanMath** «Boolean Math» · ayar: operation=AND/OR/NOT/NAND/NOR/XNOR/XOR/IMPLY/NIMPLY<br>gir: Boolean:BOOLEAN=False, Boolean[Boolean_001]:BOOLEAN=False<br>çık: Boolean:BOOLEAN=False
+- **GeometryNodeBoundBox** «Bounding Box»<br>gir: Geometry:GEOMETRY, Use Radius:BOOLEAN=True<br>çık: Bounding Box:GEOMETRY, Min:VECTOR, Max:VECTOR
+- **GeometryNodeCaptureAttribute** «Capture Attribute» · ayar: active_index:INT; active_item:POINTER; domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER<br>gir: Geometry:GEOMETRY, Selection:BOOLEAN=True, [__extend__]:CUSTOM<br>çık: Geometry:GEOMETRY, Selection:BOOLEAN=False, [__extend__]:CUSTOM
+- **GeometryNodeCollectionInfo** «Collection Info» · ayar: transform_space=ORIGINAL/RELATIVE<br>gir: Collection:COLLECTION, Separate Children:BOOLEAN=False, Reset Children:BOOLEAN=False<br>çık: Instances:GEOMETRY
+- **FunctionNodeCombineColor** «Combine Color» · ayar: mode=RGB/HSV/HSL<br>gir: Red:VALUE=0, Green:VALUE=0, Blue:VALUE=0, Alpha:VALUE=1<br>çık: Color:RGBA
+- **FunctionNodeCombineMatrix** «Combine Matrix»<br>gir: Column 1 Row 1:VALUE=1, Column 1 Row 2:VALUE=0, Column 1 Row 3:VALUE=0, Column 1 Row 4:VALUE=0, Column 2 Row 1:VALUE=0, Column 2 Row 2:VALUE=1, Column 2 Row 3:VALUE=0, Column 2 Row 4:VALUE=0, Column 3 Row 1:VALUE=0, Column 3 Row 2:VALUE=0, Column 3 Row 3:VALUE=1, Column 3 Row 4:VALUE=0, Column 4 Row 1:VALUE=0, Column 4 Row 2:VALUE=0, Column 4 Row 3:VALUE=0, Column 4 Row 4:VALUE=1<br>çık: Matrix:MATRIX
+- **FunctionNodeCombineTransform** «Combine Transform»<br>gir: Translation:VECTOR, Rotation:ROTATION, Scale:VECTOR<br>çık: Transform:MATRIX
+- **ShaderNodeCombineXYZ** «Combine XYZ»<br>gir: X:VALUE=0, Y:VALUE=0, Z:VALUE=0<br>çık: Vector:VECTOR
+- **FunctionNodeCompare** «Compare» · ayar: operation=LESS_THAN/LESS_EQUAL/GREATER_THAN/GREATER_EQUAL/EQUAL/NOT_EQUAL/BRIGHTER/DARKER; data_type=FLOAT/INT/VECTOR/RGBA/STRING/OBJECT/IMAGE/COLLECTION/MATERIAL/FONT/SOUND; mode=ELEMENT/LENGTH/AVERAGE/DOT_PRODUCT/DIRECTION<br>gir: A:VALUE=0, B:VALUE=0<br>çık: Result:BOOLEAN=False
+- **GeometryNodeCornersOfVertex** «Corners of Vertex»<br>gir: Vertex Index:INT=0, Weights:VALUE=0, Sort Index:INT=0<br>çık: Corner Index:INT=0, Total:INT=0
+- **GeometryNodeCurveArc** «Arc» · ayar: mode=POINTS/RADIUS<br>gir: Resolution:INT=16, ~Start:VECTOR, ~Middle:VECTOR, ~End:VECTOR, Radius:VALUE=1, Start Angle:VALUE=0, Sweep Angle:VALUE=5.5, ~Offset Angle:VALUE=0, Connect Center:BOOLEAN=False, Invert Arc:BOOLEAN=False<br>çık: Curve:GEOMETRY, ~Center:VECTOR, ~Normal:VECTOR, ~Radius:VALUE=0
+- **GeometryNodeCurveEndpointSelection** «Endpoint Selection»<br>gir: Start Size:INT=1, End Size:INT=1<br>çık: Selection:BOOLEAN=False
+- **GeometryNodeCurvePrimitiveLine** «Curve Line» · ayar: mode=POINTS/DIRECTION<br>gir: Start:VECTOR, End:VECTOR, ~Direction:VECTOR, ~Length:VALUE=1<br>çık: Curve:GEOMETRY
+- **GeometryNodeCurveSplineType** «Set Spline Type» · ayar: spline_type=CATMULL_ROM/POLY/BEZIER/NURBS<br>gir: Curve:GEOMETRY, Selection:BOOLEAN=True<br>çık: Curve:GEOMETRY
+- **GeometryNodeCurveToMesh** «Curve to Mesh»<br>gir: Curve:GEOMETRY, Profile Curve:GEOMETRY, Scale:VALUE=1, Fill Caps:BOOLEAN=False, Miter Scale:BOOLEAN=False, Miter Scale Limit:VALUE=2.36<br>çık: Mesh:GEOMETRY
+- **GeometryNodeCurveToPoints** «Curve to Points» · ayar: mode=EVALUATED/COUNT/LENGTH<br>gir: Curve:GEOMETRY, Count:INT=10, ~Length:VALUE=0.1<br>çık: Points:GEOMETRY, Tangent:VECTOR, Normal:VECTOR, Rotation:ROTATION
+- **GeometryNodeDeleteGeometry** «Delete Geometry» · ayar: mode=ALL/EDGE_FACE/ONLY_FACE; domain=POINT/EDGE/FACE/CURVE/INSTANCE/LAYER<br>gir: Geometry:GEOMETRY, Selection:BOOLEAN=True<br>çık: Geometry:GEOMETRY
+- **GeometryNodeDistributePointsOnFaces** «Distribute Points on Faces» · ayar: distribute_method=RANDOM/POISSON; use_legacy_normal:BOOLEAN<br>gir: Mesh:GEOMETRY, Selection:BOOLEAN=True, ~Distance Min:VALUE=0, ~Density Max:VALUE=10, Density:VALUE=10, ~Density Factor:VALUE=1, Seed:INT=0<br>çık: Points:GEOMETRY, Normal:VECTOR, Rotation:ROTATION
+- **GeometryNodeEdgesOfCorner** «Edges of Corner»<br>gir: Corner Index:INT=0<br>çık: Next Edge Index:INT=0, Previous Edge Index:INT=0
+- **FunctionNodeEulerToRotation** «Euler to Rotation»<br>gir: Euler:VECTOR<br>çık: Rotation:ROTATION
+- **GeometryNodeExtrudeMesh** «Extrude Mesh» · ayar: mode=VERTICES/EDGES/FACES<br>gir: Mesh:GEOMETRY, Selection:BOOLEAN=True, Offset:VECTOR, Offset Scale:VALUE=1, Individual:BOOLEAN=True<br>çık: Mesh:GEOMETRY, Top:BOOLEAN=False, Side:BOOLEAN=False
+- **GeometryNodeFaceOfCorner** «Face of Corner»<br>gir: Corner Index:INT=0<br>çık: Face Index:INT=0, Index in Face:INT=0
+- **GeometryNodeFieldAtIndex** «Evaluate at Index» · ayar: domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER; data_type=FLOAT/INT/BOOLEAN/FLOAT_VECTOR/FLOAT_COLOR/QUATERNION/FLOAT4X4<br>gir: Value:VALUE=0, Index:INT=0<br>çık: Value:VALUE=0
+- **GeometryNodeFieldMinAndMax** «Field Min & Max» · ayar: data_type=FLOAT/INT/FLOAT_VECTOR; domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER<br>gir: Value:VALUE=0, Group ID[Group Index]:INT=0<br>çık: Min:VALUE=0, Max:VALUE=0
+- **GeometryNodeFieldOnDomain** «Evaluate on Domain» · ayar: domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER; data_type=FLOAT/INT/BOOLEAN/FLOAT_VECTOR/FLOAT_COLOR/QUATERNION/FLOAT4X4<br>gir: Value:VALUE=0<br>çık: Value:VALUE=0
+- **GeometryNodeFillCurve** «Fill Curve»<br>gir: Curve:GEOMETRY, Group ID:INT=0, Mode:MENU=Triangles, Fill Rule:MENU=Even-Odd<br>çık: Mesh:GEOMETRY
+- **GeometryNodeFilletCurve** «Fillet Curve»<br>gir: Curve:GEOMETRY, Radius:VALUE=0.25, Limit Radius:BOOLEAN=False, Mode:MENU=Bézier, Count:INT=1<br>çık: Curve:GEOMETRY
+- **GeometryNodeFlipFaces** «Flip Faces»<br>gir: Mesh:GEOMETRY, Selection:BOOLEAN=True<br>çık: Mesh:GEOMETRY
+- **GeometryNodeForeachGeometryElementInput** «For Each Geometry Element Input»<br>gir: Geometry:GEOMETRY, Selection:BOOLEAN=True, [__extend__]:CUSTOM<br>çık: Index:INT=0, ~Element:GEOMETRY, [__extend__]:CUSTOM
+- **GeometryNodeForeachGeometryElementOutput** «For Each Geometry Element Output» · ayar: active_input_index:INT; active_generation_index:INT; active_main_index:INT; domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER; inspection_index:INT<br>gir: [__extend__main]:CUSTOM, Geometry[Generation_0]:GEOMETRY, [__extend__generation]:CUSTOM<br>çık: Geometry:GEOMETRY, [__extend__main]:CUSTOM, Geometry[Generation_0]:GEOMETRY, [__extend__generation]:CUSTOM
+- **GeometryNodeGridToMesh** «Grid to Mesh»<br>gir: Grid:VALUE=0, Threshold:VALUE=0.1, Adaptivity:VALUE=0<br>çık: Mesh:GEOMETRY
+- **GeometryNodeIndexSwitch** «Index Switch» · ayar: data_type=FLOAT/INT/BOOLEAN/VECTOR/RGBA/ROTATION/MATRIX/STRING/MENU/OBJECT/IMAGE/GEOMETRY/COLLECTION/MATERIAL/BUNDLE/CLOSURE/FONT/SOUND<br>gir: Index:INT=0, 0[Item_0]:VALUE=0, 1[Item_1]:VALUE=0, [__extend__]:CUSTOM<br>çık: Output:VALUE=0
+- **GeometryNodeInputIndex** «Index»<br>gir: -<br>çık: Index:INT=0
+- **GeometryNodeInputMeshEdgeAngle** «Edge Angle»<br>gir: -<br>çık: Unsigned Angle:VALUE=0, Signed Angle:VALUE=0
+- **GeometryNodeInputMeshEdgeVertices** «Edge Vertices»<br>gir: -<br>çık: Vertex Index 1:INT=0, Vertex Index 2:INT=0, Position 1:VECTOR, Position 2:VECTOR
+- **GeometryNodeInputMeshFaceArea** «Face Area»<br>gir: -<br>çık: Area:VALUE=0
+- **GeometryNodeInputNamedAttribute** «Named Attribute» · ayar: data_type=FLOAT/INT/BOOLEAN/FLOAT_VECTOR/FLOAT_COLOR/QUATERNION/FLOAT4X4<br>gir: Name:STRING=<br>çık: Attribute:VALUE=0, Exists:BOOLEAN=False
+- **GeometryNodeInputNormal** «Normal» · ayar: legacy_corner_normals:BOOLEAN<br>gir: -<br>çık: Normal:VECTOR, True Normal:VECTOR
+- **GeometryNodeInputPosition** «Position»<br>gir: -<br>çık: Position:VECTOR
+- **GeometryNodeInputSceneTime** «Scene Time»<br>gir: -<br>çık: Seconds:VALUE=0, Frame:VALUE=0
+- **GeometryNodeInputSplineCyclic** «Is Spline Cyclic»<br>gir: -<br>çık: Cyclic:BOOLEAN=False
+- **GeometryNodeInputTangent** «Curve Tangent»<br>gir: -<br>çık: Tangent:VECTOR
+- **GeometryNodeInstanceOnPoints** «Instance on Points»<br>gir: Points:GEOMETRY, Selection:BOOLEAN=True, Instance:GEOMETRY, Pick Instance:BOOLEAN=False, Instance Index:INT=0, Rotation:ROTATION, Scale:VECTOR<br>çık: Instances:GEOMETRY
+- **GeometryNodeJoinGeometry** «Join Geometry»<br>gir: Geometry:GEOMETRY<br>çık: Geometry:GEOMETRY
+- **ShaderNodeMapRange** «Map Range» · ayar: clamp:BOOLEAN; interpolation_type=LINEAR/STEPPED/SMOOTHSTEP/SMOOTHERSTEP; data_type=FLOAT/FLOAT_VECTOR<br>gir: Value:VALUE=1, From Min:VALUE=0, From Max:VALUE=1, To Min:VALUE=0, To Max:VALUE=1, ~Steps:VALUE=4, ~Vector:VECTOR, ~From Min[From_Min_FLOAT3]:VECTOR, ~From Max[From_Max_FLOAT3]:VECTOR, ~To Min[To_Min_FLOAT3]:VECTOR, ~To Max[To_Max_FLOAT3]:VECTOR, ~Steps[Steps_FLOAT3]:VECTOR<br>çık: Result:VALUE=0, ~Vector:VECTOR
+- **ShaderNodeMath** «Math» · ayar: operation=ADD/SUBTRACT/MULTIPLY/DIVIDE/MULTIPLY_ADD/POWER/LOGARITHM/SQRT/INVERSE_SQRT/ABSOLUTE/EXPONENT/MINIMUM/MAXIMUM/LESS_THAN/GREATER_THAN/SIGN/CO…; use_clamp:BOOLEAN<br>gir: Value:VALUE=0.5, Value[Value_001]:VALUE=0.5, ~Value[Value_002]:VALUE=0.5<br>çık: Value:VALUE=0
+- **GeometryNodeMergeByDistance** «Merge by Distance»<br>gir: Geometry:GEOMETRY, Selection:BOOLEAN=True, Mode:MENU=All, Distance:VALUE=0.001<br>çık: Geometry:GEOMETRY
+- **GeometryNodeMeshBoolean** «Mesh Boolean» · ayar: operation=INTERSECT/UNION/DIFFERENCE; solver=EXACT/FLOAT/MANIFOLD<br>gir: Mesh 1:GEOMETRY, Mesh 2:GEOMETRY, ~Self Intersection:BOOLEAN=False, ~Hole Tolerant:BOOLEAN=False<br>çık: Mesh:GEOMETRY, ~Intersecting Edges:BOOLEAN=False
+- **GeometryNodeMeshCone** «Cone» · ayar: fill_type=NONE/NGON/TRIANGLE_FAN<br>gir: Vertices:INT=32, Side Segments:INT=1, Fill Segments:INT=1, Radius Top:VALUE=0, Radius Bottom:VALUE=1, Depth:VALUE=2<br>çık: Mesh:GEOMETRY, Top:BOOLEAN=False, Bottom:BOOLEAN=False, Side:BOOLEAN=False, UV Map:VECTOR
+- **GeometryNodeMeshCube** «Cube»<br>gir: Size:VECTOR, Vertices X:INT=2, Vertices Y:INT=2, Vertices Z:INT=2<br>çık: Mesh:GEOMETRY, UV Map:VECTOR
+- **GeometryNodeMeshCylinder** «Cylinder» · ayar: fill_type=NONE/NGON/TRIANGLE_FAN<br>gir: Vertices:INT=32, Side Segments:INT=1, Fill Segments:INT=1, Radius:VALUE=1, Depth:VALUE=2<br>çık: Mesh:GEOMETRY, Top:BOOLEAN=False, Side:BOOLEAN=False, Bottom:BOOLEAN=False, UV Map:VECTOR
+- **GeometryNodeMeshGrid** «Grid»<br>gir: Size X:VALUE=1, Size Y:VALUE=1, Vertices X:INT=3, Vertices Y:INT=3<br>çık: Mesh:GEOMETRY, UV Map:VECTOR
+- **GeometryNodeMeshIcoSphere** «Ico Sphere»<br>gir: Radius:VALUE=1, Subdivisions:INT=1<br>çık: Mesh:GEOMETRY, UV Map:VECTOR
+- **GeometryNodeMeshToCurve** «Mesh to Curve» · ayar: mode=EDGES/FACES<br>gir: Mesh:GEOMETRY, Selection:BOOLEAN=True<br>çık: Curve:GEOMETRY
+- **GeometryNodeMeshToSDFGrid** «Mesh to SDF Grid»<br>gir: Mesh:GEOMETRY, Voxel Size:VALUE=0.3, Band Width:INT=3<br>çık: SDF Grid:VALUE=0
+- **ShaderNodeMix** «Mix» · ayar: data_type=FLOAT/VECTOR/RGBA/ROTATION; factor_mode=UNIFORM/NON_UNIFORM; blend_type=MIX/DARKEN/MULTIPLY/BURN/LIGHTEN/SCREEN/DODGE/ADD/OVERLAY/SOFT_LIGHT/LINEAR_LIGHT/DIFFERENCE/EXCLUSION/SUBTRACT/DIVIDE/HUE/SATURATION/COLOR…; clamp_factor:BOOLEAN; clamp_result:BOOLEAN<br>gir: Factor[Factor_Float]:VALUE=1, ~Factor[Factor_Vector]:VECTOR, A[A_Float]:VALUE=0, B[B_Float]:VALUE=0, ~A[A_Vector]:VECTOR, ~B[B_Vector]:VECTOR, ~A[A_Color]:RGBA, ~B[B_Color]:RGBA, ~A[A_Rotation]:ROTATION, ~B[B_Rotation]:ROTATION<br>çık: Result[Result_Float]:VALUE=0, ~Result[Result_Vector]:VECTOR, ~Result[Result_Color]:RGBA, ~Result[Result_Rotation]:ROTATION
+- **GeometryNodeObjectInfo** «Object Info» · ayar: transform_space=ORIGINAL/RELATIVE<br>gir: Object:OBJECT, As Instance:BOOLEAN=False<br>çık: Transform:MATRIX, Location:VECTOR, Rotation:ROTATION, Scale:VECTOR, Geometry:GEOMETRY
+- **GeometryNodeOffsetCornerInFace** «Offset Corner in Face»<br>gir: Corner Index:INT=0, Offset:INT=0<br>çık: Corner Index:INT=0
+- **GeometryNodeOffsetPointInCurve** «Offset Point in Curve»<br>gir: Point Index:INT=0, Offset:INT=0<br>çık: Is Valid Offset:BOOLEAN=False, Point Index:INT=0
+- **GeometryNodePoints** «Points»<br>gir: Count:INT=1, Position:VECTOR, Radius:VALUE=0.1<br>çık: Points[Geometry]:GEOMETRY
+- **GeometryNodePointsToCurves** «Points to Curves»<br>gir: Points:GEOMETRY, Curve Group ID:INT=0, Weight:VALUE=0<br>çık: Curves:GEOMETRY
+- **GeometryNodeProximity** «Geometry Proximity» · ayar: target_element=POINTS/EDGES/FACES<br>gir: Geometry[Target]:GEOMETRY, Group ID:INT=0, Sample Position[Source Position]:VECTOR, Sample Group ID:INT=0<br>çık: Position:VECTOR, Distance:VALUE=0, Is Valid:BOOLEAN=False
+- **FunctionNodeRandomValue** «Random Value» · ayar: data_type=FLOAT/INT/BOOLEAN/FLOAT_VECTOR<br>gir: Min:VALUE=0, Max:VALUE=1, ID:INT=0, Seed:INT=0<br>çık: Value:VALUE=0
+- **GeometryNodeRaycast** «Raycast» · ayar: data_type=FLOAT/INT/BOOLEAN/FLOAT_VECTOR/FLOAT_COLOR/QUATERNION/FLOAT4X4<br>gir: Target Geometry:GEOMETRY, Attribute:VALUE=0, Interpolation:MENU=Interpolated, Source Position:VECTOR, Ray Direction:VECTOR, Ray Length:VALUE=100<br>çık: Is Hit:BOOLEAN=False, Hit Position:VECTOR, Hit Normal:VECTOR, Hit Distance:VALUE=0, Attribute:VALUE=0
+- **GeometryNodeRealizeInstances** «Realize Instances» · ayar: realize_to_point_domain:BOOLEAN<br>gir: Geometry:GEOMETRY, Selection:BOOLEAN=True, Realize All:BOOLEAN=True, Depth:INT=0, Preserve Normals:BOOLEAN=False<br>çık: Geometry:GEOMETRY
+- **GeometryNodeRemoveAttribute** «Remove Named Attribute»<br>gir: Geometry:GEOMETRY, Pattern Mode:MENU=Exact, Name:STRING=<br>çık: Geometry:GEOMETRY
+- **GeometryNodeRepeatInput** «Repeat Input»<br>gir: Iterations:INT=1, [__extend__]:CUSTOM<br>çık: Iteration:INT=0, [__extend__]:CUSTOM
+- **GeometryNodeRepeatOutput** «Repeat Output» · ayar: active_index:INT; active_item:POINTER; inspection_index:INT<br>gir: Geometry[Item_0]:GEOMETRY, [__extend__]:CUSTOM<br>çık: Geometry[Item_0]:GEOMETRY, [__extend__]:CUSTOM
+- **GeometryNodeResampleCurve** «Resample Curve» · ayar: keep_last_segment:BOOLEAN<br>gir: Curve:GEOMETRY, Selection:BOOLEAN=True, Mode:MENU=Count, Count:INT=10, Length:VALUE=0.1<br>çık: Curve:GEOMETRY
+- **FunctionNodeRotateRotation** «Rotate Rotation» · ayar: rotation_space=GLOBAL/LOCAL<br>gir: Rotation:ROTATION, Rotate By:ROTATION<br>çık: Rotation:ROTATION
+- **FunctionNodeRotateVector** «Rotate Vector»<br>gir: Vector:VECTOR, Rotation:ROTATION<br>çık: Vector:VECTOR
+- **GeometryNodeSDFGridOffset** «SDF Grid Offset»<br>gir: Grid:VALUE=0, Distance:VALUE=0.1<br>çık: Grid:VALUE=0
+- **GeometryNodeSampleIndex** «Sample Index» · ayar: data_type=FLOAT/INT/BOOLEAN/FLOAT_VECTOR/FLOAT_COLOR/QUATERNION/FLOAT4X4; domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER; clamp:BOOLEAN<br>gir: Geometry:GEOMETRY, Value:VALUE=0, Index:INT=0<br>çık: Value:VALUE=0
+- **FunctionNodeSeparateColor** «Separate Color» · ayar: mode=RGB/HSV/HSL<br>gir: Color:RGBA<br>çık: Red:VALUE=0, Green:VALUE=0, Blue:VALUE=0, Alpha:VALUE=0
+- **GeometryNodeSeparateGeometry** «Separate Geometry» · ayar: domain=POINT/EDGE/FACE/CURVE/INSTANCE/LAYER<br>gir: Geometry:GEOMETRY, Selection:BOOLEAN=True<br>çık: Selection:GEOMETRY, Inverted:GEOMETRY
+- **FunctionNodeSeparateTransform** «Separate Transform»<br>gir: Transform:MATRIX<br>çık: Translation:VECTOR, Rotation:ROTATION, Scale:VECTOR
+- **ShaderNodeSeparateXYZ** «Separate XYZ»<br>gir: Vector:VECTOR<br>çık: X:VALUE=0, Y:VALUE=0, Z:VALUE=0
+- **GeometryNodeSetCurveNormal** «Set Curve Normal»<br>gir: Curve:GEOMETRY, Selection:BOOLEAN=True, Mode:MENU=Minimum Twist, Normal:VECTOR<br>çık: Curve:GEOMETRY
+- **GeometryNodeSetInstanceTransform** «Set Instance Transform»<br>gir: Instances:GEOMETRY, Selection:BOOLEAN=True, Transform:MATRIX<br>çık: Instances:GEOMETRY
+- **GeometryNodeSetMaterial** «Set Material»<br>gir: Geometry:GEOMETRY, Selection:BOOLEAN=True, Material:MATERIAL<br>çık: Geometry:GEOMETRY
+- **GeometryNodeSetMeshNormal** «Set Mesh Normal» · ayar: mode=SHARPNESS/FREE/TANGENT_SPACE; domain=POINT/FACE/CORNER<br>gir: Mesh:GEOMETRY, Remove Custom:BOOLEAN=True, Edge Sharpness:BOOLEAN=False, Face Sharpness:BOOLEAN=False<br>çık: Mesh:GEOMETRY
+- **GeometryNodeSetPosition** «Set Position»<br>gir: Geometry:GEOMETRY, Selection:BOOLEAN=True, Position:VECTOR, Offset:VECTOR<br>çık: Geometry:GEOMETRY
+- **GeometryNodeSetShadeSmooth** «Set Shade Smooth» · ayar: domain=EDGE/FACE<br>gir: Mesh[Geometry]:GEOMETRY, Selection:BOOLEAN=True, Shade Smooth:BOOLEAN=True<br>çık: Mesh[Geometry]:GEOMETRY
+- **GeometryNodeSetSplineCyclic** «Set Spline Cyclic»<br>gir: Curve[Geometry]:GEOMETRY, Selection:BOOLEAN=True, Cyclic:BOOLEAN=False<br>çık: Curve[Geometry]:GEOMETRY
+- **GeometryNodeSimulationInput** «Simulation Input»<br>gir: -<br>çık: Delta Time:VALUE=0
+- **GeometryNodeSimulationOutput** «Simulation Output» · ayar: active_index:INT; active_item:POINTER<br>gir: Skip:BOOLEAN=False, Geometry[Item_0]:GEOMETRY, [__extend__]:CUSTOM<br>çık: Geometry[Item_0]:GEOMETRY, [__extend__]:CUSTOM
+- **GeometryNodeSplineLength** «Spline Length»<br>gir: -<br>çık: Length:VALUE=0, Point Count:INT=0
+- **GeometryNodeSplineParameter** «Spline Parameter»<br>gir: -<br>çık: Factor:VALUE=0, Length:VALUE=0, Index:INT=0
+- **GeometryNodeSplitEdges** «Split Edges»<br>gir: Mesh:GEOMETRY, Selection:BOOLEAN=True<br>çık: Mesh:GEOMETRY
+- **GeometryNodeStoreNamedAttribute** «Store Named Attribute» · ayar: data_type=FLOAT/INT/BOOLEAN/FLOAT_VECTOR/FLOAT_COLOR/QUATERNION/FLOAT4X4/INT8/FLOAT2/FLOAT4/BYTE_COLOR; domain=POINT/EDGE/FACE/CORNER/CURVE/INSTANCE/LAYER<br>gir: Geometry:GEOMETRY, Selection:BOOLEAN=True, Name:STRING=, Value:VALUE=0<br>çık: Geometry:GEOMETRY
+- **GeometryNodeSubdivideCurve** «Subdivide Curve»<br>gir: Curve:GEOMETRY, Cuts:INT=1<br>çık: Curve:GEOMETRY
+- **GeometryNodeSubdivideMesh** «Subdivide Mesh»<br>gir: Mesh:GEOMETRY, Level:INT=1<br>çık: Mesh:GEOMETRY
+- **GeometryNodeSwitch** «Switch» · ayar: input_type=FLOAT/INT/BOOLEAN/VECTOR/RGBA/ROTATION/MATRIX/STRING/MENU/OBJECT/IMAGE/GEOMETRY/COLLECTION/MATERIAL/BUNDLE/CLOSURE/FONT/SOUND<br>gir: Switch:BOOLEAN=False, False:VALUE=0, True:VALUE=0<br>çık: Output:VALUE=0
+- **ShaderNodeTexNoise** «Noise Texture» · ayar: noise_dimensions=1D/2D/3D/4D; noise_type=MULTIFRACTAL/RIDGED_MULTIFRACTAL/HYBRID_MULTIFRACTAL/FBM/HETERO_TERRAIN; normalize:BOOLEAN<br>gir: Vector:VECTOR, ~W:VALUE=0, Scale:VALUE=5, Detail:VALUE=2, Roughness:VALUE=0.5, Lacunarity:VALUE=2, ~Offset:VALUE=0, ~Gain:VALUE=1, Distortion:VALUE=0<br>çık: Factor[Fac]:VALUE=0, Color:RGBA
+- **ShaderNodeTexVoronoi** «Voronoi Texture» · ayar: voronoi_dimensions=1D/2D/3D/4D; distance=EUCLIDEAN/MANHATTAN/CHEBYCHEV/MINKOWSKI; feature=F1/F2/SMOOTH_F1/DISTANCE_TO_EDGE/N_SPHERE_RADIUS; normalize:BOOLEAN<br>gir: Vector:VECTOR, ~W:VALUE=0, Scale:VALUE=5, Detail:VALUE=0, Roughness:VALUE=0.5, Lacunarity:VALUE=2, ~Smoothness:VALUE=1, ~Exponent:VALUE=0.5, Randomness:VALUE=1<br>çık: Distance:VALUE=0, Color:RGBA, Position:VECTOR, ~W:VALUE=0, ~Radius:VALUE=0
+- **GeometryNodeTransform** «Transform Geometry»<br>gir: Geometry:GEOMETRY, Mode:MENU=Components, Translation:VECTOR, Rotation:ROTATION, Scale:VECTOR, Transform:MATRIX<br>çık: Geometry:GEOMETRY
+- **FunctionNodeTransformPoint** «Transform Point»<br>gir: Vector:VECTOR, Transform:MATRIX<br>çık: Vector:VECTOR
+- **GeometryNodeTranslateInstances** «Translate Instances»<br>gir: Instances:GEOMETRY, Selection:BOOLEAN=True, Translation:VECTOR, Local Space:BOOLEAN=True<br>çık: Instances:GEOMETRY
+- **ShaderNodeVectorMath** «Vector Math» · ayar: operation=ADD/SUBTRACT/MULTIPLY/DIVIDE/MULTIPLY_ADD/CROSS_PRODUCT/PROJECT/REFLECT/REFRACT/FACEFORWARD/DOT_PRODUCT/DISTANCE/LENGTH/SCALE/NORMALIZE/ABSO…<br>gir: Vector:VECTOR, Vector[Vector_001]:VECTOR, ~Vector[Vector_002]:VECTOR, ~Scale:VALUE=1<br>çık: Vector:VECTOR, ~Value:VALUE=0
+- **GeometryNodeVertexOfCorner** «Vertex of Corner»<br>gir: Corner Index:INT=0<br>çık: Vertex Index:INT=0
+- **GeometryNodeVolumeCube** «Volume Cube»<br>gir: Density:VALUE=1, Background:VALUE=0, Min:VECTOR, Max:VECTOR, Resolution X:INT=32, Resolution Y:INT=32, Resolution Z:INT=32<br>çık: Volume:GEOMETRY
+- **GeometryNodeVolumeToMesh** «Volume to Mesh»<br>gir: Volume:GEOMETRY, Resolution Mode:MENU=Grid, Voxel Size:VALUE=0.3, Voxel Amount:VALUE=64, Threshold:VALUE=0.1, Adaptivity:VALUE=0<br>çık: Mesh:GEOMETRY
+- **GeometryNodeWarning** «Warning» · ayar: warning_type=ERROR/WARNING/INFO<br>gir: Show:BOOLEAN=True, Message:STRING=<br>çık: Show:BOOLEAN=False

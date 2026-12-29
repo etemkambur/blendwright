@@ -1,0 +1,129 @@
+no;tarz;kafa_boy;goz_yuz;el_yuz;koselilik;ayrinti;golge_ton;golge_yumusak;golge_hex;kontur;kontur_yuzde;kontur_hex;kontur_degisken;doygunluk;parlaklik;kontrast;doku;kenar_isigi;kaynak
+1;Low-Poly (Flat Shaded);5.5;;;0.90;0.25;3;0.10;#7E495D;0;;;;31.5;46.7;83.5;0.10;0.40;karisik
+2;Hand-Painted (El Boyaması 3D);6.6;0.32;;0.45;0.55;0;0.75;#D2A388;0;;;;34.0;55.4;78.0;0.65;0.55;karisik
+3;Stylized PBR;7.2;0.30;;0.45;0.50;0;0.70;#D0825E;0;;;;28.1;47.7;79.6;0.40;0.45;karisik
+4;Cel-Shaded / Toon;;0.23;;0.45;0.50;1;0.05;#C78152;1;0.66;#050100;1;57.1;62.7;73.3;0.25;0.10;karisik
+5;Painterly / Resimsel 2.5D Hibrit;7.4;0.29;;0.55;0.65;2;0.40;#865B47;0;;;;31.0;41.3;78.0;0.75;0.70;karisik
+6;Yarı Gerçekçi (Semi-Realistic);8.5;0.28;;0.35;0.60;0;0.75;#BF8768;0;;;;36.2;49.8;77.3;0.50;0.50;karisik
+7;Voxel ve Pixel-3D;5.7;;;1.00;0.45;0;0.40;#856540;0;;;;40.0;63.6;66.3;0.15;0.10;karisik
+8;Retro / PS1–N64 Estetiği;;;;0.75;0.35;0;0.60;#C3766A;0;;;;66.1;45.1;96.1;0.80;0.05;karisik
+9;Dijital Kil ve Minyatür Diorama;;0.22;;0.10;0.45;0;0.75;#6C6A41;0;;;;55.9;57.3;76.1;0.70;0.20;karisik
+10;Chibi / Karikatürize;2.2;0.25;0.31;0.10;0.25;0;0.85;#FE976F;0;;;;51.1;84.4;54.5;0.20;0.15;karisik
+11;Oyuncak / Parlak Plastik (Toyetic);2.1;;;0.25;0.45;0;0.80;#6D6761;0;;;;53.5;58.0;95.7;0.05;0.55;karisik
+12;Ekspresyonist Yağlı Boya (Impasto);9.0;0.14;;0.55;0.55;0;0.45;#393330;0;;;;22.5;43.0;76.1;0.90;0.10;karisik
+13;Empresyonist (İzlenimci) 3D Fırça Akışı;4.8;;;0.25;0.50;0;0.60;#72533E;0;;;;41.8;53.2;65.5;0.90;0.15;karisik
+14;Sulu Boya ve Guaj (Watercolor & Gouache);7.3;0.05;;0.20;0.45;1;0.40;#7C8D89;1;0.48;#290E07;1;23.4;74.8;71.0;0.70;0.20;karisik
+15;Rubber Hose (1930'lar Çizgi Filmi);2.5;0.35;;0.10;0.35;0;;;1;1.4;#433650;1;43.9;54.6;84.3;0.55;0.00;karisik
+16;Çizgi Roman / Cross-Hatching ve Halftone;7.6;0.29;;0.65;0.75;1;0.35;#756453;1;0.13;#090908;1;38.3;38.9;87.5;0.70;0.15;karisik
+17;Ağır Mürekkepli Gotik Çizgi Roman (Mignola Ekolü);5.7;0.24;0.74;0.85;0.45;1;0.05;#000000;1;0.57;#000000;1;25.6;15.6;63.1;0.35;0.35;karisik
+18;Ligne Claire (Temiz Çizgi / Avrupa Çizgi Romanı);6.6;0.27;;0.50;0.50;1;0.00;#86A138;1;0.14;#060300;0;34.0;72.7;79.2;0.10;0.00;karisik
+19;Sumi-e ve Ukiyo-e (Mürekkep ve Tahta Baskı);;;;0.55;0.45;0;0.70;;1;0.53;#655C57;1;23.8;69.5;70.6;0.55;0.00;karisik
+20;Eskiz ve Karalama (Sketch & Doodle);4.1;0.28;;0.35;0.45;1;0.10;#DDDDDD;1;0.19;#404040;1;11.0;73.3;74.9;0.45;0.00;karisik
+21;3D Üzerine Taranmış Karakalem (Hand-Penciled 3D);;;;0.50;0.70;0;0.65;#4F493F;1;0.85;#2B2B2B;1;19.4;42.8;85.9;0.95;0.00;karisik
+22;Dolma Kalem Noktalama ve Bakır Gravür (Stippling & Etching);;;;0.35;0.95;0;0.80;#0C090D;0;;;;17.4;59.8;80.8;0.90;0.05;karisik
+23;Taş Baskı / Litografi (Lithograph);7.3;0.23;;0.40;0.70;0;0.85;#1F1E1B;1;0.17;#2D2927;1;7.0;56.5;80.0;0.90;0.05;karisik
+24;Orta Çağ El Yazması ve Tahta Baskı (Woodcut);5.9;;;0.45;0.80;3;0.05;#312D29;1;0.30;#2A2623;1;26.0;56.7;71.4;0.80;0.00;karisik
+25;Rönesans ve Barok Tablo Kolajı;;0.23;;0.35;0.85;0;0.85;#986B6B;0;;;;34.7;30.5;63.1;0.60;0.05;karisik
+26;18. Yüzyıl Rokoko ve Pastoral Tablo Estetiği;;0.25;;0.15;0.75;0;0.90;#534537;0;;;;30.6;35.2;66.3;0.65;0.10;karisik
+27;Antik Vazo Resmi ve Kabartma (Pottery & Relief);8.4;;;0.45;0.65;0;0.00;;1;0.15;#532710;0;39.6;50.2;92.5;0.30;0.00;karisik
+28;Eyvind Earle Tarzı Keskin Masal Peyzajı;;;;0.60;0.80;1;0.25;#4C3A39;1;0.40;#493132;1;31.5;48.8;78.8;0.35;0.10;karisik
+29;İskandinav Masal Kitabı ve Pastel Mum Boya;5.2;;;0.15;0.65;0;0.85;#EEC49D;1;0.49;#35282D;1;27.1;69.5;60.0;0.75;0.05;karisik
+30;Papercraft ve Origami;;;;0.90;0.45;0;0.45;#7E7C7B;0;;;;28.4;46.6;75.7;0.40;0.20;karisik
+31;Japon Açılır Kitap (Pop-Up & Washi);7.2;0.15;;0.45;0.50;0;0.80;#B49477;0;;;;32.8;61.5;67.8;0.70;0.05;karisik
+32;Keçe, Yün ve Dikişli Kumaş (Stop-Motion);5.4;0.09;;0.15;0.60;0;0.85;#462D29;0;;;;39.9;47.7;96.1;0.95;0.35;karisik
+33;Tek Çizgi İplik ve Yama Kumaş (Yarn & Patchwork);;;;0.10;0.55;0;0.80;#E07D95;1;8.2;#F6739A;0;36.3;82.7;58.4;0.90;0.10;karisik
+34;Gerçek Kumaş Nakışı ve Kanaviçe (Hand-Embroidery);6.1;0.22;0.89;0.35;0.65;0;0.50;#B2932A;1;0.70;#20231B;0;31.7;65.8;88.2;0.95;0.05;karisik
+35;Gotik Kukla / Tim Burton Estetiği;;0.28;0.38;0.45;0.50;0;0.65;#95908C;0;;;;23.7;34.6;63.5;0.45;0.40;karisik
+36;Stop-Motion Kil Animasyonu (Claymation);4.1;0.33;;0.10;0.45;0;0.75;#914527;0;;;;48.6;54.8;76.1;0.60;0.15;karisik
+37;El Yapımı Fiziksel Diorama ve Fotogrametri Maket;5.5;;;0.40;0.75;0;0.70;#482508;0;;;;45.8;47.9;82.7;0.80;0.25;karisik
+38;Ahşap Tiyatro Sahnesi ve Masaüstü Kart (Stagecraft);5.6;0.29;;0.45;0.65;0;0.55;#6A554E;0;;;;29.3;59.2;91.4;0.70;0.10;karisik
+39;Gölge Tiyatrosu (Karagöz & Wayang Kulit);4.9;;;0.50;0.60;0;0.20;#A46C12;1;0.16;#110904;0;38.2;55.5;93.3;0.55;0.00;karisik
+40;Sovyet / Doğu Bloku Çok Katmanlı Cam Kesme;;;;0.35;0.75;0;0.60;#40463E;0;;;;26.5;48.1;89.8;0.80;0.05;karisik
+41;Silüet ve Chiaroscuro;2.9;;;0.35;0.20;0;0.90;#000000;0;;;;21.2;40.8;88.2;0.30;0.00;karisik
+42;Noir / Neo-Noir;7.9;;;0.70;0.55;2;0.15;#632609;1;0.34;#000000;1;35.4;23.0;69.8;0.35;0.35;karisik
+43;Alman Dışavurumculuğu (German Expressionism);8.9;0.22;;0.85;0.55;1;0.10;#272727;0;;;;17.9;33.3;78.8;0.45;0.10;karisik
+44;Kirli Lo-Fi ve Endüstriyel Analog Korku;;0.23;;0.65;0.55;0;0.50;#2A3137;0;;;;39.9;36.8;99.2;0.90;0.05;karisik
+45;VHS / Analog Bant ve Güvenlik Kamerası Bozulması;;;;;0.35;0;0.80;#3A3A38;0;;;;23.5;35.9;82.0;0.75;0.00;karisik
+46;Stilize Canlı Çekim (Arşiv FMV);;;;;0.70;0;0.75;#382519;0;;;;39.9;26.1;73.7;0.55;0.10;karisik
+47;Rotoskop (Canlı Görüntü Üzerinden Çizim);7.3;0.30;;0.40;0.35;1;0.00;#F5986E;1;0.41;#000000;1;48.5;54.8;98.8;0.30;0.00;karisik
+48;90'lar Erken CGI / Pre-Rendered Estetiği;;;;0.20;0.45;0;0.60;#6F3D20;0;;;;54.9;57.9;86.7;0.35;0.15;karisik
+49;Synthwave / Vaporwave ve Neon;;0.30;;0.55;0.35;1;0.10;#ABB7E9;0;;;;75.7;54.8;99.6;0.20;0.60;karisik
+50;70'ler Psikedelik Rock Afişi ve Hava Fırçası (Airbrush);;;;0.15;0.55;0;0.90;#B8644B;0;;;;37.8;76.1;70.2;0.25;0.25;karisik
+51;Kaset Fütürizmi ve Atompunk;;;;0.45;0.80;0;0.55;#273234;0;;;;26.4;26.7;82.7;0.85;0.35;karisik
+52;Glitch Art ve Datamoshing (Dijital Veri Bozulması);;;;0.80;0.75;0;0.50;#323232;0;;;;25.5;41.3;97.6;0.85;0.00;karisik
+53;Fanzin / Keçeli Kalem Punk (Outsider Art);1.9;;;0.35;0.45;1;0.05;#25768D;1;2.3;#010202;0;54.9;73.0;99.2;0.55;0.00;karisik
+54;Anti-Estetik ve Absürt Biyopunk Kaosu;6.9;0.06;;0.70;0.75;0;0.50;#431010;0;;;;61.6;42.9;79.6;0.90;0.25;karisik
+55;HD-2D;2.6;0.33;;0.55;0.70;2;0.00;#955B31;1;2.9;#181817;0;46.0;51.9;74.5;0.65;0.25;karisik
+56;Barok / Gotik Pixel Art;;0.26;;0.50;0.80;3;0.00;#204244;0;;;;23.0;37.5;83.9;0.50;0.35;karisik
+57;1-Bit ve Dithering;;0.22;;0.60;0.65;1;0.00;#333319;1;;#E5FFFE;0;23.0;42.2;94.9;0.90;0.00;karisik
+58;Mikro-Piksel ve Fantasy Console (4 Renkli / 8x8);1.7;0.12;;0.60;0.30;1;0.00;#BCBABC;1;6.67;#040204;0;18.3;54.6;99.2;0.15;0.00;karisik
+59;Fiziksel Piksel (Falling-Sand Estetiği);;;;0.80;0.85;0;0.80;#171109;0;;;;41.3;29.8;99.6;0.70;0.00;karisik
+60;Animasyonlu ASCII / ANSI Terminal Sanatı;;;;0.80;0.55;3;0.00;;1;3.0;#FFFFFF;0;32.7;12.2;69.4;0.60;0.00;karisik
+61;Vektör Tel Kafes ve Osiloskop (Wireframe);4.1;;;0.90;0.30;0;0.00;;1;0.81;#FEFEFE;0;23.7;8.3;60.4;0.10;0.00;karisik
+62;LiDAR / Nokta Bulutu ve Sonar;;;;0.35;0.65;0;0.00;;0;;;;39.9;14.0;71.0;0.95;0.00;karisik
+63;Termal Spektrum ve Röntgen (Thermal & X-Ray);;;;0.30;0.40;0;0.90;;0;;;;39.7;45.6;92.2;0.20;0.00;karisik
+64;Askeri Radar ve Taktiksel Komuta Monitörü;;;;0.70;0.50;0;0.00;;1;;#DEFEFD;0;63.7;24.3;77.3;0.35;0.00;karisik
+65;Sahte İşletim Sistemi ve Masaüstü (OS / Desktop Sim);;;;0.90;0.55;1;0.05;#AAA6A1;0;;;;32.6;65.9;85.9;0.25;0.15;karisik
+66;Teknik Çizim ve Şema (Blueprint);;;;0.70;0.75;0;;;1;;#B3C1BC;0;31.6;70.6;59.6;0.45;0.00;karisik
+67;Flat / Vektör ve Bauhaus Minimalizmi;;0.05;;0.45;0.15;1;0.00;#F89995;0;;;;41.6;56.9;99.6;0.05;0.00;karisik
+68;Art Deco;6.8;0.32;;0.65;0.55;0;0.55;#B9876A;0;;;;32.4;43.7;75.7;0.30;0.55;karisik
+69;Mid-Century Modern / Saul Bass ve Serigrafi (Risograph);5.5;0.33;;0.75;0.35;2;0.10;#AF3211;0;;;;44.0;53.2;77.3;0.50;0.10;karisik
+70;Konstrüktivizm ve Bürokratik Propaganda;;0.35;;0.85;0.35;1;0.05;#3A3250;0;;;;25.7;55.4;83.1;0.45;0.05;karisik
+71;Punk Zine ve Pop-Art Grafik Tasarım;;0.30;;0.75;0.65;1;0.05;#000000;1;0.35;#000000;1;59.0;66.5;82.7;0.60;0.00;karisik
+72;Frutiger Aero;3.3;0.19;;0.10;0.45;0;0.80;#0085C5;0;;;;53.7;73.7;64.3;0.15;0.55;karisik
+73;Japon Pop-Kitsch ve Superflat;3.1;0.13;;0.10;0.35;0;;;0;;;;31.1;87.4;67.1;0.05;0.05;karisik
+74;Brütalist Monolitizm;;0.31;;0.95;0.35;0;0.20;#998560;0;;;;31.4;43.7;84.3;0.45;0.05;karisik
+75;Modernist Soyut Şerit ve Kübist Düzlemler;;;;0.85;0.55;1;0.15;#312C32;1;;#1B203B;0;24.4;50.3;85.9;0.20;0.15;karisik
+76;İslami Geometri ve Teselasyon (Arabesque Geometry);;;;0.60;0.95;0;;;1;0.22;#373027;1;25.3;55.8;78.4;0.30;0.05;karisik
+77;Vitray ve Cam Mozaik (Stained Glass);;;;0.45;0.85;0;;;1;;#0A0907;1;35.3;38.6;86.3;0.60;0;karisik
+78;Op-Art ve Optik Titreşim (Optical Art);4.3;0.33;;0.80;0.70;0;;;0;;;;28.8;57.2;85.1;0.05;0;karisik
+79;Kinetik Tipografi;;;;0.50;0.40;0;;;0;;;;14.3;46.9;85.9;0.60;0.05;karisik
+80;Negatif Alan ve Boya Sıçratma (Paint-Reveal);1.7;;;0.45;0.35;0;0.00;#D6D6D4;0;;;;6.7;65.6;100.0;0.25;0.00;karisik
+81;Soyut / Sürrealist ve Metafizik Rüya;4.1;0.07;;0.50;0.45;0;0.65;#E6B97E;0;;;;27.0;66.6;81.2;0.35;0.10;karisik
+82;Bohem Sürreal Kolaj ve Fotoğraf-Çizim Hibriti;2.5;;;0.30;0.85;0;0.75;#6E6253;1;0.95;#2A2721;1;35.9;40.5;85.1;0.90;0.10;karisik
+83;Biyomekanik ve Organik Grotesk;6.1;;;0.20;0.90;0;0.70;#452D1E;0;;;;32.5;20.0;54.5;0.85;0.40;karisik
+84;Krom Sinestezi (Ritim-Geometri);;;;0.55;0.65;0;0.40;#1E1016;0;;;;62.3;23.3;85.1;0.15;0.80;karisik
+85;Mikroskobik ve Biyolojik Hücre Estetiği;;;;0.05;0.60;0;0.90;#014934;1;;#4F9B4F;0;66.6;29.5;67.1;0.35;0.90;karisik
+86;Makro Doğa ve Tilt-Shift Minyatür;4.4;0.15;;0.15;0.75;0;0.80;#946549;0;;;;39.0;71.3;68.2;0.80;0.25;karisik
+87;Y2K Blobject ve Sıvı Krom (Metaball 3D);6.2;;;0.05;0.30;0;0.60;#0B0607;0;;;;36.4;43.6;91.0;0.05;0.50;karisik
+88;Çöp Adam ve Web-Karikatür Minimalizmi (Stick-Figure);4.8;0.11;;0.15;0.05;1;0.00;#5B636E;1;1.8;#000000;0;33.2;82.9;78.4;0.05;0.00;karisik
+89;Kareli Okul Defteri ve Karatahta Tebeşiri;3.1;;;0.40;0.35;0;0.20;#1F1F20;1;0.7;#EFEFEF;1;23.9;43.2;93.7;0.90;0.00;karisik
+90;90'lar OVA / Retro Cyberpunk Anime;5.5;;;0.70;0.65;2;0.10;#5D1F12;1;0.44;#020101;1;68.2;38.4;98.4;0.30;0.80;karisik
+91;Ghibli Guaj ve Poster Boya Doğalcılığı;4.9;0.15;0.77;0.25;0.65;1;0.20;#BBA286;1;0.21;#070000;0;28.2;57.8;78.4;0.75;0.25;karisik
+92;Shinkai Hiper-Gerçekçi Işık ve Atmosfer;7.3;0.26;;0.30;0.80;1;0.15;#C68183;1;0.21;#3A2B28;0;27.7;59.6;77.3;0.35;0.50;karisik
+93;Washi Kağıt ve Geleneksel Desen Katmanı (Unmoving Plaid);;0.24;;0.45;0.85;0;;;1;0.17;#122C49;0;39.5;74.4;71.0;0.80;0.00;karisik
+94;Yuasa Akışkan Eskiz ve Esnek Perspektif;6.9;0.25;;0.25;0.30;1;0.00;#E2C19D;1;0.16;#4F3530;1;38.2;59.5;95.3;0.35;0.05;karisik
+95;Shaft Avangart Kolaj ve Tiyatral Kurgu;5.6;0.27;;0.45;0.70;;;;1;0.30;#5E514E;0;1.9;93.1;46.7;0.80;;karisik
+96;Gekiga / Seinen Gerçekçi Mürekkep Tarama;6.5;0.26;;0.60;0.70;2;0.10;#91654A;1;0.16;#131414;1;14.7;68.1;82.7;0.35;0.10;karisik
+97;Trigger Kinetik Abartı ve Keskin Geometri;6.7;0.28;;0.80;0.50;1;0.00;#7F4957;1;0.14;#0B0908;1;39.0;65.2;90.6;0.20;0.30;karisik
+98;2.5D Sınırlı Kare Anime (ArcSys Ekolü);6.5;0.31;;0.65;0.70;1;0.05;#88534F;1;0.38;#342F19;1;30.8;50.6;87.5;0.25;0.30;karisik
+99;70'lerden 90'lara Shojo Pastel ve Çiçek Estetiği;7.3;;;0.35;0.55;1;0.10;#FF8576;1;0.13;#030100;0;36.2;68.4;96.9;0.45;0.05;karisik
+100;Kagenashi (Gölgesiz Düz) ve Ham Sakuga Patlaması;5.1;0.22;;0.35;0.25;0;0.00;#C7C8D7;1;;#362D2A;1;16.4;66.8;74.5;0.30;0.00;karisik
+101;Grafiti-Punk (Sokak Estetiği);7.8;;;0.70;0.60;1;0.00;#352027;1;0.50;#020104;1;47.2;46.4;87.1;0.10;0.00;karisik
+102;Meksika Halk Sanatı (Papel Picado);5.1;;;0.75;0.70;1;0.05;#7B0853;0;;;;34.2;63.0;87.1;0.40;0.20;karisik
+103;Hint Minyatürü;;;;0.20;0.90;0;0.90;#A48972;1;0.17;#716154;1;29.7;61.6;54.5;0.35;0.00;karisik
+104;Harita ve Kartografya;;;;0.35;0.80;1;0.20;#1B260B;1;;#1B260B;1;37.0;54.6;73.7;0.70;0.00;karisik
+105;90'lar Erken Web (GeoCities);;;;0.60;0.75;1;0.05;#827E81;0;;;;41.9;51.5;99.2;0.80;0.40;karisik
+106;Art Nouveau;;;;0.15;0.80;0;0.80;#F4D48E;1;;#56483B;1;31.6;62.9;89.0;0.25;0.00;karisik
+107;İnce Çizgili Kitap İllüstrasyonu;6.2;0.28;;0.40;0.90;0;0.75;#976536;1;0.23;#0F1016;1;29.6;66.0;77.6;0.70;0;karisik
+108;Steril Beyaz ve Renk Kodlaması;8.0;;;0.80;0.35;0;0.60;#7B91A7;0;;;;26.7;69.3;87.8;0.10;0.10;karisik
+109;Modern Hi-Bit Pixel Art;3.0;0.30;;0.45;0.85;3;0.10;#FF9393;1;2.8;#232323;0;33.4;52.0;82.4;0.60;0.15;karisik
+110;Geometrik TV Çizgi Filmi;4.9;;;0.85;0.25;0;0.00;#796B3F;0;;;;45.4;56.9;91.8;0.25;0.00;karisik
+111;Klasik Disney 2B Animasyonu;6.0;0.29;;0.20;0.35;1;0.30;;1;0.29;#2E2317;0;26.3;61.4;71.8;0.35;0.05;karisik
+112;İllüstratif 3B (Leyendecker Ekolü);8.5;0.14;;0.45;0.45;0;0.60;#56191E;0;;;;33.2;32.6;67.5;0.35;0.70;karisik
+113;Köşeli El Boyaması Karakter;7.1;0.28;1.01;0.55;0.40;0;0.65;#B97D5A;0;;;;19.2;52.6;75.3;0.20;0.10;karisik
+114;Sea of Thieves Tarzı Boyanmış Macera 3B;6.6;0.22;;0.50;0.45;0;0.70;#360F05;0;;;;48.7;53.0;66.3;0.35;0.55;karisik
+115;Supercell Tarzı Temiz Mobil 3B;3.4;0.30;;0.15;0.45;0;0.85;#4C2B15;0;;;;49.5;46.7;85.5;0.15;0.45;karisik
+116;PS2 Dönemi Stilize 3B;3.6;0.29;;0.60;0.45;0;0.75;#2B1710;0;;;;60.4;31.5;98.8;0.65;0.30;karisik
+117;Karanlık Fantezi Yağlı Boya İllüstrasyonu;;0.19;;0.50;0.60;0;0.50;#151417;0;;;;35.1;48.2;61.2;0.80;0.20;karisik
+118;Shonen Manga;;;;0.45;0.60;1;0.00;#97351A;1;;#111111;1;10.6;59.3;80.4;0.25;0.00;karisik
+119;Webtoon;7.1;0.31;;0.50;0.65;2;0.45;#D4886E;1;0.38;#000000;1;43.8;59.1;83.9;0.25;0.60;karisik
+120;Modern Anime Oyun İllüstrasyonu;5.3;0.34;;0.30;0.65;1;0.30;#FFACA7;1;0.16;#FF6960;0;42.6;67.7;82.0;0.15;0.15;karisik
+121;Yuvarlak Hatlı Yeni TV Çizgi Filmi;4.2;0.06;;0.20;0.30;1;0.10;#F586CB;1;0.47;#111111;0;18.2;86.7;56.5;0.10;0.00;karisik
+122;Milli Park Afişi (WPA);;;;0.60;0.25;1;0.10;#283745;0;;;;36.5;65.6;78.8;0.25;0.10;karisik
+123;Osmanlı Minyatürü ve İznik Çinisi;;;;0.25;0.80;0;0.60;;1;0.21;#2B364E;0;29.9;71.0;66.7;0.30;0.00;karisik
+124;Van Gogh Yıldızlı Gece (Girdaplı Kalın Boya);;;;0.10;0.45;0;0.50;#779367;1;1.90;#111433;1;30.0;54.3;60.8;0.95;0;karisik
+125;Klimt Altın ve Desen;7.3;0.27;;0.45;0.90;0;0.85;#9E887C;1;0.10;#5F908D;1;48.2;62.5;63.1;0.45;0.00;karisik
+126;Munch Dalgalı Dışavurum;;0.16;;0.20;0.30;0;0.60;#7B6C53;1;2.0;#482120;1;29.6;54.1;67.5;0.65;0.05;karisik
+127;Seurat Noktacılık (Pointillism);;;;0.20;0.35;0;0.80;#C69180;0;;;;31.0;57.4;69.8;0.90;0.25;karisik
+128;Monet Işık ve Su;;;;0.15;0.25;0;0.80;#5C6F84;0;;;;21.1;57.9;73.7;0.80;0.30;karisik

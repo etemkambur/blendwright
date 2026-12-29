@@ -1,0 +1,129 @@
+no,ad,ingilizce_ad,aile,klasor,gorsel_sayisi,durum,not
+1,Low-Poly (Flat Shaded),Low-Poly (Flat Shaded),Stilize 3B Oyun ve Karakter Estetiği,001-low-poly,4,tamam,4 ana gorsel tamam; kit gorselleri ayni kaynaklarin baska kesitleri; on/yan/arka yok
+2,Hand-Painted (El Boyaması 3D),Hand-Painted 3D,Stilize 3B Oyun ve Karakter Estetiği,002-hand-painted,4,eksik,Pilot; 4 ana gorsel tamam; gorunus 2/3 (gercek yan EKSİK, yarim-yan.jpg saklandi)
+3,Stylized PBR,Stylized PBR,Stilize 3B Oyun ve Karakter Estetiği,003-stylized-pbr,4,eksik,Claude hazirladi; 4 ana gorsel tamam; gorunus 2/3 (gercek yan EKSİK; yarim-yan.jpg saklandi)
+4,Cel-Shaded / Toon,Cel-Shaded / Toon,Cel-Shading ve Batı 2B Animasyonu,004-cel-shaded,4,eksik,Claude hazirladi; 4 ana gorsel tamam; gorunus 0/3 (EKSİK kartta belirtildi); bas orani olculemedi
+5,Painterly / Resimsel 2.5D Hibrit,Painterly / 2.5D Hybrid,Resimsel Boya Tuval ve Masal İllüstrasyonu,005-painterly,4,tamam,Claude hazirladi; 4 ana gorsel ve gorunus 3/3 tamam
+6,Yarı Gerçekçi (Semi-Realistic),Semi-Realistic,Stilize 3B Oyun ve Karakter Estetiği,006-yari-gercekci,4,tamam,Claude hazirladi; 4 ana gorsel ve gorunus 3/3 tamam
+7,Voxel ve Pixel-3D,Voxel & Pixel-3D,Piksel Voxel ve Düşük Çözünürlüklü Retro,007-voxel-ve-pixel-3d,4,tamam,4 ana gorsel ve on/yan/arka tamam; yuz gorselinde bas kucuk; pixel-3D (filtresiz doku) kolunun gorseli yok
+8,Retro / PS1–N64 Estetiği,Retro PS1-N64 Aesthetic,Piksel Voxel ve Düşük Çözünürlüklü Retro,008-retro,4,tamam,4 ana gorsel tamam; boy olculmedi; gorunus yok
+9,Dijital Kil ve Minyatür Diorama,Digital Clay and Miniature Diorama,Fiziksel Malzeme El İşi Maket ve Kukla,009-dijital-kil-ve-minyatur-diorama,4,tamam,4 ana gorsel tamam; boy olculmedi; gorunus yok
+10,Chibi / Karikatürize,Chibi / Super Deformed,Stilize 3B Oyun ve Karakter Estetiği,010-chibi,4,tamam,Claude hazirladi; 4 ana gorsel ve gorunus 3/3 tamam
+11,Oyuncak / Parlak Plastik (Toyetic),Toyetic Glossy Plastic,Stilize 3B Oyun ve Karakter Estetiği,011-oyuncak,4,tamam,4 ana gorsel tamam; destekler ayni kaynaklarin kesiti; gorunus yok
+12,Ekspresyonist Yağlı Boya (Impasto),Expressionist Oil / Impasto,Resimsel Boya Tuval ve Masal İllüstrasyonu,012-ekspresyonist-yagli-boya,4,tamam,Claude hazirladi; 4 ana gorsel tamam; gorunus 0/3 (EKSİK kartta belirtildi); Freud ve Auerbach yerine Corinth ve Soutine
+13,Empresyonist (İzlenimci) 3D Fırça Akışı,Impressionist 3D Brushwork,Resimsel Boya Tuval ve Masal İllüstrasyonu,013-empresyonist,4,tamam,4 ana gorsel tamam; on/yan/arka yok
+14,Sulu Boya ve Guaj (Watercolor & Gouache),Watercolor & Gouache,Resimsel Boya Tuval ve Masal İllüstrasyonu,014-sulu-boya-ve-guaj,4,tamam,4 ana gorsel tamam; on/yan/arka var
+15,Rubber Hose (1930'lar Çizgi Filmi),Rubber Hose (1930s Cartoon),Cel-Shading ve Batı 2B Animasyonu,015-rubber-hose,4,tamam,4 ana gorsel tamam
+16,Çizgi Roman / Cross-Hatching ve Halftone,Comic Book / Cross-Hatching & Halftone,Çizgi Roman Mürekkep Eskiz ve Baskı,016-cizgi-roman,4,tamam,Claude hazirladi; 4 ana gorsel ve gorunus 3/3 tamam; halftone ornegi yok (kartta yazili)
+17,Ağır Mürekkepli Gotik Çizgi Roman (Mignola Ekolü),Heavy Ink Gothic Comic (Mignola School),Çizgi Roman Mürekkep Eskiz ve Baskı,017-agir-murekkepli-gotik-cizgi-roman,4,eksik,Pilot; 4 ana gorsel tamam; gorunus 0/3 (EKSİK kartta belirtildi)
+18,Ligne Claire (Temiz Çizgi / Avrupa Çizgi Romanı),Ligne Claire / Clear Line,Çizgi Roman Mürekkep Eskiz ve Baskı,018-ligne-claire,4,tamam,Claude hazirladi; 4 ana gorsel ve gorunus 3/3 tamam (konsept cizimi)
+19,Sumi-e ve Ukiyo-e (Mürekkep ve Tahta Baskı),Sumi-e and Ukiyo-e (Ink Painting and Woodblock Print),Çizgi Roman Mürekkep Eskiz ve Baskı,019-sumi-e-ve-ukiyo-e,4,tamam,4 ana gorsel tamam
+20,Eskiz ve Karalama (Sketch & Doodle),Sketch & Doodle,Çizgi Roman Mürekkep Eskiz ve Baskı,020-eskiz-ve-karalama,4,tamam,4 ana gorsel ve on/yan/arka tamam
+21,3D Üzerine Taranmış Karakalem (Hand-Penciled 3D),Hand-Penciled 3D,Çizgi Roman Mürekkep Eskiz ve Baskı,021-3d-uzerine-taranmis-karakalem,4,tamam,4 ana gorsel tamam; on/yan/arka yok
+22,Dolma Kalem Noktalama ve Bakır Gravür (Stippling & Etching),Stippling & Etching,Çizgi Roman Mürekkep Eskiz ve Baskı,022-dolma-kalem-noktalama-ve-bakir-gravur,4,tamam,4 ana gorsel tamam; on; yan ve arka EKSIK
+23,Taş Baskı / Litografi (Lithograph),Lithograph,Çizgi Roman Mürekkep Eskiz ve Baskı,023-tas-baski,4,tamam,4 ana gorsel ve 3 gorunus tamam
+24,Orta Çağ El Yazması ve Tahta Baskı (Woodcut),Medieval Manuscript & Woodcut,Çizgi Roman Mürekkep Eskiz ve Baskı,024-orta-cag-el-yazmasi-ve-tahta-baski,4,tamam,4 ana gorsel tamam; on/yan/arka yok
+25,Rönesans ve Barok Tablo Kolajı,Renaissance & Baroque Painting Collage,Tarihî Sanat Halk Sanatı ve Dekoratif Gelenekler,025-ronesans-ve-barok-tablo-kolaji,4,tamam,4 ana gorsel tamam
+26,18. Yüzyıl Rokoko ve Pastoral Tablo Estetiği,18th Century Rococo & Pastoral Painting,Resimsel Boya Tuval ve Masal İllüstrasyonu,026-18-yuzyil-rokoko-ve-pastoral-tablo,4,tamam,4 ana gorsel tamam
+27,Antik Vazo Resmi ve Kabartma (Pottery & Relief),Ancient Greek Pottery Painting & Relief,Tarihî Sanat Halk Sanatı ve Dekoratif Gelenekler,027-antik-vazo-resmi-ve-kabartma,4,tamam,4 ana gorsel tamam
+28,Eyvind Earle Tarzı Keskin Masal Peyzajı,Eyvind Earle Style,Resimsel Boya Tuval ve Masal İllüstrasyonu,028-eyvind-earle-tarzi-keskin-masal-peyzaji,4,tamam,4 ana gorsel tamam
+29,İskandinav Masal Kitabı ve Pastel Mum Boya,Scandinavian Storybook & Pastel Crayon,Resimsel Boya Tuval ve Masal İllüstrasyonu,029-iskandinav-masal-kitabi-ve-pastel-mum,3,eksik,01-yuz EKSIK (yeterli buyuklukte yuz yok; kucuk yuz kit/kucuk-yuz.jpg); on/yan/arka yok
+30,Papercraft ve Origami,Papercraft & Origami,Fiziksel Malzeme El İşi Maket ve Kukla,030-papercraft-ve-origami,4,tamam,4 ana gorsel tamam; yuz gorseli tek kagittan maske; tam yan gorunus yok
+31,Japon Açılır Kitap (Pop-Up & Washi),Japanese Pop-Up Book & Washi,Fiziksel Malzeme El İşi Maket ve Kukla,031-japon-acilir-kitap,4,tamam,4 ana gorsel tamam; yuz ve vucut washi kapli bebek; bebegin yapimcisi bilinmiyor; gorunus yok
+32,"Keçe, Yün ve Dikişli Kumaş (Stop-Motion)","Felt, Wool & Stitched Fabric (Stop-Motion)",Fiziksel Malzeme El İşi Maket ve Kukla,032-kece,4,tamam,4 ana gorsel tamam; gorunuste on ve arka gercek orgu oyuncak; yan yok
+33,Tek Çizgi İplik ve Yama Kumaş (Yarn & Patchwork),Yarn & Patchwork,Fiziksel Malzeme El İşi Maket ve Kukla,033-tek-cizgi-iplik-ve-yama-kumas,4,tamam,4 ana gorsel tamam; gorunuste yalniz arka var; tam on ve tam yan yok
+34,Gerçek Kumaş Nakışı ve Kanaviçe (Hand-Embroidery),Hand-Embroidery,Fiziksel Malzeme El İşi Maket ve Kukla,034-gercek-kumas-nakisi-ve-kanavice,4,tamam,4 ana gorsel tamam; on/yan/arka gorunus yok
+35,Gotik Kukla / Tim Burton Estetiği,Gothic Puppet / Tim Burton Aesthetic,Fiziksel Malzeme El İşi Maket ve Kukla,035-gotik-kukla,4,tamam,4 ana gorsel tamam; yuz ve vucut hayran modeli; kafa_boy bos (uc ayri kutup); on/yan/arka gorunus yok
+36,Stop-Motion Kil Animasyonu (Claymation),Claymation,Fiziksel Malzeme El İşi Maket ve Kukla,036-stop-motion-kil-animasyonu,4,tamam,4 ana gorsel tamam; on/yan/arka gorunus yok
+37,El Yapımı Fiziksel Diorama ve Fotogrametri Maket,Handmade Physical Diorama & Photogrammetry,Fiziksel Malzeme El İşi Maket ve Kukla,037-el-yapimi-fiziksel-diorama-ve,4,tamam,4 ana gorsel tamam; on/yan/arka gorunus yok; goz/yuz ve el/yuz olculemedi
+38,Ahşap Tiyatro Sahnesi ve Masaüstü Kart (Stagecraft),Stagecraft: Wooden Theatre & Tabletop Card,Fiziksel Malzeme El İşi Maket ve Kukla,038-ahsap-tiyatro-sahnesi-ve-masaustu-kart,4,tamam,4 ana gorsel tamam; on ve arka var; yan gorunus yok
+39,Gölge Tiyatrosu (Karagöz & Wayang Kulit),Shadow Theatre: Karagöz & Wayang Kulit,Fiziksel Malzeme El İşi Maket ve Kukla,039-golge-tiyatrosu,4,tamam,4 ana gorsel tamam; on ve yan var; arka gorunus yok
+40,Sovyet / Doğu Bloku Çok Katmanlı Cam Kesme,Soviet Multiplane Glass Cut-Out,Fiziksel Malzeme El İşi Maket ve Kukla,040-sovyet,4,tamam,4 ana gorsel tamam; on; yan; arka gorunus yok
+41,Silüet ve Chiaroscuro,Silhouette & Chiaroscuro,Karanlık Kontrast Noir Sürrealizm ve Grotesk,041-siluet-ve-chiaroscuro,4,tamam,4 ana gorsel tamam; on ve yan cizim var; arka gorunus yok
+42,Noir / Neo-Noir,Noir / Neo-Noir,Karanlık Kontrast Noir Sürrealizm ve Grotesk,042-noir,4,tamam,4 ana gorsel tamam; on ve yan var; tam arka yok
+43,Alman Dışavurumculuğu (German Expressionism),German Expressionism,Karanlık Kontrast Noir Sürrealizm ve Grotesk,043-alman-disavurumculugu,3,eksik,03-nesne EKSIK (adaylarda tarzi tasiyan tek nesne yok); on/yan/arka yok
+44,Kirli Lo-Fi ve Endüstriyel Analog Korku,Dirty Lo-Fi and Industrial Analog Horror,Karanlık Kontrast Noir Sürrealizm ve Grotesk,044-kirli-lo-fi-ve-endustriyel-analog-korku,4,tamam,4 ana gorsel tamam; yuz sargili; on/yan/arka yok
+45,VHS / Analog Bant ve Güvenlik Kamerası Bozulması,VHS / Analog Tape and Security Camera Distortion,Dönem Medyası Analog Bozulma ve Retro-Fütürizm,045-vhs,4,tamam,efekt grubu; 4 ornek; izleme (tracking) kaymasi zayif orneklendi
+46,Stilize Canlı Çekim (Arşiv FMV),Stylized Live Action (Archive FMV),Dönem Medyası Analog Bozulma ve Retro-Fütürizm,046-stilize-canli-cekim,4,tamam,efekt grubu; 4 ornek; kart basliginda yasak sozcuk yuzunden ad 'Kamera Çekimi' diye yazildi
+47,Rotoskop (Canlı Görüntü Üzerinden Çizim),Rotoscope (Drawn over Live Action),Cel-Shading ve Batı 2B Animasyonu,047-rotoskop,4,tamam,4 ana gorsel tamam
+48,90'lar Erken CGI / Pre-Rendered Estetiği,90s Early CGI Pre-Rendered Aesthetic,Dönem Medyası Analog Bozulma ve Retro-Fütürizm,048-90lar-erken-cgi,4,tamam,4 ana gorsel tamam; boy olculmedi; yan gorunus EKSIK
+49,Synthwave / Vaporwave ve Neon,Synthwave / Vaporwave and Neon,Dönem Medyası Analog Bozulma ve Retro-Fütürizm,049-synthwave,4,tamam,4 ana gorsel tamam; iki gorselin sanatcisi bilinmiyor; on/yan/arka yok
+50,70'ler Psikedelik Rock Afişi ve Hava Fırçası (Airbrush),70s Psychedelic Rock Poster and Airbrush,Dönem Medyası Analog Bozulma ve Retro-Fütürizm,050-70ler-psikedelik-rock-afisi-ve-hava,3,eksik,vucut eksik; oteki 3 ana gorsel tamam
+51,Kaset Fütürizmi ve Atompunk,Cassette Futurism and Atompunk,Dönem Medyası Analog Bozulma ve Retro-Fütürizm,051-kaset-futurizmi-ve-atompunk,4,tamam,on/yan/arka var ama ayak ucu logo yuzunden kesik; yakin dugme-CRT cihaz gorseli yok
+52,Glitch Art ve Datamoshing (Dijital Veri Bozulması),Glitch Art & Datamoshing,Dönem Medyası Analog Bozulma ve Retro-Fütürizm,052-glitch-art-ve-datamoshing,4,tamam,efekt grubu; 4 ornek var ama renkli gercek datamosh karesi yok; ornekler zayif
+53,Fanzin / Keçeli Kalem Punk (Outsider Art),Zine / Felt-Tip Punk (Outsider Art),Karanlık Kontrast Noir Sürrealizm ve Grotesk,053-fanzin,4,tamam,4 ana gorsel tamam; iki oyunun adi bilinmiyor
+54,Anti-Estetik ve Absürt Biyopunk Kaosu,Anti-Aesthetic & Absurdist Biopunk Chaos,Karanlık Kontrast Noir Sürrealizm ve Grotesk,054-anti-estetik-ve-absurt-biyopunk-kaosu,4,tamam,4 ana gorsel tamam; on/yan/arka yok
+55,HD-2D,HD-2D (Pixel Sprites in Lit 3D Diorama),Piksel Voxel ve Düşük Çözünürlüklü Retro,055-hd-2d,4,tamam,4 ana gorsel tamam; buyuk yuz yok sprite basi kullanildi
+56,Barok / Gotik Pixel Art,Baroque / Gothic Pixel Art,Piksel Voxel ve Düşük Çözünürlüklü Retro,056-barok,4,tamam,4 ana gorsel tamam; vucut piksel degil konsept cizimi; gorunusler 3B heykel
+57,1-Bit ve Dithering,1-Bit and Dithering,Piksel Voxel ve Düşük Çözünürlüklü Retro,057-1-bit-ve-dithering,4,tamam,4 ana gorsel tamam; on; yan; arka gorunus yok; ode1 kullanilmadi
+58,Mikro-Piksel ve Fantasy Console (4 Renkli / 8x8),Micro-Pixel & Fantasy Console (4-Color / 8x8),Piksel Voxel ve Düşük Çözünürlüklü Retro,058-mikro-piksel-ve-fantasy-console,3,eksik,01-yuz eksik: tek iyi portre 512 px ve buyutulmedi; kit/portre.png olarak duruyor. on/yan/arka yok
+59,Fiziksel Piksel (Falling-Sand Estetiği),Falling Sand / Physical Pixel,Piksel Voxel ve Düşük Çözünürlüklü Retro,059-fiziksel-piksel,4,tamam,efekt grubu; 4 ornek; duragan karede hareket gosterilemez
+60,Animasyonlu ASCII / ANSI Terminal Sanatı,Animated ASCII / ANSI Terminal Art,Piksel Voxel ve Düşük Çözünürlüklü Retro,060-animasyonlu-ascii,4,tamam,4 ornek tamam
+61,Vektör Tel Kafes ve Osiloskop (Wireframe),Vector Wireframe & Oscilloscope,Veri Sensör Teknik Arayüz ve Bilimsel Görselleştirme,061-vektor-tel-kafes-ve-osiloskop,4,tamam,4 ana gorsel tamam; on/yan/arka yok
+62,LiDAR / Nokta Bulutu ve Sonar,LiDAR Point Cloud & Sonar,Veri Sensör Teknik Arayüz ve Bilimsel Görselleştirme,062-lidar,4,tamam,4 ornek tamam
+63,Termal Spektrum ve Röntgen (Thermal & X-Ray),Thermal Spectrum & X-Ray,Veri Sensör Teknik Arayüz ve Bilimsel Görselleştirme,063-termal-spektrum-ve-rontgen,4,tamam,4 ornek tamam; iskelet rontgeni yok
+64,Askeri Radar ve Taktiksel Komuta Monitörü,Military Radar & Tactical Command Monitor,Veri Sensör Teknik Arayüz ve Bilimsel Görselleştirme,064-askeri-radar-ve-taktiksel-komuta,4,tamam,4 ornek tamam
+65,Sahte İşletim Sistemi ve Masaüstü (OS / Desktop Sim),OS / Desktop Sim,Veri Sensör Teknik Arayüz ve Bilimsel Görselleştirme,065-sahte-isletim-sistemi-ve-masaustu,4,tamam,efekt grubu; 4 ornek; SIMULACRA karesi (ciplak omuzlu gercek kisi) kullanilmadi
+66,Teknik Çizim ve Şema (Blueprint),Technical Drawing & Blueprint,Veri Sensör Teknik Arayüz ve Bilimsel Görselleştirme,066-teknik-cizim-ve-sema,4,tamam,efekt grubu; 4 ornek; Opus Magnum tarza uymadigi icin kullanilmadi
+67,Flat / Vektör ve Bauhaus Minimalizmi,Flat Vector & Bauhaus Minimalism,Grafik Tasarım Afiş ve Mimari Minimalizm,067-flat,4,tamam,4 ana gorsel tamam; kafa_boy bos: sarik ve sakal sac tepesini ve ceneyi kapatiyor
+68,Art Deco,Art Deco,Grafik Tasarım Afiş ve Mimari Minimalizm,068-art-deco,4,tamam,4 ana gorsel tamam; en iyi nesne adayi (metal paravan) ciplak figur icerdigi icin kullanilmadi; 03-nesne vazosu gecis donemi
+69,Mid-Century Modern / Saul Bass ve Serigrafi (Risograph),Mid-Century Modern / Saul Bass & Serigraphy (Risograph),Grafik Tasarım Afiş ve Mimari Minimalizm,069-mid-century-modern,4,tamam,4 ana gorsel tamam; uc gorsel ayni studyodan (Chromosphere); Saul Bass'in kendi isi adaylarda yok
+70,Konstrüktivizm ve Bürokratik Propaganda,Constructivism & Bureaucratic Propaganda,Grafik Tasarım Afiş ve Mimari Minimalizm,070-konstruktivizm-ve-burokratik-propaganda,4,tamam,4 ana gorsel tamam; boy bos
+71,Punk Zine ve Pop-Art Grafik Tasarım,Punk Zine and Pop-Art Graphic Design,Grafik Tasarım Afiş ve Mimari Minimalizm,071-punk-zine-ve-pop-art-grafik-tasarim,3,eksik,nesne eksik; oteki 3 ana gorsel tamam
+72,Frutiger Aero,Frutiger Aero,Grafik Tasarım Afiş ve Mimari Minimalizm,072-frutiger-aero,4,tamam,4 ana gorsel tamam
+73,Japon Pop-Kitsch ve Superflat,Japanese Pop-Kitsch & Superflat,Grafik Tasarım Afiş ve Mimari Minimalizm,073-japon-pop-kitsch-ve-superflat,4,tamam,4 ana gorsel ve uc gorunus tamam
+74,Brütalist Monolitizm,Brutalist Monolithism,Grafik Tasarım Afiş ve Mimari Minimalizm,074-brutalist-monolitizm,4,tamam,4 ana gorsel tamam; boy bos
+75,Modernist Soyut Şerit ve Kübist Düzlemler,Modernist Abstract Ribbon & Cubist Planes,Grafik Tasarım Afiş ve Mimari Minimalizm,075-modernist-soyut-serit-ve-kubist,4,tamam,4 ana gorsel tamam; yuz kostum maskesi
+76,İslami Geometri ve Teselasyon (Arabesque Geometry),Islamic Geometry & Tessellation (Arabesque),Tarihî Sanat Halk Sanatı ve Dekoratif Gelenekler,076-islami-geometri-ve-teselasyon,4,tamam,4 ana gorsel tamam
+77,Vitray ve Cam Mozaik (Stained Glass),Stained Glass & Glass Mosaic,Tarihî Sanat Halk Sanatı ve Dekoratif Gelenekler,077-vitray-ve-cam-mozaik,4,tamam,4 ana gorsel tamam
+78,Op-Art ve Optik Titreşim (Optical Art),Op Art,Grafik Tasarım Afiş ve Mimari Minimalizm,078-op-art-ve-optik-titresim,4,tamam,4 ana gorsel tamam
+79,Kinetik Tipografi,Kinetic Typography,Grafik Tasarım Afiş ve Mimari Minimalizm,079-kinetik-tipografi,4,tamam,efekt grubu; 4 ornek; Epistory karesi elde yok
+80,Negatif Alan ve Boya Sıçratma (Paint-Reveal),Negative Space & Paint-Reveal,Grafik Tasarım Afiş ve Mimari Minimalizm,080-negatif-alan-ve-boya-sicratma,4,tamam,4 ana gorsel tamam; insan figuru ve arka gorunus yok
+81,Soyut / Sürrealist ve Metafizik Rüya,Abstract / Surrealist & Metaphysical Dream,Karanlık Kontrast Noir Sürrealizm ve Grotesk,081-soyut,4,tamam,4 ana gorsel tamam; yan ve arka gorunus yok
+82,Bohem Sürreal Kolaj ve Fotoğraf-Çizim Hibriti,Bohemian Surreal Collage & Photo-Drawing Hybrid,Karanlık Kontrast Noir Sürrealizm ve Grotesk,082-bohem-surreal-kolaj-ve-fotograf-cizim,4,tamam,4 ana gorsel tamam; on ve yan gorunus Cek kuklasi; arka yok
+83,Biyomekanik ve Organik Grotesk,Biomechanical & Organic Grotesque,Karanlık Kontrast Noir Sürrealizm ve Grotesk,083-biyomekanik-ve-organik-grotesk,4,tamam,4 ana gorsel tamam; yalniz yarim donuk on gorunus var; tam yan ve arka yok
+84,Krom Sinestezi (Ritim-Geometri),Chrome Synesthesia (Rhythm Geometry),Veri Sensör Teknik Arayüz ve Bilimsel Görselleştirme,084-krom-sinestezi,4,tamam,4 ornek tamam; efekt grubu
+85,Mikroskobik ve Biyolojik Hücre Estetiği,Microscopic & Biological Cell Aesthetic,Veri Sensör Teknik Arayüz ve Bilimsel Görselleştirme,085-mikroskobik-ve-biyolojik-hucre-estetigi,4,tamam,4 ana gorsel tamam; insansi yuz ve vucut tarzda yok; yerine canlinin on yakin plani ve butun govdesi
+86,Makro Doğa ve Tilt-Shift Minyatür,Macro Nature & Tilt-Shift Miniature,Fiziksel Malzeme El İşi Maket ve Kukla,086-makro-doga-ve-tilt-shift-minyatur,4,tamam,4 ana gorsel tamam; gorunuste arka EKSIK
+87,Y2K Blobject ve Sıvı Krom (Metaball 3D),Y2K Blobject & Liquid Chrome (Metaball 3D),Dönem Medyası Analog Bozulma ve Retro-Fütürizm,087-y2k-blobject-ve-sivi-krom,4,tamam,4 ana gorsel tamam; blob bicimli karakter yok
+88,Çöp Adam ve Web-Karikatür Minimalizmi (Stick-Figure),Stick-Figure Minimalism,Cel-Shading ve Batı 2B Animasyonu,088-cop-adam-ve-web-karikatur-minimalizmi,4,tamam,4 ana gorsel tamam; yuz bir pelus fotografi
+89,Kareli Okul Defteri ve Karatahta Tebeşiri,Chalkboard & Notebook Crayon Texture,Fiziksel Malzeme El İşi Maket ve Kukla,089-kareli-okul-defteri-ve-karatahta,4,tamam,4 ana gorsel tamam; on; yan ve arka gorunus yok
+90,90'lar OVA / Retro Cyberpunk Anime,90s OVA / Retro Cyberpunk Anime,Anime Görsel Ekolleri,090-90lar-ova,3,eksik,02-vucut EKSIK; uc ana gorsel tek eserden (Mullet MadJack); yan gorunus yok
+91,Ghibli Guaj ve Poster Boya Doğalcılığı,Ghibli Gouache & Poster Color Naturalism,Anime Görsel Ekolleri,091-ghibli-guaj,4,tamam,Pilot; 4 ana gorsel ve gorunus 3/3 tamam (Kiki resmi settei)
+92,Shinkai Hiper-Gerçekçi Işık ve Atmosfer,Shinkai Hyper-Real Light & Atmosphere,Anime Görsel Ekolleri,092-shinkai,4,tamam,Claude hazirladi; 4 ana gorsel tamam; gorunus 2/3 plastik figur (yan EKSİK)
+93,Washi Kağıt ve Geleneksel Desen Katmanı (Unmoving Plaid),Washi Paper and Traditional Pattern Layer (Unmoving Plaid),Anime Görsel Ekolleri,093-washi-kagit-ve-geleneksel-desen-katmani,4,tamam,4 ana gorsel tamam; hepsi Mononoke dizisinden
+94,Yuasa Akışkan Eskiz ve Esnek Perspektif,Yuasa Fluid Sketch & Elastic Perspective,Anime Görsel Ekolleri,094-yuasa-akiskan-eskiz-ve-esnek-perspektif,4,tamam,4 ana gorsel tamam; yan ve arka gorunus yok
+95,Shaft Avangart Kolaj ve Tiyatral Kurgu,Shaft Avant-Garde Collage & Theatrical Staging,Anime Görsel Ekolleri,095-shaft-avangart-kolaj-ve-tiyatral-kurgu,4,eksik,dort ana gorsel de renksiz tasarim cizimi ve tek eserden (Madoka Magica); fotograf kolaji ve renk ornegi yok
+96,Gekiga / Seinen Gerçekçi Mürekkep Tarama,Gekiga / Seinen Realistic Ink Hatching,Anime Görsel Ekolleri,096-gekiga,4,tamam,4 ana gorsel tamam; bos mekan yok; 04 figurlu sahne
+97,Trigger Kinetik Abartı ve Keskin Geometri,Trigger Kinetic Exaggeration & Sharp Geometry,Anime Görsel Ekolleri,097-trigger,4,tamam,Claude hazirladi; 4 ana gorsel tamam; gorunus 2/3 (yan EKSİK; on ve arka kiyafeti farkli); Kill la Kill orneklenmedi
+98,2.5D Sınırlı Kare Anime (ArcSys Ekolü),2.5D Limited-Frame Anime / ArcSys School,Anime Görsel Ekolleri,098-arcsys-anime,4,eksik,Claude hazirladi; 4 ana gorsel tamam; gorunus 2/3 (gercek yan EKSİK; yarim-yan saklandi)
+99,70'lerden 90'lara Shojo Pastel ve Çiçek Estetiği,70s-90s Shojo Pastel & Floral Aesthetic,Anime Görsel Ekolleri,099-70lerden-90lara-shojo-pastel-ve-cicek,4,tamam,02-vucut cizim degil Oscar figurunun fotografi; cizilmis renkli boy kit/utena-anthy.png
+100,Kagenashi (Gölgesiz Düz) ve Ham Sakuga Patlaması,Kagenashi (Shadowless Flat) & Raw Sakuga Burst,Anime Görsel Ekolleri,100-kagenashi,3,eksik,03-nesne eksik; 02-vucut cizim degil oyuncak figur fotografi (zayif); sakuga karesi yok
+101,Grafiti-Punk (Sokak Estetiği),Graffiti Punk / Street Aesthetic,Cel-Shading ve Batı 2B Animasyonu,101-grafiti-punk,4,tamam,4 ana gorsel tamam
+102,Meksika Halk Sanatı (Papel Picado),Mexican Folk Art / Papel Picado,Tarihî Sanat Halk Sanatı ve Dekoratif Gelenekler,102-meksika-halk-sanati,4,tamam,4 ana gorsel tamam
+103,Hint Minyatürü,Indian Miniature,Tarihî Sanat Halk Sanatı ve Dekoratif Gelenekler,103-hint-minyaturu,4,tamam,4 ana gorsel tamam
+104,Harita ve Kartografya,Map and Cartography,Tarihî Sanat Halk Sanatı ve Dekoratif Gelenekler,104-harita-ve-kartografya,4,tamam,4 ornek tamam; efekt grubu
+105,90'lar Erken Web (GeoCities),90s Early Web (GeoCities),Veri Sensör Teknik Arayüz ve Bilimsel Görselleştirme,105-90lar-erken-web,4,tamam,4 ornek tamam; efekt grubu
+106,Art Nouveau,Art Nouveau,Tarihî Sanat Halk Sanatı ve Dekoratif Gelenekler,106-art-nouveau,4,tamam,4 ana gorsel tamam
+107,İnce Çizgili Kitap İllüstrasyonu,Fine-Line Book Illustration,Çizgi Roman Mürekkep Eskiz ve Baskı,107-ince-cizgili-kitap-illustrasyonu,4,tamam,4 ana gorsel tamam; yan ve arka yok
+108,Steril Beyaz ve Renk Kodlaması,Sterile White & Color Coding,Grafik Tasarım Afiş ve Mimari Minimalizm,108-steril-beyaz-ve-renk-kodlamasi,4,tamam,4 ana gorsel tamam
+109,Modern Hi-Bit Pixel Art,Modern Hi-Bit Pixel Art,Piksel Voxel ve Düşük Çözünürlüklü Retro,109-modern-hi-bit-pixel-art,3,eksik,02-vucut eksik: tam boy buyuk piksel cizim yok; figurler 28-39 sanat pikseli
+110,Geometrik TV Çizgi Filmi,Geometric TV Cartoon,Cel-Shading ve Batı 2B Animasyonu,110-geometrik-tv-cizgi-filmi,4,tamam,4 ana gorsel tamam; nesne bir oyuncak fotografi
+111,Klasik Disney 2B Animasyonu,Classic Disney 2D Animation,Cel-Shading ve Batı 2B Animasyonu,111-klasik-disney-2b-animasyonu,4,tamam,4 ana gorsel tamam; yuz renksiz kursun cizim
+112,İllüstratif 3B (Leyendecker Ekolü),Illustrative 3D / Leyendecker School,Stilize 3B Oyun ve Karakter Estetiği,112-illustratif-3b,4,tamam,Claude hazirladi; 4 ana gorsel ve gorunus 3/3 tamam (arka heykel)
+113,Köşeli El Boyaması Karakter,Angular Hand-Painted Character,Stilize 3B Oyun ve Karakter Estetiği,113-koseli-el-boyamasi-karakter,4,tamam,4 ana gorsel tamam; yan gorunus yalniz bas
+114,Sea of Thieves Tarzı Boyanmış Macera 3B,Sea of Thieves-Style Painted Adventure 3D,Stilize 3B Oyun ve Karakter Estetiği,114-sea-of-thieves,4,eksik,Claude hazirladi; 4 ana gorsel tamam; gorunus 2/3 gri heykel (gercek yan EKSİK; yarim-yan saklandi)
+115,Supercell Tarzı Temiz Mobil 3B,Supercell-Style Clean Mobile 3D,Stilize 3B Oyun ve Karakter Estetiği,115-supercell,4,eksik,Claude hazirladi; 4 ana gorsel tamam; gorunus 2/3 (gercek yan EKSİK; yarim-yan saklandi)
+116,PS2 Dönemi Stilize 3B,PS2-Era Stylized 3D,Stilize 3B Oyun ve Karakter Estetiği,116-ps2-donemi-stilize-3b,4,eksik,Claude hazirladi; 4 ana gorsel tamam; gorunus 2/3 (gercek yan EKSİK; iki yarim-yan saklandi)
+117,Karanlık Fantezi Yağlı Boya İllüstrasyonu,Dark Fantasy Oil Painting Illustration,Resimsel Boya Tuval ve Masal İllüstrasyonu,117-karanlik-fantezi,4,eksik,Claude hazirladi; 4 ana gorsel tamam (yuz portre); gorunus 0/3 (EKSİK kartta belirtildi); bas orani olculemedi
+118,Shonen Manga,Shonen Manga,Çizgi Roman Mürekkep Eskiz ve Baskı,118-shonen-manga,3,eksik,vucut EKSIK (ayaklari gorunen cizim yok); uc ana gorsel de One Piece
+119,Webtoon,Webtoon Style (Manhwa),Çizgi Roman Mürekkep Eskiz ve Baskı,119-webtoon,4,tamam,02-vucut Savara oyununun webtoon panelinden; figurler kaslidir; tanimdaki ince figur degil
+120,Modern Anime Oyun İllüstrasyonu,Modern Anime Game Illustration,Anime Görsel Ekolleri,120-modern-anime-oyun,4,eksik,Claude hazirladi; 4 ana gorsel tamam (nesne figurun elinde); gorunus 0/3 (EKSİK kartta belirtildi)
+121,Yuvarlak Hatlı Yeni TV Çizgi Filmi,Rounded Modern TV Cartoon,Cel-Shading ve Batı 2B Animasyonu,121-yuvarlak-hatli-yeni-tv-cizgi-filmi,3,eksik,3 ana gorsel var. YUZ eksik: eldeki dort gorselde uzun kenari 800 tutan temiz bir yuz kesiti yok
+122,Milli Park Afişi (WPA),WPA National Park Poster,Grafik Tasarım Afiş ve Mimari Minimalizm,122-milli-park-afisi,4,tamam,4 ana gorsel tamam; boy ve goz olcusu bos
+123,Osmanlı Minyatürü ve İznik Çinisi,Ottoman Miniature and Iznik Tile,Tarihî Sanat Halk Sanatı ve Dekoratif Gelenekler,123-osmanli-minyaturu-ve-iznik-cinisi,4,tamam,4 ana gorsel tamam
+124,Van Gogh Yıldızlı Gece (Girdaplı Kalın Boya),Van Gogh Starry Night (Swirling Impasto),Resimsel Boya Tuval ve Masal İllüstrasyonu,124-van-gogh-yildizli-gece,4,tamam,4 ana gorsel tamam; yon alani ve darbe olculdu
+125,Klimt Altın ve Desen,Klimt Gold & Ornament,Tarihî Sanat Halk Sanatı ve Dekoratif Gelenekler,125-klimt-altin-ve-desen,4,tamam,4 ana gorsel tamam; boy kit/mada-tam-boy.jpg figurunden
+126,Munch Dalgalı Dışavurum,Munch Wavy Expressionism,Resimsel Boya Tuval ve Masal İllüstrasyonu,126-munch-dalgali-disavurum,4,tamam,4 ana gorsel tamam; hepsi Edvard Munch
+127,Seurat Noktacılık (Pointillism),Seurat Pointillism,Resimsel Boya Tuval ve Masal İllüstrasyonu,127-seurat-noktacilik,4,tamam,4 ana gorsel tamam; boy olculmedi (basi acik ve ayagi gorunen figur yok)
+128,Monet Işık ve Su,Monet Light and Water,Resimsel Boya Tuval ve Masal İllüstrasyonu,128-monet-isik-ve-su,4,tamam,4 ana gorsel tamam

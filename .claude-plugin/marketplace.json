@@ -1,0 +1,7 @@
+{
+  "name": "kodla-blender-skills",
+  "owner": { "name": "Etem" },
+  "plugins": [
+    { "name": "kodla", "source": "./", "description": "12 Blender and drawing skills (English + Turkish)." }
+  ]
+}
