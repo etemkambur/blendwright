@@ -1,4 +1,4 @@
-# Kodla — yapay zekâ araçları için Blender ve çizim skill'leri
+# Blendwright — yapay zekâ araçları için Blender ve çizim skill'leri
 
 [English](README.md) · **Türkçe**
 
@@ -35,8 +35,8 @@ Skill'ler birbirine yaslanır; on ikisini birlikte kur.
 **Claude Code için adımlar**
 1. Terminal aç ve eklentiyi kur:
    ```text
-   claude plugin marketplace add etemkambur/kodla-blender-skills
-   claude plugin install kodla@kodla-blender-skills
+   claude plugin marketplace add etemkambur/blendwright
+   claude plugin install blendwright@blendwright
    ```
    Açık bir Claude Code oturumunda aynı komutlar `claude plugin` yerine `/plugin` ile başlar.
 2. Çizim ve tarz skill'lerinin Python paketlerini kur:
@@ -71,6 +71,8 @@ Türkçe ya da İngilizce iste, skill'i yapay zekâ seçer.
 - `Bu klasördeki karakter.blend'i rigle, yürüt, Unity için FBX çıkar.`
 - `Küçük ve sakin bir balıkçılık oyununa hangi tarz uyar? Üç aday göster.`
 - `Bu varile eskimiş boya dokusu yap.`
+
+Belirli bir skill'i kendin çağırmak istersen adını yaz: `/blendwright:kodla-sculpt`, `/blendwright:kodla-rig`, `/blendwright:kodla-tarz`… On iki ad yukarıdaki tabloda.
 
 İşler **arka plandaki** Blender'da yürür (`scripts/blender_sira.py`; Windows'ta aynı anda kaç işin çalışacağını sınırlayan küçük bir sıra). Açık Blender pencerene dokunulmaz.
 
@@ -107,7 +109,7 @@ Bu işlerin skill'lerde ortaya çıkardığı hatalar sonradan düzeltildi.
 **Denenmeyenler:** Yeni işlerin hiçbiri Unity'de açılmadı. Dokuz Unity C# dosyasından altısı Unity 6000.6 ile derlendi ama bu sürümde çalıştırılmadı. macOS ve Linux denenmedi.
 
 ## Güncelleme
-`claude plugin marketplace update kodla-blender-skills`, ardından `claude plugin update kodla@kodla-blender-skills`. Değişiklikler [CHANGELOG.md](CHANGELOG.md) içinde.
+`claude plugin marketplace update blendwright`, ardından `claude plugin update blendwright@blendwright`. Değişiklikler [CHANGELOG.md](CHANGELOG.md) içinde.
 
 ## Lisans
 [MIT](LICENSE)

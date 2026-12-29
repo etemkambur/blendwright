@@ -1,8 +1,8 @@
-# Kodla — Blender and drawing skills for AI agents
+# Blendwright — Blender and drawing skills for AI agents
 
 **English** · [Türkçe](README.tr.md)
 
-Twelve skills that teach an AI agent (Claude Code or any other that reads `SKILL.md`) to make game art **by writing code**: sculpting, retopology, rigging, animation, materials, lighting, plants, animals, geometry nodes, 2D concept drawing and 128 visual styles. *Kodla* is Turkish for "with code".
+Twelve skills that teach an AI agent (Claude Code or any other that reads `SKILL.md`) to make game art **by writing code**: sculpting, retopology, rigging, animation, materials, lighting, plants, animals, geometry nodes, 2D concept drawing and 128 visual styles. The skill names start with *kodla*, Turkish for "with code".
 
 ![Results of the example scripts](docs/ornekler.jpg)
 *Every picture was made by an example script in this repository. No hand modelling, no image generator.*
@@ -35,8 +35,8 @@ The skills lean on each other, so install all twelve together.
 **Steps for Claude Code**
 1. Open a terminal and install the plugin:
    ```text
-   claude plugin marketplace add etemkambur/kodla-blender-skills
-   claude plugin install kodla@kodla-blender-skills
+   claude plugin marketplace add etemkambur/blendwright
+   claude plugin install blendwright@blendwright
    ```
    Inside a running Claude Code session the same commands start with `/plugin` instead of `claude plugin`.
 2. Install the Python packages for the drawing and style skills:
@@ -71,6 +71,8 @@ Just ask, in English or Turkish. The agent picks the skill.
 - `Rig character.blend in this folder, give it a walk cycle and export an FBX for Unity.`
 - `Which style fits a small cosy fishing game? Show me three candidates.`
 - `Bu varile eskimiş boya dokusu yap.`
+
+To call one skill yourself, type its name: `/blendwright:kodla-sculpt`, `/blendwright:kodla-rig`, `/blendwright:kodla-tarz`… The twelve names are in the table above.
 
 Jobs run in a **background** Blender (`scripts/blender_sira.py`, a small queue that limits how many run at once on Windows). A Blender window you have open is not touched.
 
@@ -107,7 +109,7 @@ The mistakes these jobs exposed in the skills were fixed afterwards.
 **Not tested:** nothing from these new jobs was opened in Unity. Six of the nine Unity C# files were compiled against Unity 6000.6 but not run in this version. macOS and Linux were not tried.
 
 ## Update
-`claude plugin marketplace update kodla-blender-skills`, then `claude plugin update kodla@kodla-blender-skills`. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+`claude plugin marketplace update blendwright`, then `claude plugin update blendwright@blendwright`. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 [MIT](LICENSE)

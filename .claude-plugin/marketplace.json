@@ -1,7 +1,7 @@
 {
-  "name": "kodla-blender-skills",
+  "name": "blendwright",
   "owner": { "name": "Etem" },
   "plugins": [
-    { "name": "kodla", "source": "./", "description": "12 Blender and drawing skills (English + Turkish)." }
+    { "name": "blendwright", "source": "./", "description": "12 Blender and drawing skills (English + Turkish)." }
   ]
 }
