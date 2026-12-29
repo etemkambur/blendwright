@@ -11,18 +11,18 @@ Her skill çalışan bir not defteri gibidir: adımların sırası, işe yarayan
 
 | Skill | Ne işe yarar |
 |---|---|
-| `kodla-sculpt` | Organik form: yüz, göz, el, saç, vücut, mimik, balık, kask |
-| `kodla-sert-yuzey` | Sert yüzey: silah, alet, makine; referans fotoğrafa göre |
-| `kodla-retopoloji` | Sculpt'tan temiz oyun ağı, UV, LOD, normal ve AO pişirme |
-| `kodla-malzeme` | Malzeme ve doku: PBR, aşınma, elle boyama, atlas, Unity URP haritaları |
-| `kodla-rig` | İskelet, ağırlık, düzeltme şekilleri, Unity Humanoid, dört ayaklı |
-| `kodla-animasyon` | Bekleme, yürüme, koşu, zıplama, saldırı, darbe, şarjör; tek FBX'te çok klip |
-| `kodla-hayvan` | Stilize hayvan: gövde, kürk, yürüyüş, yüz kemiği, kuş uçuşu |
-| `kodla-agac-bitki` | Ağaç, çalı, çimen; yaprak kartı, rüzgâr rengi, LOD, dağıtım |
-| `kodla-geometry-nodes` | Prosedürel araçlar: çit, boru, dağıtım, kar, SDF, yıkım, efekt ağı |
-| `kodla-isik-render` | Stüdyo ışığı, EEVEE, Cycles, gökyüzü, sis, kamera, dönen video |
-| `kodla-cizim` | Kodla 2B çizim: konsept, turnaround, eşya, çevre |
-| `kodla-tarz` | 128 görsel tarz: oran, renk, olmazsa olmazlar ve sık hatalar |
+| `sculpt` | Organik form: yüz, göz, el, saç, vücut, mimik, balık, kask |
+| `hard-surface` | Sert yüzey: silah, alet, makine; referans fotoğrafa göre |
+| `retopology` | Sculpt'tan temiz oyun ağı, UV, LOD, normal ve AO pişirme |
+| `materials` | Malzeme ve doku: PBR, aşınma, elle boyama, atlas, Unity URP haritaları |
+| `rig` | İskelet kurma: ağırlık, düzeltme şekilleri, Unity Humanoid, dört ayaklı |
+| `animation` | Oyun hareketleri: bekleme, yürüme, koşu, zıplama, saldırı, darbe, şarjör; tek FBX'te çok klip |
+| `animals` | Stilize hayvan: gövde, kürk, yürüyüş, yüz kemiği, kuş uçuşu |
+| `plants` | Ağaç, çalı, çimen; yaprak kartı, rüzgâr rengi, LOD, dağıtım |
+| `geometry-nodes` | Prosedürel araçlar: çit, boru, dağıtım, kar, SDF, yıkım, efekt ağı |
+| `lighting` | Işık, kamera ve render: stüdyo, gökyüzü, sis, EEVEE, Cycles, dönen video |
+| `drawing` | Kodla 2B çizim: konsept, turnaround, eşya, çevre |
+| `art-styles` | 128 görsel tarz: oran, renk, olmazsa olmazlar ve sık hatalar |
 
 Skill'ler birbirine yaslanır; on ikisini birlikte kur.
 
@@ -44,7 +44,7 @@ Skill'ler birbirine yaslanır; on ikisini birlikte kur.
    pip install numpy Pillow scipy numba contourpy matplotlib
    ```
 3. Çalışman için boş bir klasöre geç ve `claude` yazarak **yeni** oturum aç.
-4. Kontrol et: `/kodla` yaz. On iki skill listede görünmeli.
+4. Kontrol et: `/blendwright` yaz. On iki skill listede görünmeli.
 
 **Diğer araçlar:** Bu depoyu indir (yeşil **Code** düğmesi → Download ZIP), `skills/` içindeki klasörleri yan yana aracın skill klasörüne kopyala.
 
@@ -72,19 +72,19 @@ Türkçe ya da İngilizce iste, skill'i yapay zekâ seçer.
 - `Küçük ve sakin bir balıkçılık oyununa hangi tarz uyar? Üç aday göster.`
 - `Bu varile eskimiş boya dokusu yap.`
 
-Belirli bir skill'i kendin çağırmak istersen adını yaz: `/blendwright:kodla-sculpt`, `/blendwright:kodla-rig`, `/blendwright:kodla-tarz`… On iki ad yukarıdaki tabloda.
+Belirli bir skill'i kendin çağırmak istersen adını yaz: `/blendwright:sculpt`, `/blendwright:rig`, `/blendwright:art-styles`… On iki ad yukarıdaki tabloda.
 
 İşler **arka plandaki** Blender'da yürür (`scripts/blender_sira.py`; Windows'ta aynı anda kaç işin çalışacağını sınırlayan küçük bir sıra). Açık Blender pencerene dokunulmaz.
 
 Bir örneği yapay zekâ olmadan, elle çalıştırmak için depoyu indir ve klasöründe şunu yaz:
 ```text
-python skills/kodla-rig/scripts/blender_sira.py --sure 500 -- --factory-startup -P skills/kodla-rig/scripts/ornek_govde.py -- examples/govde.blend cikti
+python skills/rig/scripts/blender_sira.py --sure 500 -- --factory-startup -P skills/rig/scripts/ornek_govde.py -- examples/govde.blend cikti
 ```
 
 ## Bilmende fayda var
 - İşlev adları, argümanlar ve betik mesajları Türkçe, kod içi açıklamaların çoğu da öyle. İngilizce notlar bunları açıklar.
 - Tarz arşivinde ölçüler ve kaynak bağlantıları var, referans resimler **yok**; resimler sahiplerine ait. Bağlantılar ölçülen her resmi kapsamıyor. 128 tam tarz kartı Türkçe, İngilizcede her tarzın kısa kartı var (`tarz.py ozet 14 --en`).
-- **Henüz hazır değil:** kaya ve ahşap sculpt'ı. İkisi de denendi, sonraya bırakıldı: kayanın formu tutuyor ama çatlağı ve aşınmış kenarı doğal durmuyor. Kumaş sculpt'ı hiç yok. Modelin üstüne boyanan ahşap dokusu (`kodla-malzeme`, yukarıdaki sandık) ayrı şey, o çalışıyor.
+- **Henüz hazır değil:** kaya ve ahşap sculpt'ı. İkisi de denendi, sonraya bırakıldı: kayanın formu tutuyor ama çatlağı ve aşınmış kenarı doğal durmuyor. Kumaş sculpt'ı hiç yok. Modelin üstüne boyanan ahşap dokusu (`materials`, yukarıdaki sandık) ayrı şey, o çalışıyor.
 - Yapay zekânın yine de renderına bakıp düzeltmesi gerekir. Bu notlar yolu kısaltır, ortadan kaldırmaz.
 
 ## v1.0'da ne denendi

@@ -2,7 +2,7 @@
 
 **English** · [Türkçe](README.tr.md)
 
-Twelve skills that teach an AI agent (Claude Code or any other that reads `SKILL.md`) to make game art **by writing code**: sculpting, retopology, rigging, animation, materials, lighting, plants, animals, geometry nodes, 2D concept drawing and 128 visual styles. The skill names start with *kodla*, Turkish for "with code".
+Twelve skills that teach an AI agent (Claude Code or any other that reads `SKILL.md`) to make game art **by writing code**: sculpting, retopology, rigging, animation, materials, lighting, plants, animals, geometry nodes, 2D concept drawing and 128 visual styles.
 
 ![Results of the example scripts](docs/ornekler.jpg)
 *Every picture was made by an example script in this repository. No hand modelling, no image generator.*
@@ -11,18 +11,18 @@ Each skill is a set of working notes: the order of steps, numbers that worked, t
 
 | Skill | What it is for |
 |---|---|
-| `kodla-sculpt` | Organic form: faces, eyes, hands, hair, bodies, expressions, fish, helmets |
-| `kodla-sert-yuzey` | Hard surface: weapons, tools, machines, from reference photos |
-| `kodla-retopoloji` | Clean game mesh from a sculpt, UVs, LODs, normal and AO bake |
-| `kodla-malzeme` | Materials and textures: PBR, wear, hand-painted, atlas, Unity URP maps |
-| `kodla-rig` | Skeleton, weights, corrective shapes, Unity Humanoid, four-legged rigs |
-| `kodla-animasyon` | Idle, walk, run, jump, attacks, hits, reload; several clips in one FBX |
-| `kodla-hayvan` | Stylised animals: body, fur, gait, face bones, bird flight |
-| `kodla-agac-bitki` | Trees, bushes, grass; leaf cards, wind colours, LODs, scattering |
-| `kodla-geometry-nodes` | Procedural tools: fences, pipes, scatter, snow, SDF, destruction, VFX meshes |
-| `kodla-isik-render` | Studio light, EEVEE, Cycles, sky, fog, camera, turntable |
-| `kodla-cizim` | 2D drawing by code: concepts, turnarounds, props, environments |
-| `kodla-tarz` | 128 visual styles with proportions, colours, must-haves and typical mistakes |
+| `sculpt` | Organic form: faces, eyes, hands, hair, bodies, expressions, fish, helmets |
+| `hard-surface` | Hard-edged objects: weapons, tools, machines, from reference photos |
+| `retopology` | Clean game mesh from a sculpt, UVs, LODs, normal and AO bake |
+| `materials` | PBR surfaces and textures: wear, hand-painted looks, atlases, Unity URP maps |
+| `rig` | Skeletons: weights, corrective shapes, Unity Humanoid, four-legged rigs |
+| `animation` | Game movement: idle, walk, run, jump, attacks, hits, reload; several clips in one FBX |
+| `animals` | Stylised animals: body, fur, gait, face bones, bird flight |
+| `plants` | Trees, bushes, grass; leaf cards, wind colours, LODs, scattering |
+| `geometry-nodes` | Procedural tools: fences, pipes, scatter, snow, SDF, destruction, VFX meshes |
+| `lighting` | Light, camera and final renders: studio, sky, fog, EEVEE, Cycles, turntable |
+| `drawing` | 2D concept art by code: characters, turnarounds, props, environments |
+| `art-styles` | 128 visual styles with proportions, colours, must-haves and typical mistakes |
 
 The skills lean on each other, so install all twelve together.
 
@@ -44,7 +44,7 @@ The skills lean on each other, so install all twelve together.
    pip install numpy Pillow scipy numba contourpy matplotlib
    ```
 3. Go to an empty folder for your work and start a **new** session with `claude`.
-4. Check: type `/kodla`. The twelve skills should appear in the list.
+4. Check: type `/blendwright`. The twelve skills should appear in the list.
 
 **Other agents:** download this repository (green **Code** button → Download ZIP) and copy the folders in `skills/` side by side into the skills folder of your agent.
 
@@ -72,19 +72,19 @@ Just ask, in English or Turkish. The agent picks the skill.
 - `Which style fits a small cosy fishing game? Show me three candidates.`
 - `Bu varile eskimiş boya dokusu yap.`
 
-To call one skill yourself, type its name: `/blendwright:kodla-sculpt`, `/blendwright:kodla-rig`, `/blendwright:kodla-tarz`… The twelve names are in the table above.
+To call one skill yourself, type its name: `/blendwright:sculpt`, `/blendwright:rig`, `/blendwright:art-styles`… The twelve names are in the table above.
 
 Jobs run in a **background** Blender (`scripts/blender_sira.py`, a small queue that limits how many run at once on Windows). A Blender window you have open is not touched.
 
 To run an example by hand, without an agent, download the repository and run this in its folder:
 ```text
-python skills/kodla-rig/scripts/blender_sira.py --sure 500 -- --factory-startup -P skills/kodla-rig/scripts/ornek_govde.py -- examples/govde.blend out
+python skills/rig/scripts/blender_sira.py --sure 500 -- --factory-startup -P skills/rig/scripts/ornek_govde.py -- examples/govde.blend out
 ```
 
 ## Good to know
 - Function names, arguments and script messages are Turkish, and so are most code comments. The English notes explain them and every `SKILL.md` has a small message glossary.
 - The style archive ships the measurements and source links, **not** the reference pictures, because those belong to their owners. The links do not cover every picture that was measured. The 128 full style cards are in Turkish; English has a short card for each style, and `tarz.py ozet 14 --2b --en` prints the colour, form and build sections of the full card for the agent to translate.
-- **Not ready yet:** sculpted rock and sculpted wood. Both were tried and postponed: the rock shape holds, but cracks and worn edges do not look natural. Cloth sculpting is not covered. Painted wood on a model (`kodla-malzeme`, the chest in the picture above) is a different thing and works.
+- **Not ready yet:** sculpted rock and sculpted wood. Both were tried and postponed: the rock shape holds, but cracks and worn edges do not look natural. Cloth sculpting is not covered. Painted wood on a model (`materials`, the chest in the picture above) is a different thing and works.
 - An agent still has to look at its renders and correct them. These notes shorten that road, they do not remove it.
 
 ## What was tested in v1.0
